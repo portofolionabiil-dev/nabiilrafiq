@@ -31,6 +31,10 @@ content:
       - { name: teks, label: Teks berjalan, type: string, list: true }
       - { name: hero, label: Kalimat pembuka, component: dua }
       - { name: about, label: Tentang, component: dua }
+      - { name: ajakan, label: Judul ajakan kontak, component: dua }
+      - { name: linkedin, label: Link LinkedIn, type: string }
+      - { name: instagram, label: Link Instagram, type: string }
+      - { name: youtube, label: Link YouTube, type: string }
       - name: karya
         label: Karya
         type: object
