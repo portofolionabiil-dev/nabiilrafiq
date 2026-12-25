@@ -134,7 +134,7 @@ const ext=(u,x,c='')=>`<a class="${c}" href="${u}" target="_blank" rel="noopener
 const rows=l=>l.map(([a,b])=>`<div class="row"><h3>${a}</h3><p class="muted">${b}</p></div>`).join('');
 const head=(h,s)=>`<section class="wrap"><h2>${h}</h2>${s}</section>`;
 const cards=l=>`<div class="grid">${l.map(k=>`<a class="card" href="#proyek-${k.id}">${pic(k.foto,t('Foto menyusul','Photo coming soon'))}<div><small>${k.kat[L]}</small><h3>${k.judul[L]}</h3></div></a>`).join('')}</div>`;
-const contact=()=>`<div class="btns"><a class="btn main" href="mailto:${D.email}">Email</a>${ext('https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn','btn')}${ext('https://instagram.com/nabiil_rafiq','Instagram','btn')}${ext('https://www.youtube.com/NNMedia','YouTube','btn')}</div>`;
+const contact=()=>`<div class="btns"><a class="btn main" href="mailto:${D.email}">Email</a>${ext(D.linkedin||'https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn','btn')}${ext(D.instagram||'https://instagram.com/nabiil_rafiq','Instagram','btn')}${ext(D.youtube||'https://www.youtube.com/NNMedia','YouTube','btn')}</div>`;
 const exp=()=>rows([
  ['Product Marketing Intern, Allianz Life Indonesia',t('September 2026 – sekarang','September 2026 – present')],
  ['Creative Designer Intern, ACC',t('Juni 2025 – Mei 2026','June 2025 – May 2026')],
@@ -154,7 +154,7 @@ const PAGES={
   ${marq()}${tools()}
   ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
   ${head(t('Tentang singkat','About me'),split())}
-  <section class="wrap" style="text-align:center"><h2>${t('Lagi cari orang marketing? Ayo ngobrol.','Looking for a marketer? Let’s talk.')}</h2>${contact()}</section>`,
+  <section class="wrap" style="text-align:center"><h2>${D.ajakan?.[L?'en':'id']||t('Lagi cari orang marketing? Ayo ngobrol.','Looking for a marketer? Let’s talk.')}</h2>${contact()}</section>`,
  karya:()=>head(t('Karya','Work'),cards(KARYA)),
  tentang:()=>head(t('Tentang','About'),split())
   +head(t('Pengalaman','Experience'),exp())
@@ -181,7 +181,7 @@ function foot(){
  const a=(u,x,e)=>`<a href="${u}"${e?' target="_blank" rel="noopener"':''}>${x}</a>`;
  document.querySelector('footer').innerHTML=`<div class="wrap foot"><div><div class="mark"><img src="${D.logo||'logo.png'}" alt="Nabiil Rafiq" onerror="this.remove()"><span>NABIIL<br>RAFIQ</span></div><p>Nabiil Rafiq Akmali Hasan</p></div>
  <div><h4>${t('Halaman','Pages')}</h4><nav>${a('#beranda',t('Beranda','Home'))}${a('#tentang',t('Tentang','About'))}${a('#karya',t('Portofolio','Portfolio'))}${a('#kontak',t('Kontak','Contact'))}</nav></div>
- <div><h4>${t('Sosial Media','Social Media')}</h4><nav>${a('https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn',1)}${a('https://instagram.com/nabiil_rafiq','Instagram',1)}${a('https://www.youtube.com/NNMedia','YouTube',1)}</nav></div></div>`;
+ <div><h4>${t('Sosial Media','Social Media')}</h4><nav>${a(D.linkedin||'https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn',1)}${a(D.instagram||'https://instagram.com/nabiil_rafiq','Instagram',1)}${a(D.youtube||'https://www.youtube.com/NNMedia','YouTube',1)}</nav></div></div>`;
 }
 const up=document.getElementById('top');
 up.onclick=()=>scrollTo({top:0,behavior:calm?'auto':'smooth'});
