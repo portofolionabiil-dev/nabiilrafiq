@@ -7,8 +7,8 @@
     "font": "Figtree"
   },
   "email": "nabiil.rah@gmail.com",
-  "cv": "https://drive.google.com/file/d/1fTnxJpLzHA4esBBmg_7pxCSUKRTI7rgD/view?usp=sharing",
-  "foto": "",
+  "cv": "https://drive.google.com/file/d/19Mn9aWrW9tlUe8fUPPi9YxIA0fdZJk-s/view?usp=sharing",
+  "foto": "/media/ChatGPT Image Aug 11, 2026, 09_39_13 AM.png",
   "hero": {
     "id": "Product marketing dengan bekal desain, video, dan event.",
     "en": "Product marketing, backed by design, video, and event experience."
@@ -28,8 +28,6 @@
         "id": "Product marketing",
         "en": "Product marketing"
       },
-      "foto": "",
-      "galeri": [],
       "brief": {
         "id": "Materi produk yang jelas dan sesuai ketentuan, termasuk penyesuaian POJK 36.",
         "en": "Clear, compliant product materials, including POJK 36 updates."
@@ -41,10 +39,6 @@
       "dikerjakan": {
         "id": "Brosur, RIPLAY, FAQ, materi training, deck produk kesehatan, serta flyer dan video untuk agen.",
         "en": "Brochures, product summaries (RIPLAY), FAQs, training materials, health product decks, plus flyers and videos for agents."
-      },
-      "hasil": {
-        "id": "",
-        "en": ""
       }
     },
     {
@@ -57,8 +51,6 @@
         "id": "Desain grafis",
         "en": "Graphic design"
       },
-      "foto": "",
-      "galeri": [],
       "brief": {
         "id": "Visual untuk employer branding, kampanye rekrutmen, dan acara Astra Credit Companies.",
         "en": "Visuals for Astra Credit Companies’ employer branding, recruitment campaigns, and events."
@@ -86,8 +78,6 @@
         "id": "Video & event",
         "en": "Video & events"
       },
-      "foto": "",
-      "galeri": [],
       "brief": {
         "id": "Acara komunitas Karang Taruna Tanjung Barat.",
         "en": "A community event by the Tanjung Barat youth organization."
