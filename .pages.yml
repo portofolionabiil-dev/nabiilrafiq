@@ -1,0 +1,44 @@
+media:
+  input: media
+  output: /media
+components:
+  dua:
+    type: object
+    fields:
+      - { name: id, label: Indonesia, type: text }
+      - { name: en, label: English, type: text }
+content:
+  - name: isi
+    label: Isi website
+    type: file
+    path: data.json
+    format: json
+    fields:
+      - name: tampilan
+        label: Tampilan
+        type: object
+        fields:
+          - { name: bg, label: Warna latar, type: string }
+          - { name: text, label: Warna teks, type: string }
+          - { name: accent, label: Warna aksen, type: string }
+          - { name: glow, label: Warna cahaya, type: string }
+          - { name: font, label: Font, type: select, options: { values: [Figtree, Inter, Poppins, Plus Jakarta Sans] } }
+      - { name: email, label: Email, type: string }
+      - { name: cv, label: Link CV, type: string }
+      - { name: foto, label: Foto diri, type: image }
+      - { name: hero, label: Kalimat pembuka, component: dua }
+      - { name: about, label: Tentang, component: dua }
+      - name: karya
+        label: Karya
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "ID unik (tanpa spasi)", type: string }
+          - { name: judul, label: Judul, component: dua }
+          - { name: kategori, label: Kategori, component: dua }
+          - { name: foto, label: Foto utama, type: image }
+          - { name: galeri, label: Galeri, type: image, list: true }
+          - { name: brief, label: Brief, component: dua }
+          - { name: peran, label: Peranku, component: dua }
+          - { name: dikerjakan, label: Yang dikerjakan, component: dua }
+          - { name: hasil, label: Hasil, component: dua }
