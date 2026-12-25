@@ -101,12 +101,16 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 #top.show{opacity:1;visibility:visible;translate:0 0}
 @media (max-width:760px){.foot{grid-template-columns:1fr 1fr}.foot>div:first-child{grid-column:1/-1}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#top{transition:none}}
+.logo img,.mark img{display:block;width:auto;max-width:180px}
+.logo img{height:36px}
+.mark img{height:52px;object-fit:contain;object-position:left}
+.logo img+span,.mark img+span{display:none}
 </style>
 </head>
 <body>
 <div id="prog"></div>
 <header><div class="wrap bar">
- <a class="logo" href="#beranda">Nabiil Rafiq</a>
+ <a class="logo" href="#beranda"><img src="logo.png" alt="Nabiil Rafiq" onerror="this.remove()"><span>Nabiil Rafiq</span></a>
  <nav id="nav"></nav>
  <div id="lang"><button data-l="0" aria-label="Bahasa Indonesia">ID</button><button data-l="1" aria-label="English">EN</button></div>
  <button id="menu" aria-label="Menu">☰</button>
@@ -166,7 +170,7 @@ function reveal(){if(calm)return;app.querySelectorAll('section h2,.card,.split,.
 addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;document.getElementById('prog').style.transform=`scaleX(${m>0?scrollY/m:0})`},{passive:true});
 function foot(){
  const a=(u,x,e)=>`<a href="${u}"${e?' target="_blank" rel="noopener"':''}>${x}</a>`;
- document.querySelector('footer').innerHTML=`<div class="wrap foot"><div><div class="mark">NABIIL<br>RAFIQ</div><p>Nabiil Rafiq Akmali Hasan</p></div>
+ document.querySelector('footer').innerHTML=`<div class="wrap foot"><div><div class="mark"><img src="logo.png" alt="Nabiil Rafiq" onerror="this.remove()"><span>NABIIL<br>RAFIQ</span></div><p>Nabiil Rafiq Akmali Hasan</p></div>
  <div><h4>${t('Halaman','Pages')}</h4><nav>${a('#beranda',t('Beranda','Home'))}${a('#tentang',t('Tentang','About'))}${a('#karya',t('Portofolio','Portfolio'))}${a('#kontak',t('Kontak','Contact'))}</nav></div>
  <div><h4>${t('Sosial Media','Social Media')}</h4><nav>${a('https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn',1)}${a('https://instagram.com/nabiil_rafiq','Instagram',1)}${a('https://www.youtube.com/NNMedia','YouTube',1)}</nav></div></div>`;
 }
