@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nabiil Rafiq, Portofolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* ===== PENGATURAN TAMPILAN: ganti warna & font di sini ===== */
+:root{--bg:#07090d;--card:#10131a;--text:#f5f7fa;--soft:#aeb6c4;--accent:#3674b5;--glow:#7dbbff;--line:#222936;--font:"Figtree",system-ui,sans-serif}
+/* ========================================================= */
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:400 17px/1.6 var(--font);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+button{font:600 15px var(--font);color:var(--text);background:none;border:1px solid var(--line);border-radius:8px;padding:7px 13px;cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.wrap{width:min(1060px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;min-height:64px}
+.logo{font-weight:800;font-size:20px;margin-right:auto}
+nav{display:flex;gap:26px}
+nav a{color:var(--soft);padding:8px 0;font-weight:600}
+nav a.on{color:var(--text)}
+#lang{display:flex;gap:4px}
+#menu{display:none}
+main{min-height:70vh;animation:in .6s ease both}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.hero{position:relative;padding:104px 0 84px;text-align:center}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 48%,color-mix(in srgb,var(--glow) 35%,transparent) 56%,transparent 62%,color-mix(in srgb,var(--accent) 55%,transparent) 74%,transparent 86%);-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+.hero>*{position:relative}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.05;letter-spacing:-.025em}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin-bottom:24px}
+h3{font-size:20px;line-height:1.35}
+.lead{color:var(--soft);font-size:19px;max-width:52ch;margin:16px auto 0}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{padding:12px 22px;border-radius:10px;border:1px solid var(--line);font-weight:600;transition:transform .2s}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{transform:translateY(-3px)}
+section{padding-top:64px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card:hover{border-color:var(--accent)}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;color:var(--soft);background:radial-gradient(at 80% 0,color-mix(in srgb,var(--accent) 40%,transparent),transparent 65%),var(--card);border-radius:12px}
+.card div:last-child{padding:16px 18px 20px}
+small,.muted{color:var(--soft)}
+.split{display:grid;grid-template-columns:1fr 2fr;gap:32px;align-items:start}
+.row{border-top:1px solid var(--line);padding:18px 0}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+footer{margin-top:80px;border-top:1px solid var(--line);padding:28px 0;color:var(--soft)}
+@media (max-width:760px){
+ #menu{display:block}
+ .bar{gap:0 10px}
+ nav{display:none;order:1;width:100%;flex-direction:column;gap:0;padding-bottom:12px}
+ nav.show{display:flex}
+ .grid,.split{grid-template-columns:1fr}
+ .hero{padding:68px 0 52px}
+}
+/* ===== ANIMASI ===== */
+.hero::before{animation:beam 8s ease-in-out infinite alternate}
+@keyframes beam{to{transform:translateX(-7%);opacity:.55}}
+.hero .wrap>*{animation:in .9s cubic-bezier(.2,.8,.2,1) both}
+.hero .wrap>:nth-child(2){animation-delay:.15s}
+.hero .wrap>:nth-child(3){animation-delay:.3s}
+.card{transition:transform .35s,border-color .35s,box-shadow .35s}
+.card .ph{transition:transform .6s}
+.card div:last-child{position:relative;background:var(--card)}
+.card.rv,.rv{transition:opacity .7s,translate .7s,transform .35s,border-color .35s,box-shadow .35s}
+.card.off,.off{opacity:0;translate:0 28px}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px color-mix(in srgb,var(--accent) 30%,transparent)}
+.card:hover .ph{transform:scale(1.05)}
+#prog{position:fixed;left:0;width:100%;top:env(safe-area-inset-top,0px);height:3px;background:var(--glow);transform-origin:left;transform:scaleX(0);z-index:11}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--glow);transform:scaleX(0);transition:transform .3s}
+nav a:hover::after,nav a.on::after{transform:scaleX(1)}
+.btn.main{position:relative;overflow:hidden}
+.btn.main::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff5,transparent 65%);translate:-100% 0;transition:translate .6s}
+.btn.main:hover::after{translate:100% 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center;padding-top:16px}
+.stats strong{display:block;font-size:clamp(28px,5vw,48px);color:var(--glow)}
+.stats span{color:var(--soft);font-size:14px}
+.marq{overflow:hidden;white-space:nowrap;margin-top:56px;padding:14px 0;border-block:1px solid var(--line);color:var(--soft);font-weight:600}
+.marq div{display:inline-block;animation:run 28s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){*,.hero::before{animation:none!important;transition:none!important}}
+img.ph{width:100%;object-fit:cover;display:block}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header><div class="wrap bar">
+ <a class="logo" href="#beranda">Nabiil Rafiq</a>
+ <nav id="nav"></nav>
+ <div id="lang"><button data-l="0" aria-label="Bahasa Indonesia">ID</button><button data-l="1" aria-label="English">EN</button></div>
+ <button id="menu" aria-label="Menu">☰</button>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap">Nabiil Rafiq Akmali Hasan</div></footer>
+<script>
+let L=0;try{L=+localStorage.getItem('lang')||0}catch(e){}
+const t=(id,en)=>L?en:id;
+/* ===== DAFTAR KARYA: [Indonesia, English] ===== */
+let KARYA=[],D,CV='';
+const pic=(s,a)=>s?`<img class="ph" src="${s}" alt="">`:`<div class="ph">${a}</div>`;
+const ext=(u,x,c='')=>`<a class="${c}" href="${u}" target="_blank" rel="noopener">${x}</a>`;
+const rows=l=>l.map(([a,b])=>`<div class="row"><h3>${a}</h3><p class="muted">${b}</p></div>`).join('');
+const head=(h,s)=>`<section class="wrap"><h2>${h}</h2>${s}</section>`;
+const cards=l=>`<div class="grid">${l.map(k=>`<a class="card" href="#proyek-${k.id}">${pic(k.foto,t('Foto menyusul','Photo coming soon'))}<div><small>${k.kat[L]}</small><h3>${k.judul[L]}</h3></div></a>`).join('')}</div>`;
+const contact=()=>`<div class="btns"><a class="btn main" href="mailto:${D.email}">Email</a>${ext('https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn','btn')}${ext('https://instagram.com/nabiil_rafiq','Instagram','btn')}${ext('https://www.youtube.com/NNMedia','YouTube','btn')}</div>`;
+const exp=()=>rows([
+ ['Product Marketing Intern, Allianz Life Indonesia',t('September 2026 – sekarang','September 2026 – present')],
+ ['Creative Designer Intern, ACC',t('Juni 2025 – Mei 2026','June 2025 – May 2026')],
+ ['Freelance Video Editor, Fastwork',t('2021 – sekarang','2021 – present')],
+ ['Head Video Editor (Intern), Kampus Indonesia',t('Juni – September 2023','June – September 2023')],
+ ['Project Manager PORSENI 2026, Karang Taruna',t('Januari – Agustus 2026','January – August 2026')]]);
+const about=()=>D.about[L];
+const stats=()=>`<div class="wrap stats">${[[100,'','+',t('aset media sosial','social media assets')],[300,t('hampir ','nearly '),'',t('peserta PORSENI','PORSENI participants')],[26,'','',t('sponsor PORSENI','PORSENI sponsors')]].map(([n,a,b,l])=>`<div><strong><small>${a}</small><i data-n="${n}" style="font-style:normal">${n}</i>${b}</strong><span>${l}</span></div>`).join('')}</div>`;
+const marq=()=>`<div class="marq" aria-hidden="true"><div>${'Product Marketing ✦ Graphic Design ✦ Video Editing ✦ Event Management ✦ Content Creation ✦ '.repeat(4)}</div></div>`;
+const split=()=>`<div class="split">${pic(D.foto,t('Foto kamu','Your photo'))}<p class="muted">${about()}</p></div>`;
+
+const PAGES={
+ beranda:()=>`<div class="hero"><div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero[L]}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
+  ${marq()}
+  ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
+  ${head(t('Tentang singkat','About me'),split())}
+  <section class="wrap" style="text-align:center"><h2>${t('Lagi cari orang marketing? Ayo ngobrol.','Looking for a marketer? Let’s talk.')}</h2>${contact()}</section>`,
+ karya:()=>head(t('Karya','Work'),cards(KARYA)),
+ tentang:()=>head(t('Tentang','About'),split())
+  +head(t('Pengalaman','Experience'),exp())
+  +head(t('Pendidikan & pelatihan','Education & training'),rows([
+   [t('S1 Informatika, Universitas Gunadarma','Bachelor of Informatics, Gunadarma University'),'2020 – 2024'],
+   [t('Bootcamp Excel dan Data Analyst, Harisenin','Excel and Data Analyst Bootcamps, Harisenin'),'2025 – 2026'],
+   [t('Bootcamp UI/UX & Product Management, Harisenin','UI/UX & Product Management Bootcamp, Harisenin'),'2025'],
+   [t('Program Web Development, MSIB Infinite Learning','Web Development Program, MSIB Infinite Learning'),'2023']]))
+  +head(t('Keahlian','Skills'),rows([
+   [t('Marketing & desain','Marketing & design'),'Canva, Photoshop, Figma'],['Video','Premiere Pro, After Effects, CapCut'],
+   [t('Data & dokumen','Data & documents'),'Excel, PowerPoint, Word'],[t('Bahasa','Languages'),t('Indonesia (asli), Inggris (dasar)','Indonesian (native), English (basic)')]])),
+ kontak:()=>`<div class="hero"><div class="wrap"><h1>${t('Ayo ngobrol.','Let’s talk.')}</h1><p class="lead">${D.email}</p>${contact()}</div></div>`
+};
+const detail=k=>{const labels=[['Brief','Brief'],['Peranku','My role'],['Yang dikerjakan','What I did'],['Hasil','Results']];
+ return head(k.judul[L],`<p class="muted">${k.kat[L]}</p><div style="margin:20px 0">${pic(k.foto,t('Foto utama','Main photo'))}</div><div class="grid">${(k.galeri||[]).map(s=>pic(s)).join('')}</div>${rows(k.isi.map((v,i)=>[labels[i][L],v[L]]).filter(r=>r[1]))}<div class="btns"><a class="btn" href="#karya">← ${t('Semua karya','All work')}</a></div>`)};
+
+const app=document.getElementById('app'),nav=document.getElementById('nav');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('off');io.unobserve(e.target)}}),{threshold:.12});
+const cnt=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,n=+el.dataset.n,s=performance.now();cnt.unobserve(el);const step=now=>{const p=Math.max(0,Math.min((now-s)/1500,1));el.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}));
+function reveal(){if(calm)return;app.querySelectorAll('section h2,.card,.split,.row,section .btns,.stats>div').forEach((el,i)=>{el.classList.add('rv','off');if(el.matches('.card,.stats>div')){el.style.transitionDelay=(i%3)*.12+'s';el.addEventListener('transitionend',()=>el.style.transitionDelay='',{once:true})}io.observe(el)});app.querySelectorAll('[data-n]').forEach(el=>cnt.observe(el))}
+addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;document.getElementById('prog').style.transform=`scaleX(${m>0?scrollY/m:0})`},{passive:true});
+function show(top){
+ const h=location.hash.slice(1)||'beranda',k=KARYA.find(x=>'proyek-'+x.id===h);
+ document.documentElement.lang=t('id','en');
+ nav.innerHTML=[['beranda','Beranda','Home'],['karya','Karya','Work'],['tentang','Tentang','About'],['kontak','Kontak','Contact']].map(([p,i,e])=>`<a href="#${p}" class="${p===(k?'karya':h)?'on':''}">${t(i,e)}</a>`).join('');
+ document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===L));
+ app.innerHTML=k?detail(k):(PAGES[h]||PAGES.beranda)();
+ nav.classList.remove('show');
+ if(top!==false){reveal();app.style.animation='none';app.offsetWidth;app.style.animation='';scrollTo(0,0)}
+}
+document.getElementById('lang').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ L=+b.dataset.l;try{localStorage.setItem('lang',L)}catch(x){}
+ show(false);
+};
+document.getElementById('menu').onclick=()=>nav.classList.toggle('show');
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+ D=d;CV=d.cv;const s=document.documentElement.style,T=d.tampilan;
+ ['bg','text','accent','glow'].forEach(k=>T[k]&&s.setProperty('--'+k,T[k]));
+ if(T.font){const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+T.font.replace(/ /g,'+')+':wght@400;600;800&display=swap';document.head.append(l);s.setProperty('--font','"'+T.font+'",system-ui,sans-serif')}
+ KARYA=d.karya.map(k=>({...k,judul:[k.judul.id,k.judul.en],kat:[k.kategori.id,k.kategori.en],isi:['brief','peran','dikerjakan','hasil'].map(f=>[k[f]?.id||'',k[f]?.en||''])}));
+ addEventListener('hashchange',show);show();
+});
+</script>
+</body>
+</html>
