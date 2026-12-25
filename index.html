@@ -106,6 +106,10 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .logo img{height:36px}
 .mark img{height:52px;object-fit:contain;object-position:left}
 .logo img+span,.mark img+span{display:none}
+/* ===== IKON APLIKASI BERJALAN ===== */
+.tools{overflow:hidden;padding:26px 0;border-bottom:1px solid var(--line);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.tools div{display:flex;width:max-content;animation:run 40s linear infinite}
+.tools img{width:48px;height:48px;object-fit:contain;margin-right:56px}
 </style>
 </head>
 <body>
@@ -139,11 +143,14 @@ const exp=()=>rows([
 const about=()=>D.about[L];
 const stats=()=>`<div class="wrap stats">${[[100,'','+',t('aset media sosial','social media assets')],[300,t('hampir ','nearly '),'',t('peserta PORSENI','PORSENI participants')],[26,'','',t('sponsor PORSENI','PORSENI sponsors')]].map(([n,a,b,l])=>`<div><strong><small>${a}</small><i data-n="${n}" style="font-style:normal">${n}</i>${b}</strong><span>${l}</span></div>`).join('')}</div>`;
 const marq=()=>`<div class="marq" aria-hidden="true"><div>${'Product Marketing ✦ Graphic Design ✦ Video Editing ✦ Event Management ✦ Content Creation ✦ '.repeat(4)}</div></div>`;
+/* ===== IKON APLIKASI: ganti/tambah nama file atau link di sini ===== */
+const IKON=['qPQT88L4OfVyNu35DSLUGVLSk','aAf8iwcgNU6OZnnrIsxtGGm3K0','M3jv3p0M0fF1CbmNNG4Kl1S5Io','pqAKHv5kWldQ8PK1EmGcwZFuV8','0JAUNJkyUHCyd0NDLJfiY4cENI0','IbNdP239DHV33tOd3EZVtNP8k'].map(n=>'https://framerusercontent.com/images/'+n+'.png');
+const tools=()=>`<div class="tools" aria-hidden="true"><div>${(D.ikon&&D.ikon.length?D.ikon:IKON).map(s=>`<img src="${s}" alt="">`).join('').repeat(8)}</div></div>`;
 const split=()=>`<div class="split">${pic(D.foto,t('Foto kamu','Your photo'))}<p class="muted">${about()}</p></div>`;
 
 const PAGES={
  beranda:()=>`<div class="hero"><div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero[L]}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
-  ${marq()}
+  ${marq()}${tools()}
   ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
   ${head(t('Tentang singkat','About me'),split())}
   <section class="wrap" style="text-align:center"><h2>${t('Lagi cari orang marketing? Ayo ngobrol.','Looking for a marketer? Let’s talk.')}</h2>${contact()}</section>`,
@@ -171,7 +178,7 @@ function reveal(){if(calm)return;app.querySelectorAll('section h2,.card,.split,.
 addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;document.getElementById('prog').style.transform=`scaleX(${m>0?scrollY/m:0})`},{passive:true});
 function foot(){
  const a=(u,x,e)=>`<a href="${u}"${e?' target="_blank" rel="noopener"':''}>${x}</a>`;
- document.querySelector('footer').innerHTML=`<div class="wrap foot"><div><div class="mark"><img src="logo.png" alt="Nabiil Rafiq" onerror="this.remove()"><span>NABIIL<br>RAFIQ</span></div><p>Nabiil Rafiq Akmali Hasan</p></div>
+ document.querySelector('footer').innerHTML=`<div class="wrap foot"><div><div class="mark"><img src="${D.logo||'logo.png'}" alt="Nabiil Rafiq" onerror="this.remove()"><span>NABIIL<br>RAFIQ</span></div><p>Nabiil Rafiq Akmali Hasan</p></div>
  <div><h4>${t('Halaman','Pages')}</h4><nav>${a('#beranda',t('Beranda','Home'))}${a('#tentang',t('Tentang','About'))}${a('#karya',t('Portofolio','Portfolio'))}${a('#kontak',t('Kontak','Contact'))}</nav></div>
  <div><h4>${t('Sosial Media','Social Media')}</h4><nav>${a('https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn',1)}${a('https://instagram.com/nabiil_rafiq','Instagram',1)}${a('https://www.youtube.com/NNMedia','YouTube',1)}</nav></div></div>`;
 }
@@ -195,7 +202,9 @@ document.getElementById('lang').onclick=e=>{
 };
 document.getElementById('menu').onclick=()=>nav.classList.toggle('show');
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
- D=d;CV=d.cv;const s=document.documentElement.style,T=d.tampilan;
+ D=d;CV=d.cv;
+ if(d.logo){document.querySelector('.logo').innerHTML=`<img src="${d.logo}" alt="Nabiil Rafiq"><span>Nabiil Rafiq</span>`;const f=document.querySelector('link[rel="icon"]');if(f){f.removeAttribute('type');f.href=d.logo}}
+const s=document.documentElement.style,T=d.tampilan;
  ['bg','text','accent','glow'].forEach(k=>T[k]&&s.setProperty('--'+k,T[k]));
  if(T.font){const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+T.font.replace(/ /g,'+')+':wght@400;600;800&display=swap';document.head.append(l);s.setProperty('--font','"'+T.font+'",system-ui,sans-serif')}
  KARYA=d.karya.map(k=>({...k,judul:[k.judul.id,k.judul.en],kat:[k.kategori.id,k.kategori.en],isi:['brief','peran','dikerjakan','hasil'].map(f=>[k[f]?.id||'',k[f]?.en||''])}));
