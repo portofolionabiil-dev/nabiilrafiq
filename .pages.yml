@@ -28,6 +28,7 @@ content:
       - { name: foto, label: Foto diri, type: image }
       - { name: ikon, label: Ikon aplikasi, type: image, list: true }
       - { name: logo, label: "Logo (header, footer, favicon)", type: image }
+      - { name: teks, label: Teks berjalan, type: string, list: true }
       - { name: hero, label: Kalimat pembuka, component: dua }
       - { name: about, label: Tentang, component: dua }
       - name: karya
