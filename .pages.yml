@@ -26,6 +26,8 @@ content:
       - { name: email, label: Email, type: string }
       - { name: cv, label: Link CV, type: string }
       - { name: foto, label: Foto diri, type: image }
+      - { name: ikon, label: Ikon aplikasi, type: image, list: true }
+      - { name: logo, label: "Logo (header, footer, favicon)", type: image }
       - { name: hero, label: Kalimat pembuka, component: dua }
       - { name: about, label: Tentang, component: dua }
       - name: karya
