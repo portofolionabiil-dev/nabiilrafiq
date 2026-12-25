@@ -83,7 +83,7 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 .stats strong{display:block;font-size:clamp(28px,5vw,48px);color:var(--glow)}
 .stats span{color:var(--soft);font-size:14px}
 .marq{overflow:hidden;white-space:nowrap;margin-top:56px;padding:14px 0;border-block:1px solid var(--line);color:var(--soft);font-weight:600}
-.marq div{display:inline-block;animation:run 28s linear infinite}
+.marq div{display:inline-block;animation:run 56s linear infinite}
 @keyframes run{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){*,.hero::before{animation:none!important;transition:none!important}}
 img.ph{width:100%;object-fit:cover;display:block}
@@ -142,7 +142,7 @@ const exp=()=>rows([
  ['Project Manager PORSENI 2026, Karang Taruna',t('Januari – Agustus 2026','January – August 2026')]]);
 const about=()=>D.about[L];
 const stats=()=>`<div class="wrap stats">${[[100,'','+',t('aset media sosial','social media assets')],[300,t('hampir ','nearly '),'',t('peserta PORSENI','PORSENI participants')],[26,'','',t('sponsor PORSENI','PORSENI sponsors')]].map(([n,a,b,l])=>`<div><strong><small>${a}</small><i data-n="${n}" style="font-style:normal">${n}</i>${b}</strong><span>${l}</span></div>`).join('')}</div>`;
-const marq=()=>`<div class="marq" aria-hidden="true"><div>${'Product Marketing ✦ Graphic Design ✦ Video Editing ✦ Event Management ✦ Content Creation ✦ '.repeat(4)}</div></div>`;
+const marq=()=>{const w=(D.teks||[]).filter(Boolean),l=w.length?w:['Product Marketing','Graphic Design','Video Editing','Event Management','Content Creation'];return `<div class="marq" aria-hidden="true"><div>${l.map(x=>x+' ✦ ').join('').repeat(8)}</div></div>`};
 /* ===== IKON APLIKASI: ganti/tambah nama file atau link di sini ===== */
 const IKON=['qPQT88L4OfVyNu35DSLUGVLSk','aAf8iwcgNU6OZnnrIsxtGGm3K0','M3jv3p0M0fF1CbmNNG4Kl1S5Io','pqAKHv5kWldQ8PK1EmGcwZFuV8','0JAUNJkyUHCyd0NDLJfiY4cENI0','IbNdP239DHV33tOd3EZVtNP8k'].map(n=>'https://framerusercontent.com/images/'+n+'.png');
 const tools=()=>`<div class="tools" aria-hidden="true"><div>${(D.ikon&&D.ikon.length?D.ikon:IKON).map(s=>`<img src="${s}" alt="">`).join('').repeat(8)}</div></div>`;
