@@ -140,7 +140,7 @@ const exp=()=>rows([
  ['Freelance Video Editor, Fastwork',t('2021 – sekarang','2021 – present')],
  ['Head Video Editor (Intern), Kampus Indonesia',t('Juni – September 2023','June – September 2023')],
  ['Project Manager PORSENI 2026, Karang Taruna',t('Januari – Agustus 2026','January – August 2026')]]);
-const about=()=>D.about[L];
+const about=()=>D.about?.[L?'en':'id']||'';
 const stats=()=>`<div class="wrap stats">${[[100,'','+',t('aset media sosial','social media assets')],[300,t('hampir ','nearly '),'',t('peserta PORSENI','PORSENI participants')],[26,'','',t('sponsor PORSENI','PORSENI sponsors')]].map(([n,a,b,l])=>`<div><strong><small>${a}</small><i data-n="${n}" style="font-style:normal">${n}</i>${b}</strong><span>${l}</span></div>`).join('')}</div>`;
 const marq=()=>{const w=(D.teks||[]).filter(Boolean),l=w.length?w:['Product Marketing','Graphic Design','Video Editing','Event Management','Content Creation'];return `<div class="marq" aria-hidden="true"><div>${l.map(x=>x+' ✦ ').join('').repeat(8)}</div></div>`};
 /* ===== IKON APLIKASI: ganti/tambah nama file atau link di sini ===== */
@@ -149,7 +149,7 @@ const tools=()=>`<div class="tools" aria-hidden="true"><div>${(D.ikon&&D.ikon.le
 const split=()=>`<div class="split">${pic(D.foto,t('Foto kamu','Your photo'))}<p class="muted">${about()}</p></div>`;
 
 const PAGES={
- beranda:()=>`<div class="hero"><div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero[L]}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
+ beranda:()=>`<div class="hero"><div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
   ${marq()}${tools()}
   ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
   ${head(t('Tentang singkat','About me'),split())}
