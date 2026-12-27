@@ -119,6 +119,23 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .saran button{background:var(--accent);border-color:var(--accent);color:#fff;padding:13px}
 .saran [name=botcheck]{display:none}
 .saran p{text-align:center;color:var(--soft);min-height:1.6em}
+/* ===== MODE SERU ===== */
+.stik{display:none}
+.seru .hero{padding:130px 0 120px;overflow:hidden}
+.seru .hero h1{font-size:clamp(52px,11vw,124px);line-height:.93;letter-spacing:-.045em}
+.seru .hero .stik{display:block;position:absolute;inset:0;pointer-events:none}
+.stik i{position:absolute;display:grid;place-items:center;width:clamp(54px,8vw,92px);aspect-ratio:1;border-radius:24px;border:2px solid #000;font-style:normal;font-size:clamp(26px,4vw,44px);color:#000;pointer-events:auto;cursor:pointer;rotate:var(--r);animation:float 5s ease-in-out infinite alternate;transition:scale .35s cubic-bezier(.3,1.8,.5,1)}
+.stik i:hover{scale:1.18}
+.stik i:active{scale:.85}
+.stik i:nth-child(1){left:7%;top:24px;background:#ffd731;--r:-12deg}
+.stik i:nth-child(2){right:7%;top:36px;background:#e9ccff;--r:11deg;animation-delay:-2s}
+.stik i:nth-child(3){left:12%;bottom:22px;background:#55db9c;--r:8deg;animation-delay:-3.5s}
+.stik i:nth-child(4){right:12%;bottom:30px;background:#7dbbff;--r:-9deg;animation-delay:-1s}
+@keyframes float{to{translate:0 -16px}}
+.seru .btn{border-radius:999px;transition:transform .4s cubic-bezier(.3,1.8,.5,1)}
+.seru .btn:hover{transform:translateY(-4px) scale(1.06) rotate(-1.5deg)}
+.seru .btn:active{transform:scale(.94)}
+.seru .card:hover{transform:translateY(-8px) rotate(-1deg)}
 </style>
 </head>
 <body>
@@ -163,7 +180,7 @@ const saran=()=>`<section class="wrap"><h2 style="text-align:center">${t('Punya 
  <input type="checkbox" name="botcheck" tabindex="-1">
  <button type="submit">${t('Kirim saran','Send feedback')}</button><p role="status"></p></form></section>`;
 const PAGES={
- beranda:()=>`<div class="hero"><div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
+ beranda:()=>`<div class="hero"><div class="stik" aria-hidden="true"><i>📣</i><i>🎨</i><i>🎬</i><i>✦</i></div><div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
   ${marq()}${tools()}
   ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
   ${head(t('Tentang singkat','About me'),split())}
@@ -227,7 +244,7 @@ document.getElementById('lang').onclick=e=>{
 };
 document.getElementById('menu').onclick=()=>nav.classList.toggle('show');
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
- D=d;CV=d.cv;
+ D=d;CV=d.cv;document.body.classList.toggle('seru',d.efek!=='normal');
  if(d.logo){document.querySelector('.logo').innerHTML=`<img src="${d.logo}" alt="Nabiil Rafiq"><span>Nabiil Rafiq</span>`;const f=document.querySelector('link[rel="icon"]');if(f){f.removeAttribute('type');f.href=d.logo}}
 const s=document.documentElement.style,T=d.tampilan;
  ['bg','text','accent','glow'].forEach(k=>T[k]&&s.setProperty('--'+k,T[k]));
