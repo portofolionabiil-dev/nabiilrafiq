@@ -124,18 +124,33 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .seru .hero{padding:130px 0 120px;overflow:hidden}
 .seru .hero h1{font-size:clamp(52px,11vw,124px);line-height:.93;letter-spacing:-.045em}
 .seru .hero .stik{display:block;position:absolute;inset:0;pointer-events:none}
-.stik i{position:absolute;display:grid;place-items:center;width:clamp(54px,8vw,92px);aspect-ratio:1;border-radius:24px;border:2px solid #000;font-style:normal;font-size:clamp(26px,4vw,44px);color:#000;pointer-events:auto;cursor:pointer;rotate:var(--r);animation:float 5s ease-in-out infinite alternate;transition:scale .35s cubic-bezier(.3,1.8,.5,1)}
-.stik i:hover{scale:1.18}
-.stik i:active{scale:.85}
-.stik i:nth-child(1){left:7%;top:24px;background:#ffd731;--r:-12deg}
-.stik i:nth-child(2){right:7%;top:36px;background:#e9ccff;--r:11deg;animation-delay:-2s}
-.stik i:nth-child(3){left:12%;bottom:22px;background:#55db9c;--r:8deg;animation-delay:-3.5s}
-.stik i:nth-child(4){right:12%;bottom:30px;background:#7dbbff;--r:-9deg;animation-delay:-1s}
 @keyframes float{to{translate:0 -16px}}
 .seru .btn{border-radius:999px;transition:transform .4s cubic-bezier(.3,1.8,.5,1)}
 .seru .btn:hover{transform:translateY(-4px) scale(1.06) rotate(-1.5deg)}
 .seru .btn:active{transform:scale(.94)}
 .seru .card:hover{transform:translateY(-8px) rotate(-1deg)}
+/* ===== FLIP CARD STIKER ===== */
+.seru .hero .stik{z-index:3}
+.fc{position:absolute;width:clamp(54px,8vw,92px);height:clamp(54px,8vw,92px);perspective:900px;pointer-events:auto;rotate:var(--r);animation:float 5s ease-in-out infinite alternate;transition:width .5s,height .5s,left .5s,right .5s,top .5s,bottom .5s,rotate .5s,scale .3s}
+.fc:nth-child(1){left:7%;top:24px;--r:-12deg}
+.fc:nth-child(2){right:7%;top:36px;--r:11deg;animation-delay:-2s}
+.fc:nth-child(3){left:12%;bottom:22px;--r:8deg;animation-delay:-3.5s}
+.fc:nth-child(4){right:12%;bottom:30px;--r:-9deg;animation-delay:-1s}
+.fc:not(.on):hover{scale:1.14}
+.fc.on{width:min(290px,100% - 32px);height:340px;rotate:0deg;animation:none;z-index:5}
+.fc.on:nth-child(odd){left:16px}.fc.on:nth-child(even){right:16px}
+.fc.on:nth-child(-n+2){top:16px}.fc.on:nth-child(n+3){bottom:16px}
+.fc button{position:relative;display:block;width:100%;height:100%;padding:0;border:0;background:none;border-radius:24px;transform-style:preserve-3d;transition:transform .55s}
+.fc.on button{transform:rotateY(180deg)}
+.fc .muka{position:absolute;inset:0;border-radius:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 14px 30px #0007}
+.fc .depan{display:grid;place-items:center;background:var(--c);border:2px solid #000;color:#000;font-size:clamp(26px,4vw,44px)}
+.fc .depan img{width:60%;height:60%;object-fit:contain}
+.fc .depan::after{content:"↻";position:absolute;right:-6px;bottom:-6px;width:22px;height:22px;border-radius:50%;background:#fff;color:#000;font:700 14px/22px var(--font);text-align:center}
+.fc .belakang{transform:rotateY(180deg);display:block;overflow:auto;padding:20px;background:#f5f7fa;border-top:8px solid var(--c);color:#10131a;text-align:left;font-weight:400;font-size:14px;line-height:1.5}
+.fc .belakang span{display:block;margin-bottom:8px}
+.fc .j{font-size:20px;font-weight:800;line-height:1.2}
+.fc .s{font-weight:600}
+.fc .kk{font-size:12px;font-weight:600;color:#3d4766;border-top:1px solid #cdd2e0;padding-top:8px}
 </style>
 </head>
 <body>
@@ -179,8 +194,30 @@ const saran=()=>`<section class="wrap"><h2 style="text-align:center">${t('Punya 
  <textarea name="message" required placeholder="${t('Tulis saranmu di sini','Write your feedback here')}" aria-label="${t('Saran','Feedback')}"></textarea>
  <input type="checkbox" name="botcheck" tabindex="-1">
  <button type="submit">${t('Kirim saran','Send feedback')}</button><p role="status"></p></form></section>`;
+/* ===== ISI KARTU BAWAAN (bisa ditimpa dari Pages CMS) ===== */
+const KARTU=[
+ {ikon:'📣',warna:'#ffd731',kata:'Marketing Strategy · Product Communication · Research',
+  judul:{id:'Cara Aku Berkomunikasi',en:'How I Communicate'},
+  subjudul:{id:'Mengubah ide menjadi komunikasi yang bermakna.',en:'Turning ideas into meaningful communication.'},
+  deskripsi:{id:'Aku senang mengeksplorasi bagaimana produk bisa terhubung dengan orang lewat pesan yang jelas, positioning yang matang, dan komunikasi yang menarik.',en:'I enjoy exploring how products can connect with people through clear messaging, thoughtful positioning, and engaging communication.'}},
+ {ikon:'🎨',warna:'#e9ccff',kata:'Visual Design · Branding · Creative Communication',
+  judul:{id:'Cara Aku Berkarya',en:'How I Create'},
+  subjudul:{id:'Menghidupkan ide lewat visual.',en:'Bringing ideas to life through visuals.'},
+  deskripsi:{id:'Aku suka mengubah ide menjadi cerita visual. Dari mendesain materi pemasaran sampai mengeksplorasi layout dan identitas visual, aku percaya desain yang baik membuat komunikasi lebih berdampak.',en:'I love transforming ideas into visual stories. From designing marketing materials to exploring layouts and visual identities, I believe good design makes communication more impactful.'}},
+ {ikon:'🎬',warna:'#55db9c',kata:'Content Creation · Video Editing · Storytelling',
+  judul:{id:'Cara Aku Bercerita',en:'How I Tell Stories'},
+  subjudul:{id:'Membuat cerita yang menarik perhatian.',en:'Creating stories that capture attention.'},
+  deskripsi:{id:'Aku tertarik membuat konten yang menarik lewat storytelling, video editing, dan ide kreatif yang membuat pesan lebih mudah dipahami.',en:'I’m interested in creating engaging content through storytelling, video editing, and creative ideas that make messages easier to connect with.'}},
+ {ikon:'✨',warna:'#7dbbff',kata:'Event Management · Collaboration · Creative Projects',
+  judul:{id:'Cara Aku Berkolaborasi',en:'How I Collaborate'},
+  subjudul:{id:'Mewujudkan momen dan ide.',en:'Making moments and ideas happen.'},
+  deskripsi:{id:'Aku senang terlibat dalam proyek kreatif, berkolaborasi dengan banyak orang, dan mengubah ide menjadi pengalaman yang menyatukan.',en:'I enjoy being involved in creative projects, collaborating with people, and turning ideas into experiences that bring people together.'}}
+];
+const stiker=()=>`<div class="stik">${KARTU.map((d,i)=>{const c=(D.kartu||[])[i]||{},g=f=>c[f]?.[L?'en':'id']||d[f][L?'en':'id'],img=c.gambar;
+ return `<div class="fc" style="--c:${c.warna||d.warna}"><button type="button" aria-expanded="false" aria-label="${t('Buka kartu: ','Open card: ')}${g('judul')}" data-label="${t('Buka kartu: ','Open card: ')}${g('judul')}"><span class="muka depan" aria-hidden="true">${img?`<img src="${img}" alt="">`:c.ikon||d.ikon}</span><span class="muka belakang" aria-hidden="true"><span class="j">${g('judul')}</span><span class="s">${g('subjudul')}</span><span>${g('deskripsi')}</span><span class="kk">${c.kata||d.kata}</span></span></button></div>`}).join('')}</div>`;
+const balik=(k,on)=>{k.classList.toggle('on',on);const b=k.querySelector('button');b.setAttribute('aria-expanded',on);on?b.removeAttribute('aria-label'):b.setAttribute('aria-label',b.dataset.label);k.querySelector('.belakang').setAttribute('aria-hidden',!on)};
 const PAGES={
- beranda:()=>`<div class="hero"><div class="stik" aria-hidden="true"><i>📣</i><i>🎨</i><i>🎬</i><i>✦</i></div><div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
+ beranda:()=>`<div class="hero">${stiker()}<div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
   ${marq()}${tools()}
   ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
   ${head(t('Tentang singkat','About me'),split())}
@@ -237,6 +274,8 @@ app.addEventListener('submit',async e=>{
  catch(x){msg.textContent=t('Gagal terkirim, coba lagi ya.','Could not send, please try again.')}
  b.disabled=false;
 });
+app.addEventListener('click',e=>{const k=e.target.closest('.fc');if(k)balik(k,!k.classList.contains('on'))});
+addEventListener('keydown',e=>{if(e.key==='Escape')app.querySelectorAll('.fc.on').forEach(k=>balik(k,false))});
 document.getElementById('lang').onclick=e=>{
  const b=e.target.closest('button');if(!b)return;
  L=+b.dataset.l;try{localStorage.setItem('lang',L)}catch(x){}
