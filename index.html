@@ -111,6 +111,14 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .tools div{display:flex;width:max-content;animation:run 40s linear infinite}
 .tools img{width:48px;height:48px;object-fit:contain;margin-right:56px}
 .split p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+/* ===== KOTAK SARAN ===== */
+.saran{display:grid;gap:12px;max-width:560px;margin-inline:auto}
+.saran input,.saran textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 15px;color:var(--text);font:400 16px var(--font)}
+.saran textarea{min-height:130px;resize:vertical}
+.saran input:focus,.saran textarea:focus{outline:2px solid var(--glow)}
+.saran button{background:var(--accent);border-color:var(--accent);color:#fff;padding:13px}
+.saran [name=botcheck]{display:none}
+.saran p{text-align:center;color:var(--soft);min-height:1.6em}
 </style>
 </head>
 <body>
@@ -149,11 +157,17 @@ const IKON=['qPQT88L4OfVyNu35DSLUGVLSk','aAf8iwcgNU6OZnnrIsxtGGm3K0','M3jv3p0M0f
 const tools=()=>`<div class="tools" aria-hidden="true"><div>${(D.ikon&&D.ikon.length?D.ikon:IKON).map(s=>`<img src="${s}" alt="">`).join('').repeat(8)}</div></div>`;
 const split=()=>`<div class="split">${pic(D.foto,t('Foto kamu','Your photo'))}<p class="muted">${about()}</p></div>`;
 
+const saran=()=>`<section class="wrap"><h2 style="text-align:center">${t('Punya saran buatku?','Any feedback for me?')}</h2><form class="saran">
+ <input name="name" placeholder="${t('Nama (boleh dikosongkan)','Name (optional)')}" aria-label="${t('Nama','Name')}">
+ <textarea name="message" required placeholder="${t('Tulis saranmu di sini','Write your feedback here')}" aria-label="${t('Saran','Feedback')}"></textarea>
+ <input type="checkbox" name="botcheck" tabindex="-1">
+ <button type="submit">${t('Kirim saran','Send feedback')}</button><p role="status"></p></form></section>`;
 const PAGES={
  beranda:()=>`<div class="hero"><div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
   ${marq()}${tools()}
   ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
   ${head(t('Tentang singkat','About me'),split())}
+  ${saran()}
   <section class="wrap" style="text-align:center"><h2>${D.ajakan?.[L?'en':'id']||t('Lagi cari orang marketing? Ayo ngobrol.','Looking for a marketer? Let’s talk.')}</h2>${contact()}</section>`,
  karya:()=>head(t('Karya','Work'),cards(KARYA)),
  tentang:()=>head(t('Tentang','About'),split())
@@ -166,7 +180,7 @@ const PAGES={
   +head(t('Keahlian','Skills'),rows([
    [t('Marketing & desain','Marketing & design'),'Canva, Photoshop, Figma'],['Video','Premiere Pro, After Effects, CapCut'],
    [t('Data & dokumen','Data & documents'),'Excel, PowerPoint, Word'],[t('Bahasa','Languages'),t('Indonesia (asli), Inggris (dasar)','Indonesian (native), English (basic)')]])),
- kontak:()=>`<div class="hero"><div class="wrap"><h1>${t('Ayo ngobrol.','Let’s talk.')}</h1><p class="lead">${D.email}</p>${contact()}</div></div>`
+ kontak:()=>`<div class="hero"><div class="wrap"><h1>${t('Ayo ngobrol.','Let’s talk.')}</h1><p class="lead">${D.email}</p>${contact()}</div></div>${saran()}`
 };
 const detail=k=>{const labels=[['Brief','Brief'],['Peranku','My role'],['Yang dikerjakan','What I did'],['Hasil','Results']];
  return head(k.judul[L],`<p class="muted">${k.kat[L]}</p><div style="margin:20px 0">${pic(k.foto,t('Foto utama','Main photo'))}</div><div class="grid">${(k.galeri||[]).map(s=>pic(s)).join('')}</div>${rows(k.isi.map((v,i)=>[labels[i][L],v[L]]).filter(r=>r[1]))}<div class="btns"><a class="btn" href="#karya">← ${t('Semua karya','All work')}</a></div>`)};
@@ -196,6 +210,16 @@ function show(top){
  nav.classList.remove('show');foot();
  if(top!==false){reveal();app.style.animation='none';app.offsetWidth;app.style.animation='';scrollTo({top:0,behavior:'instant'})}
 }
+app.addEventListener('submit',async e=>{
+ e.preventDefault();const f=e.target,msg=f.querySelector('p'),b=f.querySelector('button'),v=Object.fromEntries(new FormData(f));
+ if(v.botcheck)return;
+ if(!D.formkey){location.href=`mailto:${D.email}?subject=${encodeURIComponent('Saran portofolio')}&body=${encodeURIComponent(v.message+'\n\n'+v.name)}`;return}
+ b.disabled=true;msg.textContent=t('Mengirim…','Sending…');
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:D.formkey,subject:'Saran portofolio',name:v.name||'Anonim',message:v.message})});
+  if(!(await r.json()).success)throw 0;f.reset();msg.textContent=t('Terima kasih, saranmu sudah terkirim.','Thank you, your feedback was sent.')}
+ catch(x){msg.textContent=t('Gagal terkirim, coba lagi ya.','Could not send, please try again.')}
+ b.disabled=false;
+});
 document.getElementById('lang').onclick=e=>{
  const b=e.target.closest('button');if(!b)return;
  L=+b.dataset.l;try{localStorage.setItem('lang',L)}catch(x){}
