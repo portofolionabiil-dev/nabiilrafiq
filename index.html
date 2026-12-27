@@ -167,8 +167,8 @@ const PAGES={
   ${marq()}${tools()}
   ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
   ${head(t('Tentang singkat','About me'),split())}
-  ${saran()}
-  <section class="wrap" style="text-align:center"><h2>${D.ajakan?.[L?'en':'id']||t('Lagi cari orang marketing? Ayo ngobrol.','Looking for a marketer? Let’s talk.')}</h2>${contact()}</section>`,
+   <section class="wrap" style="text-align:center"><h2>${D.ajakan?.[L?'en':'id']||t('Lagi cari orang marketing? Ayo ngobrol.','Looking for a marketer? Let’s talk.')}</h2>${contact()}</section>
+  ${saran()}`,
  karya:()=>head(t('Karya','Work'),cards(KARYA)),
  tentang:()=>head(t('Tentang','About'),split())
   +head(t('Pengalaman','Experience'),exp())
