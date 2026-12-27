@@ -35,6 +35,7 @@ content:
       - { name: linkedin, label: Link LinkedIn, type: string }
       - { name: instagram, label: Link Instagram, type: string }
       - { name: youtube, label: Link YouTube, type: string }
+      - { name: formkey, label: Kunci form saran (Web3Forms), type: string }
       - name: karya
         label: Karya
         type: object
