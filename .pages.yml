@@ -50,3 +50,15 @@ content:
           - { name: peran, label: Peranku, component: dua }
           - { name: dikerjakan, label: Yang dikerjakan, component: dua }
           - { name: hasil, label: Hasil, component: dua }
+      - name: kartu
+        label: Kartu stiker (maks 4)
+        type: object
+        list: true
+        fields:
+          - { name: ikon, label: Ikon emoji, type: string }
+          - { name: gambar, label: Ikon gambar (opsional), type: image }
+          - { name: warna, label: Kode warna, type: string }
+          - { name: judul, label: Judul, component: dua }
+          - { name: subjudul, label: Subjudul, component: dua }
+          - { name: deskripsi, label: Deskripsi, component: dua }
+          - { name: kata, label: Kata kunci, type: string }
