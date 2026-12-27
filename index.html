@@ -215,7 +215,7 @@ app.addEventListener('submit',async e=>{
  if(v.botcheck)return;
  if(!D.formkey){location.href=`mailto:${D.email}?subject=${encodeURIComponent('Saran portofolio')}&body=${encodeURIComponent(v.message+'\n\n'+v.name)}`;return}
  b.disabled=true;msg.textContent=t('Mengirim…','Sending…');
- try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:D.formkey,subject:'Saran portofolio',name:v.name||'Anonim',message:v.message})});
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:D.formkey,name:v.name||'Anonim',message:v.message})});
   if(!(await r.json()).success)throw 0;f.reset();msg.textContent=t('Terima kasih, saranmu sudah terkirim.','Thank you, your feedback was sent.')}
  catch(x){msg.textContent=t('Gagal terkirim, coba lagi ya.','Could not send, please try again.')}
  b.disabled=false;
