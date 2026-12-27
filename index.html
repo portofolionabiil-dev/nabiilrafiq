@@ -145,7 +145,9 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .fc .muka{position:absolute;inset:0;border-radius:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 14px 30px #0007}
 .fc .depan{display:grid;place-items:center;background:var(--c);border:2px solid #000;color:#000;font-size:clamp(26px,4vw,44px)}
 .fc .depan img{width:60%;height:60%;object-fit:contain}
-.fc .depan::after{content:"↻";position:absolute;right:-6px;bottom:-6px;width:22px;height:22px;border-radius:50%;background:#fff;color:#000;font:700 14px/22px var(--font);text-align:center}
+.fc .depan::after{content:"";position:absolute;right:-2px;bottom:-2px;width:32%;height:32%;background:linear-gradient(135deg,#ffffffb3 50%,var(--bg) 50%);border-top:2px solid #000;border-left:2px solid #000;border-radius:10px 0 0 0}
+.stik.intip .fc:first-child:not(.on) button{animation:intip 1.6s ease-in-out 1.2s 1}
+@keyframes intip{40%,60%{transform:rotateY(42deg)}}
 .fc .belakang{transform:rotateY(180deg);display:block;overflow:auto;padding:20px;background:#f5f7fa;border-top:8px solid var(--c);color:#10131a;text-align:left;font-weight:400;font-size:14px;line-height:1.5}
 .fc .belakang span{display:block;margin-bottom:8px}
 .fc .j{font-size:20px;font-weight:800;line-height:1.2}
@@ -213,7 +215,8 @@ const KARTU=[
   subjudul:{id:'Mewujudkan momen dan ide.',en:'Making moments and ideas happen.'},
   deskripsi:{id:'Aku senang terlibat dalam proyek kreatif, berkolaborasi dengan banyak orang, dan mengubah ide menjadi pengalaman yang menyatukan.',en:'I enjoy being involved in creative projects, collaborating with people, and turning ideas into experiences that bring people together.'}}
 ];
-const stiker=()=>`<div class="stik">${KARTU.map((d,i)=>{const c=(D.kartu||[])[i]||{},g=f=>c[f]?.[L?'en':'id']||d[f][L?'en':'id'],img=c.gambar;
+let sudahIntip=false;
+const stiker=()=>`<div class="stik${sudahIntip?'':(sudahIntip=true,' intip')}">${KARTU.map((d,i)=>{const c=(D.kartu||[])[i]||{},g=f=>c[f]?.[L?'en':'id']||d[f][L?'en':'id'],img=c.gambar;
  return `<div class="fc" style="--c:${c.warna||d.warna}"><button type="button" aria-expanded="false" aria-label="${t('Buka kartu: ','Open card: ')}${g('judul')}" data-label="${t('Buka kartu: ','Open card: ')}${g('judul')}"><span class="muka depan" aria-hidden="true">${img?`<img src="${img}" alt="">`:c.ikon||d.ikon}</span><span class="muka belakang" aria-hidden="true"><span class="j">${g('judul')}</span><span class="s">${g('subjudul')}</span><span>${g('deskripsi')}</span><span class="kk">${c.kata||d.kata}</span></span></button></div>`}).join('')}</div>`;
 const balik=(k,on)=>{k.classList.toggle('on',on);const b=k.querySelector('button');b.setAttribute('aria-expanded',on);on?b.removeAttribute('aria-label'):b.setAttribute('aria-label',b.dataset.label);k.querySelector('.belakang').setAttribute('aria-hidden',!on)};
 const PAGES={
@@ -274,7 +277,7 @@ app.addEventListener('submit',async e=>{
  catch(x){msg.textContent=t('Gagal terkirim, coba lagi ya.','Could not send, please try again.')}
  b.disabled=false;
 });
-app.addEventListener('click',e=>{const k=e.target.closest('.fc');if(k)balik(k,!k.classList.contains('on'))});
+app.addEventListener('click',e=>{const k=e.target.closest('.fc');if(k){k.parentNode.classList.remove('intip');balik(k,!k.classList.contains('on'))}});
 addEventListener('keydown',e=>{if(e.key==='Escape')app.querySelectorAll('.fc.on').forEach(k=>balik(k,false))});
 document.getElementById('lang').onclick=e=>{
  const b=e.target.closest('button');if(!b)return;
