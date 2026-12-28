@@ -178,7 +178,10 @@
         "/media/Parfum Bublegum.png",
         "/media/Parfum Aqua.png",
         "/media/Parfum Mockup.png"
-      ]
+      ],
+      "hasil": {
+        "id": "- Link Akses Mockup Parfum Lemon: https://www.pacdora.com/share?filter_url=psdliaqihw\n- Link Akses Mockup Bubblegum: https://www.pacdora.com/share?filter_url=ps9xl2kclb\n- Link Akses Mockup Parfum Aqua: "
+      }
     },
     {
       "id": "iduladha",
@@ -193,6 +196,28 @@
       "galeri": [
         "/media/Idul Adha 1.jpg",
         "/media/Idul Adha 2.jpg"
+      ]
+    },
+    {
+      "id": "ramadhan2025",
+      "judul": {
+        "id": "Materi Ramadhan 2025"
+      },
+      "kategori": {
+        "id": "Graphic Design",
+        "en": "Graphic Design"
+      },
+      "foto": "/media/Cover Ramadhan.jpg",
+      "galeri": [
+        "/media/Ramadhan 1.png",
+        "/media/Ramadhan 2.png",
+        "/media/Ramadhan 3.png",
+        "/media/Ramadhan 4.png",
+        "/media/Ramadhan 5.png",
+        "/media/Ramadhan 6.png",
+        "/media/Ramadhan 7.png",
+        "/media/Ramadhan 8.png",
+        "/media/Ramadhan 9.png"
       ]
     }
   ],
