@@ -45,12 +45,12 @@
     {
       "id": "allianz",
       "judul": {
-        "id": "Materi produk Allianz Life",
-        "en": "Allianz Life product materials"
+        "id": "Product Marketing Allianz",
+        "en": "Product Marketing Allianz"
       },
       "kategori": {
-        "id": "Product marketing",
-        "en": "Product marketing"
+        "id": "Marketing",
+        "en": "Marketing"
       },
       "foto": "/media/Cover Product Marketing.png",
       "brief": {
