@@ -166,16 +166,68 @@
   ],
   "kartu": [
     {
-      "warna": "#ffd731"
+      "warna": "#ffd731",
+      "judul": {
+        "id": "Cara Aku Berkomunikasi",
+        "en": "How I Communicate"
+      },
+      "subjudul": {
+        "id": "Membuat informasi lebih jelas dan mudah dipahami.",
+        "en": "Making information clear and easy to understand."
+      },
+      "deskripsi": {
+        "id": "Aku tertarik memahami apa yang perlu disampaikan dan siapa yang menerimanya. Dari materi komunikasi produk hingga kebutuhan agen, aku berusaha menyusun pesan yang jelas, relevan, dan tetap menarik.",
+        "en": "I'm interested in understanding what needs to be communicated and who it's intended for. From product communication materials to agent-related needs, I aim to deliver messages that are clear, relevant, and engaging."
+      },
+      "kata": "Product Marketing · Communication · Collaboration"
     },
     {
-      "warna": "#e9ccff"
+      "warna": "#e9ccff",
+      "judul": {
+        "id": "Cara Aku Bercerita",
+        "en": "How I Tell Stories"
+      },
+      "subjudul": {
+        "id": "Mengubah ide menjadi cerita visual.",
+        "en": "Turning ideas into visual stories."
+      },
+      "deskripsi": {
+        "id": "Melalui desain grafis, video editing, motion graphics, dan konten media sosial, aku mengeksplorasi cara menyampaikan pesan dengan lebih menarik. Bagiku, cerita yang baik bukan hanya menarik dilihat, tetapi juga mudah dipahami.",
+        "en": "Through graphic design, video editing, motion graphics, and social media content, I explore ways to communicate messages more engagingly. To me, good storytelling is not only visually appealing but also easy to understand."
+      },
+      "kata": "Graphic Design · Content Creation · Video Editing · Storytelling "
     },
     {
-      "warna": "#55db9c"
+      "warna": "#55db9c",
+      "judul": {
+        "id": "Cara Aku Berkarya",
+        "en": "How I Create"
+      },
+      "subjudul": {
+        "id": "Merancang visual yang punya tujuan.",
+        "en": "Designing visuals with purpose."
+      },
+      "deskripsi": {
+        "id": "Aku menikmati proses menerjemahkan kebutuhan menjadi desain, mulai dari materi pemasaran hingga employer branding dan kebutuhan event. Aku memperhatikan detail, konsistensi brand, dan bagaimana visual dapat memperkuat pesan.",
+        "en": "I enjoy translating ideas and needs into designs, from marketing materials to employer branding and event visuals. I pay attention to detail, brand consistency, and how each visual can strengthen a message."
+      },
+      "kata": "Visual Design · Branding · Marketing Collateral"
     },
     {
-      "warna": "#7dbbff"
+      "warna": "#7dbbff",
+      "judul": {
+        "id": "Cara Aku Berkolaborasi",
+        "en": "How I Collaborate"
+      },
+      "subjudul": {
+        "id": "Menyatukan ide, orang, dan proses.",
+        "en": "Bringing ideas, people, and processes together."
+      },
+      "deskripsi": {
+        "id": "Aku senang bekerja bersama orang lain, bertukar ide, dan berkoordinasi lintas tim. Pengalamanku memimpin perencanaan dan pelaksanaan event juga mengajarkanku bagaimana mengelola tim, anggaran, dan timeline untuk mencapai tujuan bersama.",
+        "en": "I enjoy working with others, exchanging ideas, and coordinating across teams. My experience leading event planning and execution has also taught me how to manage teams, budgets, and timelines toward a shared goal."
+      },
+      "kata": "Project Management · Team Coordination · Event Management"
     }
   ]
 }
