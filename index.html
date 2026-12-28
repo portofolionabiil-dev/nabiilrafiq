@@ -187,6 +187,12 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .alat.on::after{opacity:1}
 .alat[data-nama=""]::after{display:none}
 @media (hover:hover){.tools:hover div{animation-play-state:paused}.alat:hover::after,.alat:focus-visible::after{opacity:1}}
+/* tombol kontak: biru + kilau hanya saat disentuh / di-hover */
+#app .sosial .btn{position:relative;overflow:hidden;background:#05070bcc;border-color:#ffffff26;color:#fff}
+#app .sosial .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff5,transparent 65%);translate:-100% 0;transition:translate .6s;pointer-events:none}
+#app .sosial .btn:active,#app .sosial .btn:focus-visible{background:var(--accent);border-color:var(--accent)}
+#app .sosial .btn:active::after{translate:100% 0}
+@media (hover:hover){#app .sosial .btn:hover{background:var(--accent);border-color:var(--accent)}#app .sosial .btn:hover::after{translate:100% 0}}
 </style>
 </head>
 <body>
@@ -210,7 +216,7 @@ const ext=(u,x,c='')=>`<a class="${c}" href="${u}" target="_blank" rel="noopener
 const rows=l=>l.map(([a,b])=>`<div class="row"><h3>${a}</h3><p class="muted">${b}</p></div>`).join('');
 const head=(h,s)=>`<section class="wrap"><h2>${h}</h2>${s}</section>`;
 const cards=l=>`<div class="grid">${l.map(k=>`<a class="card" href="#proyek-${k.id}">${pic(k.foto,t('Foto menyusul','Photo coming soon'))}<div><small>${k.kat[L]}</small><h3>${k.judul[L]}</h3></div></a>`).join('')}</div>`;
-const contact=()=>`<div class="btns"><a class="btn main" href="mailto:${D.email}">Email</a>${ext(D.linkedin||'https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn','btn')}${ext(D.instagram||'https://instagram.com/nabiil_rafiq','Instagram','btn')}${ext(D.youtube||'https://www.youtube.com/NNMedia','YouTube','btn')}</div>`;
+const contact=()=>`<div class="btns sosial"><a class="btn main" href="mailto:${D.email}">Email</a>${ext(D.linkedin||'https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn','btn')}${ext(D.instagram||'https://instagram.com/nabiil_rafiq','Instagram','btn')}${ext(D.youtube||'https://www.youtube.com/NNMedia','YouTube','btn')}</div>`;
 const exp=()=>rows([
  ['Product Marketing Intern, Allianz Life Indonesia',t('September 2026 – sekarang','September 2026 – present')],
  ['Creative Designer Intern, ACC',t('Juni 2025 – Mei 2026','June 2025 – May 2026')],
