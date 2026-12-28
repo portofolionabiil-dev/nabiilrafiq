@@ -112,5 +112,19 @@
         "en": "Nearly 300 participants and 26 sponsors."
       }
     }
+  ],
+  "kartu": [
+    {
+      "warna": "#ffd731"
+    },
+    {
+      "warna": "#e9ccff"
+    },
+    {
+      "warna": "#55db9c"
+    },
+    {
+      "warna": "#7dbbff"
+    }
   ]
 }
