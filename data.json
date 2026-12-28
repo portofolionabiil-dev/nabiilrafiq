@@ -73,6 +73,17 @@
         "en": "Graphic design"
       },
       "foto": "/media/Cover Portfolio Nabiil.png",
+      "galeri": [
+        "/media/4.jpg",
+        "/media/5.jpg",
+        "/media/6.jpg",
+        "/media/7.jpg",
+        "/media/8.jpg",
+        "/media/9.jpg",
+        "/media/10.jpg",
+        "/media/11.jpg",
+        "/media/12.jpg"
+      ],
       "brief": {
         "id": "Mendukung kebutuhan komunikasi visual untuk aktivitas employer branding dan rekrutmen perusahaan. Materi dirancang untuk menyampaikan informasi secara menarik sekaligus menjaga konsistensi identitas visual perusahaan di berbagai kanal dan kegiatan.",
         "en": "Supported the company's visual communication needs for employer branding activities and recruitment. The materials were designed to deliver engaging messages while maintaining consistent brand identity across various digital platforms and events."
