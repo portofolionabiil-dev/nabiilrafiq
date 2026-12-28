@@ -184,22 +184,6 @@
     {
       "warna": "#e9ccff",
       "judul": {
-        "id": "Cara Aku Bercerita",
-        "en": "How I Tell Stories"
-      },
-      "subjudul": {
-        "id": "Mengubah ide menjadi cerita visual.",
-        "en": "Turning ideas into visual stories."
-      },
-      "deskripsi": {
-        "id": "Melalui desain grafis, video editing, motion graphics, dan konten media sosial, aku mengeksplorasi cara menyampaikan pesan dengan lebih menarik. Bagiku, cerita yang baik bukan hanya menarik dilihat, tetapi juga mudah dipahami.",
-        "en": "Through graphic design, video editing, motion graphics, and social media content, I explore ways to communicate messages more engagingly. To me, good storytelling is not only visually appealing but also easy to understand."
-      },
-      "kata": "Graphic Design · Content Creation · Video Editing · Storytelling "
-    },
-    {
-      "warna": "#55db9c",
-      "judul": {
         "id": "Cara Aku Berkarya",
         "en": "How I Create"
       },
@@ -212,6 +196,22 @@
         "en": "I enjoy translating ideas and needs into designs, from marketing materials to employer branding and event visuals. I pay attention to detail, brand consistency, and how each visual can strengthen a message."
       },
       "kata": "Visual Design · Branding · Marketing Collateral"
+    },
+    {
+      "warna": "#55db9c",
+      "judul": {
+        "id": "Cara Aku Bercerita",
+        "en": "How I Tell Stories"
+      },
+      "subjudul": {
+        "id": "Mengubah ide menjadi cerita visual.",
+        "en": "Turning ideas into visual stories."
+      },
+      "deskripsi": {
+        "id": "Melalui desain grafis, video editing, motion graphics, dan konten media sosial, aku mengeksplorasi cara menyampaikan pesan dengan lebih menarik. Bagiku, cerita yang baik bukan hanya menarik dilihat, tetapi juga mudah dipahami.",
+        "en": "Through graphic design, video editing, motion graphics, and social media content, I explore ways to communicate messages more engagingly. To me, good storytelling is not only visually appealing but also easy to understand."
+      },
+      "kata": "Graphic Design · Content Creation · Video Editing · Storytelling"
     },
     {
       "warna": "#7dbbff",
