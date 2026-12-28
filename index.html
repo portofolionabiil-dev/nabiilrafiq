@@ -171,6 +171,22 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .fc .depan{clip-path:polygon(0 0,100% 0,100% 68%,68% 100%,0 100%);box-shadow:none}
 .fc .depan::after{right:0;bottom:0;width:32%;height:32%;background:linear-gradient(135deg,#ffffffb3 50%,transparent 50%)}
 .hero.utama .btns .btn:not(.main){background:#05070bcc;border-color:#ffffff26}
+/* tunjuk di stiker, lihat semua, nama tools */
+.tunjuk{position:absolute;right:-18px;bottom:-16px;font-style:normal;font-size:clamp(20px,2.4vw,28px);pointer-events:none;animation:tunjuk 1.8s ease-in-out infinite}
+.fc.on .tunjuk{display:none}
+@keyframes tunjuk{50%{translate:-4px -5px}}
+.semua{text-align:right;margin-top:18px}
+.semua a{font-weight:600;padding:8px 0;display:inline-block;transition:color .25s}
+.semua b{display:inline-block;transition:translate .25s}
+.semua a:hover{color:var(--glow)}.semua a:hover b{translate:6px 0}
+.tools{padding:44px 0 20px}
+.tools .alat{position:relative;border:0;background:none;padding:0;margin-right:56px}
+.tools .alat img{margin:0;display:block}
+.tools.diam div{animation-play-state:paused}
+.alat::after{content:attr(data-nama);position:absolute;left:50%;bottom:calc(100% + 8px);translate:-50% 0;white-space:nowrap;background:#fff;color:#07090d;border-radius:6px;padding:2px 9px;font-size:13px;opacity:0;pointer-events:none}
+.alat.on::after{opacity:1}
+.alat[data-nama=""]::after{display:none}
+@media (hover:hover){.tools:hover div{animation-play-state:paused}.alat:hover::after,.alat:focus-visible::after{opacity:1}}
 </style>
 </head>
 <body>
@@ -206,12 +222,13 @@ const stats=()=>`<div class="wrap stats">${[[100,'','+',t('aset media sosial','s
 const marq=()=>{const w=(D.teks||[]).filter(Boolean),l=w.length?w:['Product Marketing','Graphic Design','Video Editing','Event Management','Content Creation'];return `<div class="marq" aria-hidden="true"><div>${l.map(x=>x+' ✦ ').join('').repeat(8)}</div></div>`};
 /* ===== IKON APLIKASI: ganti/tambah nama file atau link di sini ===== */
 const IKON=['qPQT88L4OfVyNu35DSLUGVLSk','aAf8iwcgNU6OZnnrIsxtGGm3K0','M3jv3p0M0fF1CbmNNG4Kl1S5Io','pqAKHv5kWldQ8PK1EmGcwZFuV8','0JAUNJkyUHCyd0NDLJfiY4cENI0','IbNdP239DHV33tOd3EZVtNP8k'].map(n=>'https://framerusercontent.com/images/'+n+'.png');
-const tools=()=>`<div class="tools" aria-hidden="true"><div>${(D.ikon&&D.ikon.length?D.ikon:IKON).map(s=>`<img src="${s}" alt="">`).join('').repeat(8)}</div></div>`;
+const namaAlat=s=>/framerusercontent/.test(s)?'':decodeURIComponent(s.split('/').pop()).replace(/\.[a-z0-9]+$/i,'').replace(/^logo[\s_-]*/i,'');
+const tools=()=>{const l=D.ikon&&D.ikon.length?D.ikon:IKON;return `<div class="tools"><div>${Array.from({length:8},(_,i)=>l.map(s=>`<button type="button" class="alat" data-nama="${namaAlat(s)}"${i?' tabindex="-1" aria-hidden="true"':` aria-label="${namaAlat(s)}"`}><img src="${s}" alt=""></button>`).join('')).join('')}</div></div>`};
 const split=()=>`<div class="split">${pic(D.foto,t('Foto kamu','Your photo'))}<p class="muted">${about()}</p></div>`;
 
 const saran=()=>`<section class="wrap"><h2 style="text-align:center">${t('Punya saran buatku?','Any feedback for me?')}</h2><form class="saran">
  <input name="name" placeholder="${t('Nama (boleh dikosongkan)','Name (optional)')}" aria-label="${t('Nama','Name')}">
- <textarea name="message" required placeholder="${t('Tulis saranmu di sini','Write your feedback here')}" aria-label="${t('Saran','Feedback')}"></textarea>
+ <textarea name="message" required placeholder="${t('Tulis saranmu di sini (boleh pakai Enter untuk poin)','Write your feedback here (press Enter for points)')}" aria-label="${t('Saran','Feedback')}"></textarea>
  <input type="checkbox" name="botcheck" tabindex="-1">
  <button type="submit">${t('Kirim saran','Send feedback')}</button><p role="status"></p></form></section>`;
 /* ===== ISI KARTU BAWAAN (bisa ditimpa dari Pages CMS) ===== */
@@ -235,7 +252,7 @@ const KARTU=[
 ];
 let sudahIntip=false;
 const stiker=()=>`<div class="stik${sudahIntip?'':(sudahIntip=true,' intip')}">${KARTU.map((d,i)=>{const c=(D.kartu||[])[i]||{},g=f=>c[f]?.[L?'en':'id']||d[f][L?'en':'id'],img=c.gambar;
- return `<div class="fc" style="--c:${c.warna||d.warna}"><button type="button" aria-expanded="false" aria-label="${t('Buka kartu: ','Open card: ')}${g('judul')}" data-label="${t('Buka kartu: ','Open card: ')}${g('judul')}"><span class="muka depan" aria-hidden="true">${img?`<img src="${img}" alt="">`:c.ikon||d.ikon}</span><span class="muka belakang" aria-hidden="true"><span class="j">${g('judul')}</span><span class="s">${g('subjudul')}</span><span>${g('deskripsi')}</span><span class="kk">${c.kata||d.kata}</span></span></button></div>`}).join('')}</div>`;
+ return `<div class="fc" style="--c:${c.warna||d.warna}"><button type="button" aria-expanded="false" aria-label="${t('Buka kartu: ','Open card: ')}${g('judul')}" data-label="${t('Buka kartu: ','Open card: ')}${g('judul')}"><span class="muka depan" aria-hidden="true">${img?`<img src="${img}" alt="">`:c.ikon||d.ikon}</span><span class="muka belakang" aria-hidden="true"><span class="j">${g('judul')}</span><span class="s">${g('subjudul')}</span><span>${g('deskripsi')}</span><span class="kk">${c.kata||d.kata}</span></span></button><i class="tunjuk" aria-hidden="true">👆</i></div>`}).join('')}</div>`;
 const balik=(k,on)=>{k.classList.toggle('on',on);const b=k.querySelector('button');b.setAttribute('aria-expanded',on);on?b.removeAttribute('aria-label'):b.setAttribute('aria-label',b.dataset.label);k.querySelector('.belakang').setAttribute('aria-hidden',!on)};
 const badge=()=>{const u=D.update?.[L?'en':'id']||t('Desember 2026','December 2026');return u.trim()==='-'?'<span></span>':`<div><span class="badge"><b>Update</b>${u}</span></div>`};
 /* ===== LATAR CAHAYA MENGALIR ===== */
@@ -272,7 +289,7 @@ gl_FragColor=vec4(col,1.);}`]].forEach(([k,s])=>{const h=gl.createShader(k);gl.s
 const PAGES={
  beranda:()=>`<div class="hero utama">${stiker()}<div class="wrap">${badge()}<h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
   ${marq()}${tools()}
-  ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
+  ${head(t('Karya pilihan','Selected work'),cards(KARYA.slice(0,3))+`<p class="semua"><a href="#karya">${t('Lihat semua karya','View all work')} <b>→</b></a></p>`)}
   ${head(t('Tentang singkat','About me'),split())}
    <section class="wrap" style="text-align:center"><h2>${D.ajakan?.[L?'en':'id']||t('Lagi cari orang marketing? Ayo ngobrol.','Looking for a marketer? Let’s talk.')}</h2>${contact()}</section>
   ${saran()}`,
@@ -287,7 +304,7 @@ const PAGES={
   +head(t('Keahlian','Skills'),rows([
    [t('Marketing & desain','Marketing & design'),'Canva, Photoshop, Figma'],['Video','Premiere Pro, After Effects, CapCut'],
    [t('Data & dokumen','Data & documents'),'Excel, PowerPoint, Word'],[t('Bahasa','Languages'),t('Indonesia (asli), Inggris (dasar)','Indonesian (native), English (basic)')]])),
- kontak:()=>`<div class="hero"><div class="wrap"><h1>${t('Ayo ngobrol.','Let’s talk.')}</h1><p class="lead">${D.email}</p>${contact()}</div></div>${saran()}`
+ kontak:()=>`<div class="hero utama"><div class="wrap"><h1>${t('Ayo ngobrol.','Let’s talk.')}</h1><p class="lead">${D.email}</p>${contact()}</div></div>${saran()}`
 };
 const detail=k=>{const labels=[['Brief','Brief'],['Peranku','My role'],['Yang dikerjakan','What I did'],['Hasil','Results']];
  return head(k.judul[L],`<p class="muted">${k.kat[L]}</p><div class="utuh" style="margin:20px 0">${pic(k.foto,t('Foto utama','Main photo'))}</div><div class="grid utuh">${(k.galeri||[]).map(s=>pic(s)).join('')}</div>${rows(k.isi.map((v,i)=>[labels[i][L],v[L]]).filter(r=>r[1]))}<div class="btns"><a class="btn" href="#karya">← ${t('Semua karya','All work')}</a></div>`)};
@@ -330,6 +347,7 @@ app.addEventListener('submit',async e=>{
 });
 app.addEventListener('click',e=>{const k=e.target.closest('.fc');if(k){k.parentNode.classList.remove('intip');balik(k,!k.classList.contains('on'))}});
 addEventListener('keydown',e=>{if(e.key==='Escape')app.querySelectorAll('.fc.on').forEach(k=>balik(k,false))});
+addEventListener('click',e=>{const a=e.target.closest('.alat'),baru=a&&!a.classList.contains('on');app.querySelectorAll('.alat.on').forEach(x=>x.classList.remove('on'));if(baru)a.classList.add('on');app.querySelector('.tools')?.classList.toggle('diam',!!baru)});
 document.getElementById('lang').onclick=e=>{
  const b=e.target.closest('button');if(!b)return;
  L=+b.dataset.l;try{localStorage.setItem('lang',L)}catch(x){}
