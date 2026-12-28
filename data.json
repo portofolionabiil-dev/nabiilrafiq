@@ -112,24 +112,50 @@
         "en": "PORSENI Tanjung Barat Vol. 3"
       },
       "kategori": {
-        "id": "Video & event",
-        "en": "Video & events"
+        "id": "Project Management",
+        "en": "Project Management"
       },
+      "galeri": [
+        "/media/1.jpg",
+        "/media/2.jpg",
+        "/media/3.jpg",
+        "/media/Porseni 4.jpg",
+        "/media/Porseni 5.jpg",
+        "/media/Porseni 6.jpg",
+        "/media/Porseni 7.jpg",
+        "/media/Porseni 8.jpg",
+        "/media/Porseni 9.jpg",
+        "/media/Porseni 10.jpg",
+        "/media/Porseni 11.jpg",
+        "/media/Porseni 12.jpg",
+        "/media/Porseni 13.jpg",
+        "/media/Porseni 14.jpg",
+        "/media/Porseni 15.jpg",
+        "/media/Porseni 16.jpg",
+        "/media/Porseni 17.jpg",
+        "/media/Porseni 18.jpg",
+        "/media/Porseni 19.jpg",
+        "/media/Porseni 20.jpg",
+        "/media/Porseni 21.jpg",
+        "/media/Porseni 22.jpg",
+        "/media/Porseni 23.jpg",
+        "/media/Porseni 24.jpg"
+      ],
       "brief": {
-        "id": "Acara komunitas Karang Taruna Tanjung Barat.",
-        "en": "A community event by the Tanjung Barat youth organization."
+        "id": "PORSENI Tanjung Barat merupakan kegiatan Karang Taruna Kelurahan Tanjung Barat yang membutuhkan perencanaan dan koordinasi menyeluruh agar seluruh rangkaian acara dapat berjalan sesuai tujuan, jadwal, dan kebutuhan pelaksanaannya.",
+        "en": "PORSENI Tanjung Barat is an event organized by the Tanjung Barat Subdistrict Youth Organization (Karang Taruna) that requires comprehensive planning and coordination to ensure the entire series of activities runs smoothly according to its objectives, schedule, and operational needs."
       },
       "peran": {
-        "id": "Project Manager, Januari – Agustus 2026.",
-        "en": "Project Manager, January – August 2026."
+        "id": "Project Manager, Januari – Agustus 2026.\nMemimpin perencanaan hingga pelaksanaan acara secara menyeluruh sebagai Project Manager. Bertanggung jawab atas pengelolaan tim lintas divisi, anggaran, dan timeline proyek untuk memastikan seluruh rangkaian kegiatan berjalan sesuai tujuan.",
+        "en": "Project Manager, January – August 2026.\nLed the end-to-end planning and execution of the event as Project Manager. Oversaw cross-functional committees, budgeting, and project timelines to ensure all activities were aligned with the event's objectives."
       },
       "dikerjakan": {
-        "id": "Memimpin perencanaan sampai pelaksanaan, mengelola kepanitiaan, anggaran, dan timeline.",
-        "en": "Led planning through execution and managed committees, budget, and timeline."
+        "id": "- Memimpin proses perencanaan dan pelaksanaan acara dari tahap persiapan hingga selesai.\n- Mengarahkan dan mengoordinasikan panitia lintas divisi dalam menjalankan tanggung jawab masing-masing.\n- Mengelola anggaran dan memantau timeline untuk memastikan setiap tahapan berjalan sesuai rencana.\n- Menjaga koordinasi dan kolaborasi antaranggota panitia selama proses persiapan hingga pelaksanaan.\n- Memastikan seluruh rangkaian kegiatan berjalan selaras dengan tujuan komunitas.",
+        "en": "- Led the overall event planning and execution from preparation through completion.\n- Directed and coordinated cross-functional committees to ensure each team fulfilled its responsibilities.\n- Managed the event budget and monitored project timelines to keep activities on track.\n- Maintained effective communication and collaboration among committee members throughout the project.\n- Ensured all event activities remained aligned with the community's objectives."
       },
       "hasil": {
-        "id": "Hampir 300 peserta dan 26 sponsor.",
-        "en": "Nearly 300 participants and 26 sponsors."
+        "id": "- Berhasil memimpin pelaksanaan kegiatan yang melibatkan hampir 300 peserta.\n- Mengelola dan mengoordinasikan tim pelaksana dengan dukungan 26 sponsor.\n- Menjalankan perencanaan dan pengelolaan proyek secara menyeluruh hingga tahap pelaksanaan.",
+        "en": "- Successfully led the execution of a community event involving nearly 300 participants.\n- Managed and coordinated the event team with the support of 26 sponsors.\n- Oversaw the overall project planning and management through successful event execution."
       }
     }
   ],
