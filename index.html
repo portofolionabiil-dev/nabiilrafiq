@@ -229,6 +229,13 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 #lihat .mundur{bottom:14px;left:calc(50% - 100px)}
 #lihat .maju{bottom:14px;right:calc(50% - 100px)}
 #lihat .nomor{position:absolute;bottom:26px;width:100%;text-align:center;pointer-events:none}
+/* bingkai foto: ikon perbesar + tulisan saat di-hover */
+.bingkai{position:relative;display:block;overflow:hidden;border-radius:12px;transition:translate .3s}
+.utuh img.ph{cursor:pointer;transition:filter .3s}
+.bingkai::before{content:"⤢";position:absolute;top:8px;right:8px;z-index:1;width:30px;height:30px;border-radius:50%;background:#05070bcc;border:1px solid #ffffff40;color:#fff;font-size:17px;line-height:28px;text-align:center;pointer-events:none}
+.bingkai::after{content:attr(data-teks);position:absolute;left:50%;top:50%;translate:-50% -30%;z-index:1;padding:7px 18px;border-radius:999px;background:#05070be6;border:1px solid #ffffff40;color:#fff;font-weight:600;font-size:15px;opacity:0;pointer-events:none;transition:opacity .3s,translate .3s}
+.bingkai:focus-within::after{opacity:1;translate:-50% -50%}
+@media (hover:hover){.bingkai:hover{translate:0 -4px}.bingkai:hover img.ph{filter:brightness(.55)}.bingkai:hover::after{opacity:1;translate:-50% -50%}}
 </style>
 </head>
 <body>
@@ -376,7 +383,7 @@ function show(top){
  document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===L));
  app.innerHTML=k?detail(k):(PAGES[h]||PAGES.beranda)();
  nav.classList.remove('show');foot();
- app.querySelectorAll('.utuh img.ph').forEach(i=>{i.tabIndex=0;i.setAttribute('role','button');i.setAttribute('aria-label',t('Perbesar foto','Enlarge photo'))});
+ app.querySelectorAll('.utuh img.ph').forEach(i=>{i.tabIndex=0;i.setAttribute('role','button');i.setAttribute('aria-label',t('Perbesar foto','Enlarge photo'));const w=document.createElement('span');w.className='bingkai';w.dataset.teks=t('Perbesar','Enlarge');i.replaceWith(w);w.append(i)});
  const hu=app.querySelector('.hero.utama');if(hu&&gl){hu.prepend(cv);hu.classList.add('gl')}
  if(top!==false){reveal();app.style.animation='none';app.offsetWidth;app.style.animation='';scrollTo({top:0,behavior:'instant'})}
 }
