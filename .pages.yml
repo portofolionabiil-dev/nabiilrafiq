@@ -25,9 +25,9 @@ content:
           - { name: font, label: Font, type: select, options: { values: [Figtree, Inter, Poppins, Plus Jakarta Sans] } }
       - { name: email, label: Email, type: string }
       - { name: cv, label: Link CV, type: string }
-      - { name: foto, label: Foto diri, type: image }
-      - { name: ikon, label: Ikon aplikasi, type: image, list: true }
-      - { name: logo, label: "Logo (header, footer, favicon)", type: image }
+      - { name: foto, label: Foto diri, type: image, description: "Rasio 4:3 mendatar, 1200x900 px, maksimal 500 KB. Posisikan wajah di tengah." }
+      - { name: ikon, label: Ikon aplikasi, type: image, list: true, description: "PNG kotak transparan 200x200 px, maksimal 50 KB." }
+      - { name: logo, label: "Logo (header, footer, favicon)", type: image, description: "PNG putih transparan, sekitar 600x300 px, maksimal 200 KB. Dipakai di header, footer, favicon." }
       - { name: teks, label: Teks berjalan, type: string, list: true }
       - { name: hero, label: Kalimat pembuka, component: dua }
       - { name: about, label: Tentang, component: dua }
@@ -44,8 +44,8 @@ content:
           - { name: id, label: "ID unik (tanpa spasi)", type: string }
           - { name: judul, label: Judul, component: dua }
           - { name: kategori, label: Kategori, component: dua }
-          - { name: foto, label: Foto utama, type: image }
-          - { name: galeri, label: Galeri, type: image, list: true }
+          - { name: foto, label: Foto utama, type: image, description: "Ideal 1600x1200 px (4:3), maksimal 700 KB. Di kartu karya dipotong 4:3, di halaman detail tampil utuh." }
+          - { name: galeri, label: Galeri, type: image, list: true, description: "Sisi terpanjang 1600 px, maksimal 500 KB per foto. Tampil utuh." }
           - { name: brief, label: Brief, component: dua }
           - { name: peran, label: Peranku, component: dua }
           - { name: dikerjakan, label: Yang dikerjakan, component: dua }
@@ -56,7 +56,7 @@ content:
         list: true
         fields:
           - { name: ikon, label: Ikon emoji, type: string }
-          - { name: gambar, label: Ikon gambar (opsional), type: image }
+          - { name: gambar, label: Ikon gambar (opsional), type: image, description: "PNG kotak transparan 200x200 px, maksimal 50 KB." }
           - { name: warna, label: Kode warna, type: string }
           - { name: judul, label: Judul, component: dua }
           - { name: subjudul, label: Subjudul, component: dua }
