@@ -159,6 +159,14 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .fc .j{font-size:20px;font-weight:800;line-height:1.2}
 .fc .s{font-weight:600}
 .fc .kk{font-size:12px;font-weight:600;color:#3d4766;border-top:1px solid #cdd2e0;padding-top:8px}
+/* ===== LATAR CAHAYA + BADGE UPDATE ===== */
+.hero>canvas.latar{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.hero.gl::before{display:none}
+.hero.utama h1,.hero.utama .lead{text-shadow:0 2px 18px #000c}
+.hero.utama .lead{color:var(--text)}
+.hero .wrap>:nth-child(4){animation-delay:.45s}
+.badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:4px 12px 4px 4px;border-radius:999px;background:#05070bcc;border:1px solid #ffffff26;font-size:13px}
+.badge b{background:var(--accent);color:#fff;border-radius:999px;padding:2px 10px}
 </style>
 </head>
 <body>
@@ -225,8 +233,40 @@ let sudahIntip=false;
 const stiker=()=>`<div class="stik${sudahIntip?'':(sudahIntip=true,' intip')}">${KARTU.map((d,i)=>{const c=(D.kartu||[])[i]||{},g=f=>c[f]?.[L?'en':'id']||d[f][L?'en':'id'],img=c.gambar;
  return `<div class="fc" style="--c:${c.warna||d.warna}"><button type="button" aria-expanded="false" aria-label="${t('Buka kartu: ','Open card: ')}${g('judul')}" data-label="${t('Buka kartu: ','Open card: ')}${g('judul')}"><span class="muka depan" aria-hidden="true">${img?`<img src="${img}" alt="">`:c.ikon||d.ikon}</span><span class="muka belakang" aria-hidden="true"><span class="j">${g('judul')}</span><span class="s">${g('subjudul')}</span><span>${g('deskripsi')}</span><span class="kk">${c.kata||d.kata}</span></span></button></div>`}).join('')}</div>`;
 const balik=(k,on)=>{k.classList.toggle('on',on);const b=k.querySelector('button');b.setAttribute('aria-expanded',on);on?b.removeAttribute('aria-label'):b.setAttribute('aria-label',b.dataset.label);k.querySelector('.belakang').setAttribute('aria-hidden',!on)};
+const badge=()=>{const u=D.update?.[L?'en':'id']||t('Desember 2026','December 2026');return u.trim()==='-'?'<span></span>':`<div><span class="badge"><b>Update</b>${u}</span></div>`};
+/* ===== LATAR CAHAYA MENGALIR ===== */
+const cv=document.createElement('canvas');cv.className='latar';cv.setAttribute('aria-hidden','true');
+let gl=null;
+const rgb=(x,d)=>{const m=/^#?([0-9a-f]{6})$/i.exec((x||'').trim()),n=parseInt(m?m[1]:d,16);return[(n>>16)/255,(n>>8&255)/255,(n&255)/255]};
+function latar(d){
+ const o=Number(d.opacity??100);cv.style.opacity=Math.max(0,Math.min(isNaN(o)?100:o,100))/100;
+ gl=cv.getContext&&cv.getContext('webgl');if(!gl)return;
+ const P=gl.createProgram();
+ [[gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'],[gl.FRAGMENT_SHADER,`precision mediump float;uniform vec2 r;uniform float t;uniform vec3 c,bg;
+float band(float w){float f=fract(w);return pow(smoothstep(.15,.93,f),2.2)*(1.-smoothstep(.93,1.,f));}
+void main(){vec2 u=gl_FragCoord.xy/r;vec2 p=vec2(u.x*r.x/r.y,u.y);
+float x=p.x+p.y*.55+.22*sin(p.y*2.2+t*.45)+.14*sin((p.x-p.y)*2.6-t*.33);
+float a=band(x*.62-t*.045),b=band(x*1.15+.4+.1*sin(p.y*3.+t*.3)-t*.03);
+float side=.35+.65*smoothstep(.1,.9,u.x);
+vec3 col=mix(bg,c,clamp(a*1.2+b*.45,0.,1.)*side);
+col=mix(col,mix(c,vec3(1.),.6),a*a*side);
+col=mix(col,bg,.45*exp(-6.*dot(u-.5,u-.5)));
+gl_FragColor=vec4(col,1.);}`]].forEach(([k,s])=>{const h=gl.createShader(k);gl.shaderSource(h,s);gl.compileShader(h);gl.attachShader(P,h)});
+ gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS)){gl=null;return}
+ gl.useProgram(P);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+ const U=n=>gl.getUniformLocation(P,n),R=U('r'),T=U('t'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ gl.uniform3fv(U('c'),rgb(d.warnalatar,'3674b5'));gl.uniform3fv(U('bg'),rgb(d.tampilan.bg,'07090d'));
+ let lama='';
+ const gambar=ms=>{requestAnimationFrame(gambar);
+  if(!cv.isConnected||cv.getBoundingClientRect().bottom<0)return;
+  const w=Math.round(cv.clientWidth*.75),h=Math.round(cv.clientHeight*.75);if(!w)return;
+  if(still&&lama===w+'x'+h)return;
+  if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;gl.viewport(0,0,w,h)}lama=w+'x'+h;
+  gl.uniform2f(R,w,h);gl.uniform1f(T,(still?0:ms/1000)+4);gl.drawArrays(gl.TRIANGLES,0,3)};
+ requestAnimationFrame(gambar);
+}
 const PAGES={
- beranda:()=>`<div class="hero">${stiker()}<div class="wrap"><h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
+ beranda:()=>`<div class="hero utama">${stiker()}<div class="wrap">${badge()}<h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
   ${marq()}${tools()}
   ${head(t('Karya pilihan','Selected work'),cards(KARYA))}
   ${head(t('Tentang singkat','About me'),split())}
@@ -271,6 +311,7 @@ function show(top){
  document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===L));
  app.innerHTML=k?detail(k):(PAGES[h]||PAGES.beranda)();
  nav.classList.remove('show');foot();
+ const hu=app.querySelector('.hero.utama');if(hu&&gl){hu.prepend(cv);hu.classList.add('gl')}
  if(top!==false){reveal();app.style.animation='none';app.offsetWidth;app.style.animation='';scrollTo({top:0,behavior:'instant'})}
 }
 app.addEventListener('submit',async e=>{
@@ -292,7 +333,7 @@ document.getElementById('lang').onclick=e=>{
 };
 document.getElementById('menu').onclick=()=>nav.classList.toggle('show');
 fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
- D=d;CV=d.cv;document.body.classList.toggle('seru',d.efek!=='normal');
+ D=d;CV=d.cv;latar(d);document.body.classList.toggle('seru',d.efek!=='normal');
  if(d.logo){document.querySelector('.logo').innerHTML=`<img src="${d.logo}" alt="Nabiil Rafiq"><span>Nabiil Rafiq</span>`;const f=document.querySelector('link[rel="icon"]');if(f){f.removeAttribute('type');f.href=d.logo}}
 const s=document.documentElement.style,T=d.tampilan;
  ['bg','text','accent','glow'].forEach(k=>T[k]&&s.setProperty('--'+k,T[k]));
