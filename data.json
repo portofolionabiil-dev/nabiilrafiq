@@ -179,6 +179,21 @@
         "/media/Parfum Aqua.png",
         "/media/Parfum Mockup.png"
       ]
+    },
+    {
+      "id": "iduladha",
+      "judul": {
+        "id": "Materi Idul Adha 2025"
+      },
+      "kategori": {
+        "id": "Graphic Design",
+        "en": "Graphic Design"
+      },
+      "foto": "/media/Cover Idul Adha.jpg",
+      "galeri": [
+        "/media/Idul Adha 1.jpg",
+        "/media/Idul Adha 2.jpg"
+      ]
     }
   ],
   "kartu": [
