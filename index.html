@@ -182,17 +182,29 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .tools{padding:44px 0 20px}
 .tools .alat{position:relative;border:0;background:none;padding:0;margin-right:56px}
 .tools .alat img{margin:0;display:block}
-.tools.diam div{animation-play-state:paused}
 .alat::after{content:attr(data-nama);position:absolute;left:50%;bottom:calc(100% + 8px);translate:-50% 0;white-space:nowrap;background:#fff;color:#07090d;border-radius:6px;padding:2px 9px;font-size:13px;opacity:0;pointer-events:none}
 .alat.on::after{opacity:1}
 .alat[data-nama=""]::after{display:none}
-@media (hover:hover){.tools:hover div{animation-play-state:paused}.alat:hover::after,.alat:focus-visible::after{opacity:1}}
+@media (hover:hover){.alat:hover::after,.alat:focus-visible::after{opacity:1}}
 /* tombol kontak: biru + kilau hanya saat disentuh / di-hover */
 #app .sosial .btn{position:relative;overflow:hidden;background:#05070bcc;border-color:#ffffff26;color:#fff}
 #app .sosial .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff5,transparent 65%);translate:-100% 0;transition:translate .6s;pointer-events:none}
 #app .sosial .btn:active,#app .sosial .btn:focus-visible{background:var(--accent);border-color:var(--accent)}
 #app .sosial .btn:active::after{translate:100% 0}
 @media (hover:hover){#app .sosial .btn:hover{background:var(--accent);border-color:var(--accent)}#app .sosial .btn:hover::after{translate:100% 0}}
+/* logo tools ikut pop up */
+.tools{padding:54px 0 22px}
+.alat::after{bottom:calc(100% + 16px);translate:-50% 6px;transition:opacity .25s,translate .35s cubic-bezier(.3,1.8,.5,1)}
+.alat.on::after{translate:-50% 0}
+.tools .alat img{transition:transform .45s cubic-bezier(.3,1.8,.5,1),filter .3s}
+.tools .alat.on img{transform:translateY(-5px) scale(1.3) rotate(-6deg);filter:drop-shadow(0 8px 14px color-mix(in srgb,var(--glow) 55%,transparent))}
+@media (hover:hover){.alat:hover::after,.alat:focus-visible::after{translate:-50% 0}.tools .alat:hover img,.tools .alat:focus-visible img{transform:translateY(-5px) scale(1.3) rotate(-6deg);filter:drop-shadow(0 8px 14px color-mix(in srgb,var(--glow) 55%,transparent))}}
+/* tombol Lihat CV: biru + kilau saat di-hover / di-tap */
+#app .utama .btns:not(.sosial) .btn:not(.main){position:relative;overflow:hidden}
+#app .utama .btns:not(.sosial) .btn:not(.main)::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff5,transparent 65%);translate:-100% 0;transition:translate .6s;pointer-events:none}
+#app .utama .btns:not(.sosial) .btn:not(.main):active,#app .utama .btns:not(.sosial) .btn:not(.main):focus-visible{background:var(--accent);border-color:var(--accent)}
+#app .utama .btns:not(.sosial) .btn:not(.main):active::after{translate:100% 0}
+@media (hover:hover){#app .utama .btns:not(.sosial) .btn:not(.main):hover{background:var(--accent);border-color:var(--accent)}#app .utama .btns:not(.sosial) .btn:not(.main):hover::after{translate:100% 0}}
 </style>
 </head>
 <body>
@@ -354,6 +366,13 @@ app.addEventListener('submit',async e=>{
 app.addEventListener('click',e=>{const k=e.target.closest('.fc');if(k){k.parentNode.classList.remove('intip');balik(k,!k.classList.contains('on'))}});
 addEventListener('keydown',e=>{if(e.key==='Escape')app.querySelectorAll('.fc.on').forEach(k=>balik(k,false))});
 addEventListener('click',e=>{const a=e.target.closest('.alat'),baru=a&&!a.classList.contains('on');app.querySelectorAll('.alat.on').forEach(x=>x.classList.remove('on'));if(baru)a.classList.add('on');app.querySelector('.tools')?.classList.toggle('diam',!!baru)});
+/* tools melambat dan jalan lagi secara halus */
+let laju=1;const bisaHover=matchMedia('(hover:hover)').matches;
+(function atur(){requestAnimationFrame(atur);
+ const el=app.querySelector('.tools'),an=el?.firstElementChild.getAnimations?.()[0];if(!an)return;
+ const stop=el.classList.contains('diam')||(bisaHover&&el.matches(':hover'))||!!el.querySelector(':focus-visible');
+ laju+=((stop?0:1)-laju)*.05;if(Math.abs((stop?0:1)-laju)<.005)laju=stop?0:1;
+ if(an.playbackRate!==laju)an.playbackRate=laju})();
 document.getElementById('lang').onclick=e=>{
  const b=e.target.closest('button');if(!b)return;
  L=+b.dataset.l;try{localStorage.setItem('lang',L)}catch(x){}
