@@ -61,13 +61,14 @@
     {
       "id": "acc",
       "judul": {
-        "id": "Creative Designer Intern, ACC",
-        "en": "Creative Designer Intern, ACC"
+        "id": "Creative Designer Intern ACC",
+        "en": "Creative Designer Intern ACC"
       },
       "kategori": {
-        "id": "Desain grafis",
+        "id": "Graphic Design",
         "en": "Graphic design"
       },
+      "foto": "/media/Cover Portfolio Nabiil.png",
       "brief": {
         "id": "Visual untuk employer branding, kampanye rekrutmen, dan acara Astra Credit Companies.",
         "en": "Visuals for Astra Credit Companies’ employer branding, recruitment campaigns, and events."
