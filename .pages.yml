@@ -30,6 +30,9 @@ content:
       - { name: logo, label: "Logo (header, footer, favicon)", type: image, description: "PNG putih transparan, sekitar 600x300 px, maksimal 200 KB. Dipakai di header, footer, favicon." }
       - { name: teks, label: Teks berjalan, type: string, list: true }
       - { name: hero, label: Kalimat pembuka, component: dua }
+      - { name: update, label: Badge Update, component: dua, description: "Contoh: Januari 2027. Isi tanda - untuk menyembunyikan." }
+      - { name: warnalatar, label: Warna cahaya latar, type: string, description: "Kode warna, contoh #3674b5 (biru) atau #7c4dff (ungu)." }
+      - { name: opacity, label: Opacity latar, type: number, description: "Angka 0 sampai 100. 100 paling terang, 0 mati." }
       - { name: about, label: Tentang, component: dua }
       - { name: ajakan, label: Judul ajakan kontak, component: dua }
       - { name: linkedin, label: Link LinkedIn, type: string }
