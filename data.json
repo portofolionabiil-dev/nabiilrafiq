@@ -286,5 +286,179 @@
       },
       "kata": "Project Management · Team Coordination · Event Management"
     }
+  ],
+  "pengalaman": [
+    {
+      "judul": {
+        "id": "Product Marketing Intern, Allianz Life Indonesia",
+        "en": "Product Marketing Intern, Allianz Life Indonesia"
+      },
+      "ket": {
+        "id": "September 2026 – sekarang",
+        "en": "September 2026 – present"
+      }
+    },
+    {
+      "judul": {
+        "id": "Creative Designer Intern, ACC",
+        "en": "Creative Designer Intern, ACC"
+      },
+      "ket": {
+        "id": "Juni 2025 – Mei 2026",
+        "en": "June 2025 – May 2026"
+      }
+    },
+    {
+      "judul": {
+        "id": "Freelance Video Editor, Fastwork",
+        "en": "Freelance Video Editor, Fastwork"
+      },
+      "ket": {
+        "id": "2021 – sekarang",
+        "en": "2021 – present"
+      }
+    },
+    {
+      "judul": {
+        "id": "Head Video Editor (Intern), Kampus Indonesia",
+        "en": "Head Video Editor (Intern), Kampus Indonesia"
+      },
+      "ket": {
+        "id": "Juni – September 2023",
+        "en": "June – September 2023"
+      }
+    },
+    {
+      "judul": {
+        "id": "Project Manager PORSENI 2026, Karang Taruna",
+        "en": "Project Manager PORSENI 2026, Karang Taruna"
+      },
+      "ket": {
+        "id": "Januari – Agustus 2026",
+        "en": "January – August 2026"
+      }
+    }
+  ],
+  "pendidikan": [
+    {
+      "judul": {
+        "id": "S1 Informatika, Universitas Gunadarma",
+        "en": "Bachelor of Informatics, Gunadarma University"
+      },
+      "ket": {
+        "id": "2020 – 2024",
+        "en": "2020 – 2024"
+      }
+    }
+  ],
+  "keahlian": [
+    {
+      "judul": {
+        "id": "Marketing & desain",
+        "en": "Marketing & design"
+      },
+      "ket": {
+        "id": "Canva, Photoshop, Figma",
+        "en": "Canva, Photoshop, Figma"
+      }
+    },
+    {
+      "judul": {
+        "id": "Video",
+        "en": "Video"
+      },
+      "ket": {
+        "id": "Premiere Pro, After Effects, CapCut",
+        "en": "Premiere Pro, After Effects, CapCut"
+      }
+    },
+    {
+      "judul": {
+        "id": "Data & dokumen",
+        "en": "Data & documents"
+      },
+      "ket": {
+        "id": "Excel, PowerPoint, Word",
+        "en": "Excel, PowerPoint, Word"
+      }
+    },
+    {
+      "judul": {
+        "id": "Bahasa",
+        "en": "Languages"
+      },
+      "ket": {
+        "id": "Indonesia (asli), Inggris (dasar)",
+        "en": "Indonesian (native), English (basic)"
+      }
+    }
+  ],
+  "sertifikat": [
+    {
+      "judul": {
+        "id": "Microsoft Excel Bootcamp",
+        "en": "Microsoft Excel Bootcamp"
+      },
+      "ket": {
+        "id": "Harisenin · Feb – Mei 2026",
+        "en": "Harisenin · Feb – May 2026"
+      },
+      "link": "https://drive.google.com/file/d/1ZepFESt9WyrKqM6WnBX14B8Iu5HaZHpi/view"
+    },
+    {
+      "judul": {
+        "id": "Data Analyst Bootcamp",
+        "en": "Data Analyst Bootcamp"
+      },
+      "ket": {
+        "id": "Harisenin · Sep – Des 2025",
+        "en": "Harisenin · Sep – Dec 2025"
+      },
+      "link": "https://drive.google.com/file/d/1Ucq4jdY74BmP4RvMxEP_nKjaDXYN4w14/view"
+    },
+    {
+      "judul": {
+        "id": "UI/UX & Product Management Bootcamp",
+        "en": "UI/UX & Product Management Bootcamp"
+      },
+      "ket": {
+        "id": "Harisenin · Feb – Jul 2025",
+        "en": "Harisenin · Feb – Jul 2025"
+      },
+      "link": "https://drive.google.com/file/d/1teujh15jRINm8irUVcfS51bTOBKgjVAx/view"
+    },
+    {
+      "judul": {
+        "id": "Program Web Development",
+        "en": "Web Development Program"
+      },
+      "ket": {
+        "id": "MSIB Infinite Learning · Agu – Des 2023",
+        "en": "MSIB Infinite Learning · Aug – Dec 2023"
+      },
+      "link": "https://drive.google.com/file/d/1gFdDIsjQkTNXRm_bt7WaUe0_Wn3HpSsO/view"
+    },
+    {
+      "judul": {
+        "id": "Project Manager PORSENI 2026",
+        "en": "Project Manager, PORSENI 2026"
+      },
+      "ket": {
+        "id": "Karang Taruna Tanjung Barat · 2026",
+        "en": "Karang Taruna Tanjung Barat · 2026"
+      },
+      "link": "https://drive.google.com/file/d/1wuuQpheWT7BlMuwqoda3PDBghKklcjYE/view"
+    },
+    {
+      "judul": {
+        "id": "Liaison Officer Lomba Bedug, PORSENI 2022",
+        "en": "Liaison Officer, Bedug Competition, PORSENI 2022"
+      },
+      "ket": {
+        "id": "Karang Taruna Tanjung Barat · 2022",
+        "en": "Karang Taruna Tanjung Barat · 2022"
+      },
+      "link": "https://drive.google.com/file/d/1gT888-bJL_Fbe9sieGVxwLESmcXSOVJS/view"
+    }
   ]
 }
