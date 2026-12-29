@@ -216,6 +216,11 @@
   "instagram": "https://instagram.com/nabiil_rafiq",
   "youtube": "https://www.youtube.com/@NNMedia/videos",
   "formkey": "33ad71e1-ad8d-4032-bdb7-07e9461992ae",
+  "urutan": [
+    "Work",
+    "Organization",
+    "Projects"
+  ],
   "karya": [
     {
       "id": "allianz",
@@ -467,10 +472,5 @@
       },
       "kata": "Project Management · Team Coordination · Event Management"
     }
-  ],
-  "urutan": [
-    "Work",
-    "Projects",
-    "Organization"
   ]
 }
