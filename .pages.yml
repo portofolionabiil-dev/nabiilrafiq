@@ -69,6 +69,7 @@ content:
       - { name: instagram, label: Link Instagram, type: string }
       - { name: youtube, label: Link YouTube, type: string }
       - { name: formkey, label: Kunci form saran (Web3Forms), type: string }
+      - { name: urutan, label: Urutan segmen, type: string, list: true, description: "Geser untuk mengatur urutan. Tambah nama baru untuk segmen baru." }
       - name: karya
         label: Portofolio
         type: object
@@ -76,7 +77,7 @@ content:
         fields:
           - { name: id, label: "ID unik (boleh kosong)", type: string }
           - { name: judul, label: Judul, component: dua }
-          - { name: segmen, label: Segmen, type: select, options: { values: [Work, Projects, Organization] } }
+          - { name: segmen, label: Segmen, type: string, description: "Contoh: Work, Projects, Organization. Tulis sama seperti di Urutan segmen." }
           - { name: tag, label: Kategori, type: string, list: true, description: "Contoh: Marketing, Graphic Design, Project Management. Tulis konsisten." }
           - { name: unggulan, label: Tampilkan di Beranda, type: boolean, description: "Maksimal 3. Kalau tidak ada yang dicentang, 3 teratas yang tampil." }
           - { name: foto, label: Foto utama, type: image, description: "Ideal 1600x1200 px (4:3), maksimal 700 KB. Di kartu karya dipotong 4:3, di halaman detail tampil utuh." }
