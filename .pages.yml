@@ -24,6 +24,7 @@ content:
           - { name: glow, label: Warna cahaya, type: string }
           - { name: font, label: Font, type: select, options: { values: [Figtree, Inter, Poppins, Plus Jakarta Sans] } }
       - { name: email, label: Email, type: string }
+      - { name: telepon, label: Nomor WhatsApp, type: string, description: "Contoh 0812 3456 7890. Tampil publik. Kosongkan untuk menyembunyikan." }
       - { name: cv, label: Link CV, type: string }
       - { name: foto, label: Foto diri, type: image, description: "Rasio 4:3 mendatar, 1200x900 px, maksimal 500 KB. Posisikan wajah di tengah." }
       - { name: ikon, label: Ikon aplikasi, type: image, list: true, description: "PNG kotak transparan 200x200 px, maksimal 50 KB." }
@@ -34,6 +35,35 @@ content:
       - { name: warnalatar, label: Warna cahaya latar, type: string, description: "Kode warna, contoh #3674b5 (biru) atau #7c4dff (ungu)." }
       - { name: opacity, label: Opacity latar, type: number, description: "Angka 0 sampai 100. 100 paling terang, 0 mati." }
       - { name: about, label: Tentang, component: dua }
+      - name: pengalaman
+        label: "Pengalaman"
+        type: object
+        list: true
+        fields:
+          - { name: judul, label: "Posisi dan tempat", component: dua }
+          - { name: ket, label: "Periode", component: dua }
+      - name: pendidikan
+        label: "Pendidikan"
+        type: object
+        list: true
+        fields:
+          - { name: judul, label: "Nama pendidikan", component: dua }
+          - { name: ket, label: "Tahun", component: dua }
+      - name: sertifikat
+        label: "Pelatihan & sertifikasi"
+        type: object
+        list: true
+        fields:
+          - { name: judul, label: "Nama sertifikat", component: dua }
+          - { name: ket, label: "Penerbit dan periode", component: dua }
+          - { name: link, label: Link sertifikat, type: string, description: "Link Google Drive, akses: siapa saja yang memiliki link." }
+      - name: keahlian
+        label: "Keahlian"
+        type: object
+        list: true
+        fields:
+          - { name: judul, label: "Kelompok keahlian", component: dua }
+          - { name: ket, label: "Daftar aplikasi atau keahlian", component: dua }
       - { name: ajakan, label: Judul ajakan kontak, component: dua }
       - { name: linkedin, label: Link LinkedIn, type: string }
       - { name: instagram, label: Link Instagram, type: string }
