@@ -279,7 +279,7 @@ const daftarSeg=()=>{const u=(D.urutan||[]).map(s=>(s||'').trim()).filter(Boolea
  d.forEach(s=>m.set(s.toLowerCase(),s));KARYA.forEach(k=>m.has(k.seg.toLowerCase())||m.set(k.seg.toLowerCase(),k.seg));return[...m.values()]};
 const slug=s=>(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const WARNA={'marketing':'#ffd731','graphic-design':'#e9ccff','project-management':'#7dbbff','video':'#55db9c','ui-ux':'#ff9bb8','data':'#ffb27a'};
-const warna=x=>WARNA[slug(x)]||Object.values(WARNA)[[...slug(x)].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
+const warna=x=>(D.warna||[]).find(w=>slug(w.nama)===slug(x))?.warna?.trim()||WARNA[slug(x)]||Object.values(WARNA)[[...slug(x)].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
 const pilih=()=>{const u=KARYA.filter(k=>k.unggulan);return(u.length?u:KARYA).slice(0,3)};
 const porto=()=>{const m=new Map();KARYA.forEach(k=>k.tag.forEach(x=>m.has(slug(x))||m.set(slug(x),x)));const f=m.has(FILTER)?FILTER:'';
  return `<section class="wrap"><div class="porto-atas"><h2>${t('Portofolio','Portfolio')}</h2><label class="saring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg><select aria-label="${t('Filter kategori','Filter by category')}"><option value="">${t('Semua','All')}</option>${[...m].map(([v,n])=>`<option value="${v}"${v===f?' selected':''}>${n}</option>`).join('')}</select></label></div>
@@ -383,7 +383,7 @@ const PAGES={
   +head(t('Keahlian','Skills'),daftar('keahlian',[
    [t('Marketing & desain','Marketing & design'),'Canva, Photoshop, Figma'],['Video','Premiere Pro, After Effects, CapCut'],
    [t('Data & dokumen','Data & documents'),'Excel, PowerPoint, Word'],[t('Bahasa','Languages'),t('Indonesia (asli), Inggris (dasar)','Indonesian (native), English (basic)')]])),
- kontak:()=>`<div class="hero utama"><div class="wrap"><h1>${t('Ayo ngobrol.','Let’s talk.')}</h1><p class="lead">${D.email}${D.telepon?`<br>${D.telepon}`:''}</p>${contact()}</div></div>${saran()}`
+ kontak:()=>`<div class="hero utama"><div class="wrap"><h1>${t('Ayo ngobrol.','Let’s talk.')}</h1><p class="lead">${D.email}</p>${contact()}</div></div>${saran()}`
 };
 const rapi=s=>{let out='',ul=[];const tutup=()=>{if(ul.length)out+=`<ul class="poin">${ul.map(x=>`<li>${x}</li>`).join('')}</ul>`;ul=[]};
  for(const l of s.split('\n')){const m=l.match(/^\s*[-•*]\s+(.*)/);if(m)ul.push(m[1]);else{tutup();if(l.trim())out+=`<p>${l}</p>`}}tutup();return out};
