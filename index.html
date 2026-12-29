@@ -241,6 +241,13 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .bingkai::after{content:attr(data-teks);position:absolute;left:50%;top:50%;translate:-50% -30%;z-index:1;padding:7px 18px;border-radius:999px;background:#05070be6;border:1px solid #ffffff40;color:#fff;font-weight:600;font-size:15px;opacity:0;pointer-events:none;transition:opacity .3s,translate .3s}
 .bingkai:focus-within::after{opacity:1;translate:-50% -50%}
 @media (hover:hover){.bingkai:hover{translate:0 -4px}.bingkai:hover img.ph{filter:brightness(.55)}.bingkai:hover::after{opacity:1;translate:-50% -50%}}
+/* baris sertifikat yang bisa diklik */
+a.row.sert{display:block}
+.sert span{display:inline-block;margin-top:6px;font-weight:600;color:var(--glow)}
+.sert b{display:inline-block;transition:translate .25s}
+.sert h3{transition:color .25s}
+.sert:hover h3{color:var(--glow)}
+.sert:hover b{translate:4px -4px}
 </style>
 </head>
 <body>
@@ -264,8 +271,9 @@ const ext=(u,x,c='')=>`<a class="${c}" href="${u}" target="_blank" rel="noopener
 const rows=l=>l.map(([a,b])=>`<div class="row"><h3>${a}</h3><div class="muted">${b}</div></div>`).join('');
 const head=(h,s)=>`<section class="wrap"><h2>${h}</h2>${s}</section>`;
 const cards=l=>`<div class="grid">${l.map(k=>`<a class="card" href="#proyek-${k.id}">${pic(k.foto,t('Foto menyusul','Photo coming soon'))}<div><small>${k.kat[L]}</small><h3>${k.judul[L]}</h3></div></a>`).join('')}</div>`;
-const contact=()=>`<div class="btns sosial"><a class="btn main" href="mailto:${D.email}">Email</a>${ext(D.linkedin||'https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn','btn')}${ext(D.instagram||'https://instagram.com/nabiil_rafiq','Instagram','btn')}${ext(D.youtube||'https://www.youtube.com/NNMedia','YouTube','btn')}</div>`;
-const exp=()=>rows([
+const contact=()=>`<div class="btns sosial"><a class="btn main" href="mailto:${D.email}">Email</a>${D.telepon?ext('https://wa.me/'+String(D.telepon).replace(/\D/g,'').replace(/^0/,'62'),'WhatsApp','btn'):''}${ext(D.linkedin||'https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn','btn')}${ext(D.instagram||'https://instagram.com/nabiil_rafiq','Instagram','btn')}${ext(D.youtube||'https://www.youtube.com/NNMedia','YouTube','btn')}</div>`;
+const daftar=(k,d)=>rows((D[k]?.length?D[k].map(x=>[x.judul?.[L?'en':'id']||'',x.ket?.[L?'en':'id']||'']):d).map(([a,b])=>[a,rapi(b)]));
+const exp=()=>daftar('pengalaman',[
  ['Product Marketing Intern, Allianz Life Indonesia',t('September 2026 – sekarang','September 2026 – present')],
  ['Creative Designer Intern, ACC',t('Juni 2025 – Mei 2026','June 2025 – May 2026')],
  ['Freelance Video Editor, Fastwork',t('2021 – sekarang','2021 – present')],
@@ -340,6 +348,8 @@ gl_FragColor=vec4(col,1.);}`]].forEach(([k,s])=>{const h=gl.createShader(k);gl.s
   gl.uniform2f(R,w,h);gl.uniform1f(T,(still?0:ms/1000)+4);gl.drawArrays(gl.TRIANGLES,0,3)};
  requestAnimationFrame(gambar);
 }
+const SERTIF=[{"judul": {"id": "Microsoft Excel Bootcamp", "en": "Microsoft Excel Bootcamp"}, "ket": {"id": "Harisenin · Feb – Mei 2026", "en": "Harisenin · Feb – May 2026"}, "link": "https://drive.google.com/file/d/1ZepFESt9WyrKqM6WnBX14B8Iu5HaZHpi/view"}, {"judul": {"id": "Data Analyst Bootcamp", "en": "Data Analyst Bootcamp"}, "ket": {"id": "Harisenin · Sep – Des 2025", "en": "Harisenin · Sep – Dec 2025"}, "link": "https://drive.google.com/file/d/1Ucq4jdY74BmP4RvMxEP_nKjaDXYN4w14/view"}, {"judul": {"id": "UI/UX & Product Management Bootcamp", "en": "UI/UX & Product Management Bootcamp"}, "ket": {"id": "Harisenin · Feb – Jul 2025", "en": "Harisenin · Feb – Jul 2025"}, "link": "https://drive.google.com/file/d/1teujh15jRINm8irUVcfS51bTOBKgjVAx/view"}, {"judul": {"id": "Program Web Development", "en": "Web Development Program"}, "ket": {"id": "MSIB Infinite Learning · Agu – Des 2023", "en": "MSIB Infinite Learning · Aug – Dec 2023"}, "link": "https://drive.google.com/file/d/1gFdDIsjQkTNXRm_bt7WaUe0_Wn3HpSsO/view"}, {"judul": {"id": "Project Manager PORSENI 2026", "en": "Project Manager, PORSENI 2026"}, "ket": {"id": "Karang Taruna Tanjung Barat · 2026", "en": "Karang Taruna Tanjung Barat · 2026"}, "link": "https://drive.google.com/file/d/1wuuQpheWT7BlMuwqoda3PDBghKklcjYE/view"}, {"judul": {"id": "Liaison Officer Lomba Bedug, PORSENI 2022", "en": "Liaison Officer, Bedug Competition, PORSENI 2022"}, "ket": {"id": "Karang Taruna Tanjung Barat · 2022", "en": "Karang Taruna Tanjung Barat · 2022"}, "link": "https://drive.google.com/file/d/1gT888-bJL_Fbe9sieGVxwLESmcXSOVJS/view"}];
+const sertif=()=>(D.sertifikat?.length?D.sertifikat:SERTIF).map(x=>{const p=f=>x[f]?.[L?'en':'id']||'',u=(x.link||'').trim(),isi=`<h3>${p('judul')}</h3><p class="muted">${p('ket')}</p>`;return u?`<a class="row sert" href="${u}" target="_blank" rel="noopener">${isi}<span>${t('Lihat sertifikat','View certificate')} <b>↗</b></span></a>`:`<div class="row">${isi}</div>`}).join('');
 const PAGES={
  beranda:()=>`<div class="hero utama">${stiker()}<div class="wrap">${badge()}<h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Karya','View Work')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
   ${marq()}${tools()}
@@ -350,15 +360,12 @@ const PAGES={
  karya:()=>head(t('Karya','Work'),cards(KARYA)),
  tentang:()=>head(t('Tentang','About'),split())
   +head(t('Pengalaman','Experience'),exp())
-  +head(t('Pendidikan & pelatihan','Education & training'),rows([
-   [t('S1 Informatika, Universitas Gunadarma','Bachelor of Informatics, Gunadarma University'),'2020 – 2024'],
-   [t('Bootcamp Excel dan Data Analyst, Harisenin','Excel and Data Analyst Bootcamps, Harisenin'),'2025 – 2026'],
-   [t('Bootcamp UI/UX & Product Management, Harisenin','UI/UX & Product Management Bootcamp, Harisenin'),'2025'],
-   [t('Program Web Development, MSIB Infinite Learning','Web Development Program, MSIB Infinite Learning'),'2023']]))
-  +head(t('Keahlian','Skills'),rows([
+  +head(t('Pendidikan','Education'),daftar('pendidikan',[[t('S1 Informatika, Universitas Gunadarma','Bachelor of Informatics, Gunadarma University'),'2020 – 2024']]))
+  +head(t('Pelatihan & sertifikasi','Training & certifications'),sertif())
+  +head(t('Keahlian','Skills'),daftar('keahlian',[
    [t('Marketing & desain','Marketing & design'),'Canva, Photoshop, Figma'],['Video','Premiere Pro, After Effects, CapCut'],
    [t('Data & dokumen','Data & documents'),'Excel, PowerPoint, Word'],[t('Bahasa','Languages'),t('Indonesia (asli), Inggris (dasar)','Indonesian (native), English (basic)')]])),
- kontak:()=>`<div class="hero utama"><div class="wrap"><h1>${t('Ayo ngobrol.','Let’s talk.')}</h1><p class="lead">${D.email}</p>${contact()}</div></div>${saran()}`
+ kontak:()=>`<div class="hero utama"><div class="wrap"><h1>${t('Ayo ngobrol.','Let’s talk.')}</h1><p class="lead">${D.email}${D.telepon?`<br>${D.telepon}`:''}</p>${contact()}</div></div>${saran()}`
 };
 const rapi=s=>{let out='',ul=[];const tutup=()=>{if(ul.length)out+=`<ul class="poin">${ul.map(x=>`<li>${x}</li>`).join('')}</ul>`;ul=[]};
  for(const l of s.split('\n')){const m=l.match(/^\s*[-•*]\s+(.*)/);if(m)ul.push(m[1]);else{tutup();if(l.trim())out+=`<p>${l}</p>`}}tutup();return out};
