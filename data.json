@@ -223,10 +223,11 @@
         "id": "Product Marketing Allianz",
         "en": "Product Marketing Allianz"
       },
-      "kategori": {
-        "id": "Marketing",
-        "en": "Marketing"
-      },
+      "segmen": "Work",
+      "tag": [
+        "Marketing"
+      ],
+      "unggulan": true,
       "foto": "/media/Cover Product Marketing.png",
       "brief": {
         "id": "Mendukung aktivitas Product Marketing dalam mengelola dan mengembangkan berbagai materi informasi serta komunikasi produk. Pekerjaan mencakup pembaruan marketing collateral, penyusunan materi komunikasi untuk agen, penyesuaian dokumentasi terhadap perkembangan regulasi, hingga dukungan penyampaian informasi produk untuk kebutuhan internal dan implementasi pada website perusahaan.",
@@ -243,11 +244,7 @@
       "hasil": {
         "id": "- Menghasilkan dan memperbarui berbagai materi pemasaran serta dokumentasi informasi produk.\n- Mendukung penyampaian informasi produk dan regulasi melalui materi komunikasi visual untuk agen.\n- Menyediakan materi presentasi dan informasi produk untuk mendukung kebutuhan komunikasi internal.\n- Mendukung proses peninjauan dokumen produk serta penyediaan informasi untuk kebutuhan regulator.\n- Berkontribusi dalam koordinasi pembaruan informasi produk pada website dan inisiatif pengembangan produk baru.",
         "en": "- Developed and updated various product marketing materials and product information documentation.\n- Supported product and regulatory communication to agents through visual communication materials.\n- Prepared product information and presentation materials to support internal communication needs.\n- Contributed to product document reviews and the preparation of materials for regulatory requirements.\n- Supported coordination of website product information updates and an ongoing new product initiative."
-      },
-      "segmen": "Work",
-      "tag": [
-        "Marketing"
-      ]
+      }
     },
     {
       "id": "acc",
@@ -255,10 +252,11 @@
         "id": "Creative Designer Intern ACC",
         "en": "Creative Designer Intern ACC"
       },
-      "kategori": {
-        "id": "Graphic Design",
-        "en": "Graphic Design"
-      },
+      "segmen": "Work",
+      "tag": [
+        "Graphic Design"
+      ],
+      "unggulan": true,
       "foto": "/media/Cover Creative Designer.png",
       "galeri": [
         "/media/4.jpg",
@@ -286,11 +284,7 @@
       "hasil": {
         "id": "- Menghasilkan lebih dari 100 aset visual untuk mendukung komunikasi media sosial perusahaan.\n- Mendukung pelaksanaan kampanye rekrutmen dan aktivitas employer branding melalui berbagai format konten.\n- Berkontribusi pada peningkatan engagement konten media sosial terkait rekrutmen.\n- Mendapatkan apresiasi atas konsistensi kualitas dan kesesuaian hasil desain dengan identitas brand.",
         "en": "- Delivered 100+ visual assets to support the company's social media communication.\n- Supported recruitment campaigns and employer branding initiatives through various content formats.\n- Contributed to improved engagement on recruitment-related social media content.\n- Recognized for consistently delivering high-quality creative assets aligned with the company's brand identity."
-      },
-      "segmen": "Work",
-      "tag": [
-        "Graphic Design"
-      ]
+      }
     },
     {
       "id": "porseni",
@@ -298,10 +292,11 @@
         "id": "PORSENI Tanjung Barat Vol. 3",
         "en": "PORSENI Tanjung Barat Vol. 3"
       },
-      "kategori": {
-        "id": "Project Management",
-        "en": "Project Management"
-      },
+      "segmen": "Organization",
+      "tag": [
+        "Project Management"
+      ],
+      "unggulan": true,
       "foto": "/media/Cover Project Management.png",
       "galeri": [
         "/media/1.jpg",
@@ -344,21 +339,18 @@
       "hasil": {
         "id": "- Berhasil memimpin pelaksanaan kegiatan yang melibatkan hampir 300 peserta.\n- Mengelola dan mengoordinasikan tim pelaksana dengan dukungan 26 sponsor.\n- Menjalankan perencanaan dan pengelolaan proyek secara menyeluruh hingga tahap pelaksanaan.",
         "en": "- Successfully led the execution of a community event involving nearly 300 participants.\n- Managed and coordinated the event team with the support of 26 sponsors.\n- Oversaw the overall project planning and management through successful event execution."
-      },
-      "segmen": "Organization",
-      "tag": [
-        "Project Management"
-      ]
+      }
     },
     {
       "id": "parfumsepatu",
       "judul": {
         "id": "Desain Kemasan Parfum Sepatu"
       },
-      "kategori": {
-        "id": "Graphic Design",
-        "en": "Graphic Design"
-      },
+      "segmen": "Projects",
+      "tag": [
+        "Graphic Design"
+      ],
+      "unggulan": false,
       "foto": "/media/Cover Kemasan Sepatu.jpg",
       "galeri": [
         "/media/Parfum Lemon.png",
@@ -368,29 +360,22 @@
       ],
       "hasil": {
         "id": "- Link Akses Mockup Parfum Lemon: https://www.pacdora.com/share?filter_url=psdliaqihw\n- Link Akses Mockup Bubblegum: https://www.pacdora.com/share?filter_url=ps9xl2kclb\n- Link Akses Mockup Parfum Aqua: "
-      },
-      "segmen": "Projects",
-      "tag": [
-        "Graphic Design"
-      ]
+      }
     },
     {
       "id": "iduladha",
       "judul": {
         "id": "Materi Idul Adha 2025"
       },
-      "kategori": {
-        "id": "Graphic Design",
-        "en": "Graphic Design"
-      },
+      "segmen": "Projects",
+      "tag": [
+        "Graphic Design"
+      ],
+      "unggulan": false,
       "foto": "/media/Cover Idul Adha.jpg",
       "galeri": [
         "/media/Idul Adha 1.jpg",
         "/media/Idul Adha 2.jpg"
-      ],
-      "segmen": "Projects",
-      "tag": [
-        "Graphic Design"
       ]
     },
     {
@@ -398,10 +383,11 @@
       "judul": {
         "id": "Materi Ramadhan 2025"
       },
-      "kategori": {
-        "id": "Graphic Design",
-        "en": "Graphic Design"
-      },
+      "segmen": "Projects",
+      "tag": [
+        "Graphic Design"
+      ],
+      "unggulan": false,
       "foto": "/media/Cover Ramadhan.jpg",
       "galeri": [
         "/media/Ramadhan 1.png",
@@ -413,10 +399,6 @@
         "/media/Ramadhan 7.png",
         "/media/Ramadhan 8.png",
         "/media/Ramadhan 9.png"
-      ],
-      "segmen": "Projects",
-      "tag": [
-        "Graphic Design"
       ]
     }
   ],
