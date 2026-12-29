@@ -70,6 +70,13 @@ content:
       - { name: youtube, label: Link YouTube, type: string }
       - { name: formkey, label: Kunci form saran (Web3Forms), type: string }
       - { name: urutan, label: Urutan segmen, type: string, list: true, description: "Geser untuk mengatur urutan. Tambah nama baru untuk segmen baru." }
+      - name: warna
+        label: Warna kategori
+        type: object
+        list: true
+        fields:
+          - { name: nama, label: Nama kategori, type: string, description: "Sama seperti di porto, contoh: Marketing" }
+          - { name: warna, label: Kode warna, type: string, description: "Warna terang, contoh: #ff9bb8" }
       - name: karya
         label: Portofolio
         type: object
