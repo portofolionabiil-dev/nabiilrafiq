@@ -169,18 +169,18 @@
   "keahlian": [
     {
       "judul": {
-        "id": "Marketing & desain",
-        "en": "Marketing & design"
+        "id": "Marketing & kreatif",
+        "en": "Marketing & creative"
       },
       "ket": {
-        "id": "Canva, Photoshop, Figma",
-        "en": "Canva, Photoshop, Figma"
+        "id": "Canva, Photoshop, Figma, Product Marketing & Communication, Employer & Event Branding",
+        "en": "Canva, Photoshop, Figma, Product Marketing & Communication, Employer & Event Branding"
       }
     },
     {
       "judul": {
-        "id": "Video",
-        "en": "Video"
+        "id": "Video Production",
+        "en": "Video Production"
       },
       "ket": {
         "id": "Premiere Pro, After Effects, CapCut",
@@ -189,12 +189,12 @@
     },
     {
       "judul": {
-        "id": "Data & dokumen",
-        "en": "Data & documents"
+        "id": "Data, Productivity, & UI/UX",
+        "en": "Data, Productivity, & UI/UX"
       },
       "ket": {
-        "id": "Excel, PowerPoint, Word",
-        "en": "Excel, PowerPoint, Word"
+        "id": "Excel, PowerPoint, Word, Wireframing, Prototyping, UX Research, UI Design",
+        "en": "Excel, PowerPoint, Word, Wireframing, Prototyping, UX Research, UI Design"
       }
     },
     {
