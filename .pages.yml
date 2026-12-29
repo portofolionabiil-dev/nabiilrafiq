@@ -70,13 +70,15 @@ content:
       - { name: youtube, label: Link YouTube, type: string }
       - { name: formkey, label: Kunci form saran (Web3Forms), type: string }
       - name: karya
-        label: Karya
+        label: Portofolio
         type: object
         list: true
         fields:
-          - { name: id, label: "ID unik (tanpa spasi)", type: string }
+          - { name: id, label: "ID unik (boleh kosong)", type: string }
           - { name: judul, label: Judul, component: dua }
-          - { name: kategori, label: Kategori, component: dua }
+          - { name: segmen, label: Segmen, type: select, options: { values: [Work, Projects, Organization] } }
+          - { name: tag, label: Kategori, type: string, list: true, description: "Contoh: Marketing, Graphic Design, Project Management. Tulis konsisten." }
+          - { name: unggulan, label: Tampilkan di Beranda, type: boolean, description: "Maksimal 3. Kalau tidak ada yang dicentang, 3 teratas yang tampil." }
           - { name: foto, label: Foto utama, type: image, description: "Ideal 1600x1200 px (4:3), maksimal 700 KB. Di kartu karya dipotong 4:3, di halaman detail tampil utuh." }
           - { name: galeri, label: Galeri, type: image, list: true, description: "Sisi terpanjang 1600 px, maksimal 500 KB per foto. Tampil utuh." }
           - { name: brief, label: Brief, component: dua }
