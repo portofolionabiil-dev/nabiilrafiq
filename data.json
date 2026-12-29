@@ -57,6 +57,16 @@
     },
     {
       "judul": {
+        "id": "Project Manager PORSENI 2026, Karang Taruna",
+        "en": "Project Manager PORSENI 2026, Karang Taruna"
+      },
+      "ket": {
+        "id": "Januari – Agustus 2026",
+        "en": "January – August 2026"
+      }
+    },
+    {
+      "judul": {
         "id": "Freelance Video Editor, Fastwork",
         "en": "Freelance Video Editor, Fastwork"
       },
@@ -73,16 +83,6 @@
       "ket": {
         "id": "Juni – September 2023",
         "en": "June – September 2023"
-      }
-    },
-    {
-      "judul": {
-        "id": "Project Manager PORSENI 2026, Karang Taruna",
-        "en": "Project Manager PORSENI 2026, Karang Taruna"
-      },
-      "ket": {
-        "id": "Januari – Agustus 2026",
-        "en": "January – August 2026"
       }
     }
   ],
