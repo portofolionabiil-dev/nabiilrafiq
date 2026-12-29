@@ -275,13 +275,15 @@ let L=0;try{L=+localStorage.getItem('lang')||0}catch(e){}
 const t=(id,en)=>L?en:id;
 /* ===== DAFTAR KARYA: [Indonesia, English] ===== */
 let KARYA=[],D,CV='',FILTER='';
-const SEG=['Work','Projects','Organization'],slug=s=>(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const daftarSeg=()=>{const u=(D.urutan||[]).map(s=>(s||'').trim()).filter(Boolean),d=u.length?u:['Work','Projects','Organization'],m=new Map();
+ d.forEach(s=>m.set(s.toLowerCase(),s));KARYA.forEach(k=>m.has(k.seg.toLowerCase())||m.set(k.seg.toLowerCase(),k.seg));return[...m.values()]};
+const slug=s=>(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const WARNA={'marketing':'#ffd731','graphic-design':'#e9ccff','project-management':'#7dbbff','video':'#55db9c','ui-ux':'#ff9bb8','data':'#ffb27a'};
 const warna=x=>WARNA[slug(x)]||Object.values(WARNA)[[...slug(x)].reduce((a,c)=>a+c.charCodeAt(0),0)%6];
 const pilih=()=>{const u=KARYA.filter(k=>k.unggulan);return(u.length?u:KARYA).slice(0,3)};
 const porto=()=>{const m=new Map();KARYA.forEach(k=>k.tag.forEach(x=>m.has(slug(x))||m.set(slug(x),x)));const f=m.has(FILTER)?FILTER:'';
  return `<section class="wrap"><div class="porto-atas"><h2>${t('Portofolio','Portfolio')}</h2><label class="saring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg><select aria-label="${t('Filter kategori','Filter by category')}"><option value="">${t('Semua','All')}</option>${[...m].map(([v,n])=>`<option value="${v}"${v===f?' selected':''}>${n}</option>`).join('')}</select></label></div>
- ${SEG.map(s=>{const l=KARYA.filter(k=>k.seg===s&&(!f||k.tag.some(x=>slug(x)===f)));return l.length?`<h3 class="seg">${s}</h3>${cards(l)}`:''}).join('')}</section>`};
+ ${daftarSeg().map(s=>{const l=KARYA.filter(k=>k.seg.toLowerCase()===s.toLowerCase()&&(!f||k.tag.some(x=>slug(x)===f)));return l.length?`<h3 class="seg">${s}</h3>${cards(l)}`:''}).join('')}</section>`};
 const pic=(s,a)=>s?`<img class="ph" src="${s}" alt="">`:`<div class="ph">${a}</div>`;
 const ext=(u,x,c='')=>`<a class="${c}" href="${u}" target="_blank" rel="noopener">${x}</a>`;
 const rows=l=>l.map(([a,b])=>`<div class="row"><h3>${a}</h3><div class="muted">${b}</div></div>`).join('');
@@ -483,7 +485,7 @@ const s=document.documentElement.style,T=d.tampilan;
  if(T.font){const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+T.font.replace(/ /g,'+')+':wght@400;600;800&display=swap';document.head.append(l);s.setProperty('--font','"'+T.font+'",system-ui,sans-serif')}
  KARYA=(d.karya||[]).map((k,n)=>{const dua=f=>[k[f]?.id||k[f]?.en||'',k[f]?.en||k[f]?.id||''];
   const tag=(k.tag?.length?k.tag:[k.kategori?.en||k.kategori?.id]).map(s=>(s||'').trim()).filter(Boolean);
-  return{...k,id:k.id||slug(dua('judul')[0])||'porto-'+n,judul:dua('judul'),tag,kat:[tag.join(' · '),tag.join(' · ')],seg:SEG.includes(k.segmen)?k.segmen:'Work',isi:['brief','peran','dikerjakan','hasil'].map(dua)}});
+  return{...k,id:k.id||slug(dua('judul')[0])||'porto-'+n,judul:dua('judul'),tag,kat:[tag.join(' · '),tag.join(' · ')],seg:(k.segmen||'').trim()||'Work',isi:['brief','peran','dikerjakan','hasil'].map(dua)}});
  addEventListener('hashchange',show);show();
 });
 </script>
