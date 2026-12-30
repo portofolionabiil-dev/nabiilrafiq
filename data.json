@@ -343,6 +343,12 @@
         "/media/Porseni 23.jpg",
         "/media/Porseni 24.jpg"
       ],
+      "tools": [
+        "Word",
+        "Excel",
+        "Canva",
+        "Power Point"
+      ],
       "brief": {
         "id": "PORSENI Tanjung Barat merupakan kegiatan Karang Taruna Kelurahan Tanjung Barat yang membutuhkan perencanaan dan koordinasi menyeluruh agar seluruh rangkaian acara dapat berjalan sesuai tujuan, jadwal, dan kebutuhan pelaksanaannya.",
         "en": "PORSENI Tanjung Barat is an event organized by the Tanjung Barat Subdistrict Youth Organization (Karang Taruna) that requires comprehensive planning and coordination to ensure the entire series of activities runs smoothly according to its objectives, schedule, and operational needs."
