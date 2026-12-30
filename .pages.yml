@@ -50,7 +50,7 @@ content:
           - { name: judul, label: "Nama pendidikan", component: dua }
           - { name: ket, label: "Tahun", component: dua }
       - name: sertifikat
-        label: "Pelatihan & sertifikasi"
+        label: "Pelatihan & sertifikat"
         type: object
         list: true
         fields:
@@ -89,6 +89,14 @@ content:
           - { name: unggulan, label: Tampilkan di Beranda, type: boolean, description: "Maksimal 3. Kalau tidak ada yang dicentang, 3 teratas yang tampil." }
           - { name: foto, label: Foto utama, type: image, description: "Ideal 1600x1200 px (4:3), maksimal 700 KB. Di kartu karya dipotong 4:3, di halaman detail tampil utuh." }
           - { name: galeri, label: Galeri, type: image, list: true, description: "Sisi terpanjang 1600 px, maksimal 500 KB per foto. Tampil utuh." }
+          - { name: tools, label: Tools, type: string, list: true, description: "Satu aplikasi per item, contoh: Photoshop. Logo diambil dari Ikon aplikasi." }
+          - name: link
+            label: Link mockup atau video
+            type: object
+            list: true
+            fields:
+              - { name: label, label: "Label tombol atau judul video", component: dua }
+              - { name: url, label: URL, type: string, description: "Link YouTube jadi pemutar video. Link lain jadi tombol." }
           - { name: brief, label: Brief, component: dua }
           - { name: peran, label: Peranku, component: dua }
           - { name: dikerjakan, label: Yang dikerjakan, component: dua }
