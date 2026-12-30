@@ -211,11 +211,11 @@ footer h4{color:var(--text);font-size:19px;margin-bottom:10px}
 .poin li{margin-bottom:8px;padding-left:4px}
 .poin li::marker{color:var(--glow)}
 /* tombol Semua karya: biru + kilau */
-#app .btns .btn.kembali{position:relative;overflow:hidden}
-#app .btns .btn.kembali::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff5,transparent 65%);translate:-100% 0;transition:translate .6s;pointer-events:none}
-#app .btns .btn.kembali:active,#app .btns .btn.kembali:focus-visible{background:var(--accent);border-color:var(--accent)}
-#app .btns .btn.kembali:active::after{translate:100% 0}
-@media (hover:hover){#app .btns .btn.kembali:hover{background:var(--accent);border-color:var(--accent)}#app .btns .btn.kembali:hover::after{translate:100% 0}}
+#app :is(.btns,.tautan) .btn.kembali{position:relative;overflow:hidden}
+#app :is(.btns,.tautan) .btn.kembali::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff5,transparent 65%);translate:-100% 0;transition:translate .6s;pointer-events:none}
+#app :is(.btns,.tautan) .btn.kembali:active,#app :is(.btns,.tautan) .btn.kembali:focus-visible{background:var(--accent);border-color:var(--accent)}
+#app :is(.btns,.tautan) .btn.kembali:active::after{translate:100% 0}
+@media (hover:hover){#app :is(.btns,.tautan) .btn.kembali:hover{background:var(--accent);border-color:var(--accent)}#app :is(.btns,.tautan) .btn.kembali:hover::after{translate:100% 0}}
 /* lihat foto lebih besar */
 .utuh img.ph{cursor:zoom-in}
 #lihat{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:#000000f2;color:#fff;overflow:hidden}
@@ -257,6 +257,25 @@ a.row.sert{display:block}
 h3.seg{font-size:22px;margin:40px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
 .card div div.tag{display:flex;flex-wrap:wrap;gap:6px;padding:10px 0 0;background:none}
 .tag span{font-size:12px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--c);color:#07090d}
+/* tombol mockup, video, label di kartu */
+.card{position:relative}
+.lencana{position:absolute;top:10px;left:10px;z-index:1;padding:3px 11px;border-radius:999px;background:#05070be6;border:1px solid #ffffff40;font-size:12px;font-weight:600;color:#fff}
+.tautan{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.video{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:20px;align-items:start}
+.video figure.tegak{width:100%;max-width:300px}
+.video .putar{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;border-radius:12px;overflow:hidden;background:var(--card)}
+.video .tegak .putar{aspect-ratio:9/16}
+.video img{width:100%;height:100%;object-fit:cover;display:block}
+.video i{position:absolute;left:50%;top:50%;translate:-50% -50%;width:62px;height:62px;border-radius:50%;background:#05070bcc;border:1px solid #ffffff60;color:#fff;font-style:normal;font-size:22px;line-height:60px;transition:.25s}
+.video button:hover i{background:var(--accent);scale:1.1}
+.video figcaption{margin-top:8px;color:var(--soft);font-size:15px}
+/* deretan tools di halaman detail */
+.pakai{margin-top:16px}
+.pakai p{color:var(--soft);font-size:13px;margin-bottom:8px}
+.pakai ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.pakai li{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 14px 5px 6px;font-size:14px;font-weight:600}
+.pakai li.polos{padding-left:14px}
+.pakai img{width:24px;height:24px;object-fit:contain;border-radius:6px}
 </style>
 </head>
 <body>
@@ -288,7 +307,7 @@ const pic=(s,a)=>s?`<img class="ph" src="${s}" alt="">`:`<div class="ph">${a}</d
 const ext=(u,x,c='')=>`<a class="${c}" href="${u}" target="_blank" rel="noopener">${x}</a>`;
 const rows=l=>l.map(([a,b])=>`<div class="row"><h3>${a}</h3><div class="muted">${b}</div></div>`).join('');
 const head=(h,s)=>`<section class="wrap"><h2>${h}</h2>${s}</section>`;
-const cards=l=>`<div class="grid">${l.map(k=>`<a class="card" href="#proyek-${k.id}">${pic(k.foto,t('Foto menyusul','Photo coming soon'))}<div><h3>${k.judul[L]}</h3><div class="tag">${k.tag.map(x=>`<span style="--c:${warna(x)}">${x}</span>`).join('')}</div></div></a>`).join('')}</div>`;
+const cards=l=>`<div class="grid">${l.map(k=>`<a class="card" href="#proyek-${k.id}">${lencana(k)}${pic(k.foto,t('Foto menyusul','Photo coming soon'))}<div><h3>${k.judul[L]}</h3><div class="tag">${k.tag.map(x=>`<span style="--c:${warna(x)}">${x}</span>`).join('')}</div></div></a>`).join('')}</div>`;
 const contact=()=>`<div class="btns sosial"><a class="btn main" href="mailto:${D.email}">Email</a>${D.telepon?ext('https://wa.me/'+String(D.telepon).replace(/\D/g,'').replace(/^0/,'62'),'WhatsApp','btn'):''}${ext(D.linkedin||'https://www.linkedin.com/in/nabiil-rafiq/','LinkedIn','btn')}${ext(D.instagram||'https://instagram.com/nabiil_rafiq','Instagram','btn')}${ext(D.youtube||'https://www.youtube.com/NNMedia','YouTube','btn')}</div>`;
 const daftar=(k,d)=>rows((D[k]?.length?D[k].map(x=>[x.judul?.[L?'en':'id']||'',x.ket?.[L?'en':'id']||'']):d).map(([a,b])=>[a,rapi(b)]));
 const exp=()=>daftar('pengalaman',[
@@ -368,6 +387,17 @@ gl_FragColor=vec4(col,1.);}`]].forEach(([k,s])=>{const h=gl.createShader(k);gl.s
 }
 const SERTIF=[{"judul": {"id": "Microsoft Excel Bootcamp", "en": "Microsoft Excel Bootcamp"}, "ket": {"id": "Harisenin · Feb – Mei 2026", "en": "Harisenin · Feb – May 2026"}, "link": "https://drive.google.com/file/d/1ZepFESt9WyrKqM6WnBX14B8Iu5HaZHpi/view"}, {"judul": {"id": "Data Analyst Bootcamp", "en": "Data Analyst Bootcamp"}, "ket": {"id": "Harisenin · Sep – Des 2025", "en": "Harisenin · Sep – Dec 2025"}, "link": "https://drive.google.com/file/d/1Ucq4jdY74BmP4RvMxEP_nKjaDXYN4w14/view"}, {"judul": {"id": "UI/UX & Product Management Bootcamp", "en": "UI/UX & Product Management Bootcamp"}, "ket": {"id": "Harisenin · Feb – Jul 2025", "en": "Harisenin · Feb – Jul 2025"}, "link": "https://drive.google.com/file/d/1teujh15jRINm8irUVcfS51bTOBKgjVAx/view"}, {"judul": {"id": "Program Web Development", "en": "Web Development Program"}, "ket": {"id": "MSIB Infinite Learning · Agu – Des 2023", "en": "MSIB Infinite Learning · Aug – Dec 2023"}, "link": "https://drive.google.com/file/d/1gFdDIsjQkTNXRm_bt7WaUe0_Wn3HpSsO/view"}, {"judul": {"id": "Project Manager PORSENI 2026", "en": "Project Manager, PORSENI 2026"}, "ket": {"id": "Karang Taruna Tanjung Barat · 2026", "en": "Karang Taruna Tanjung Barat · 2026"}, "link": "https://drive.google.com/file/d/1wuuQpheWT7BlMuwqoda3PDBghKklcjYE/view"}, {"judul": {"id": "Liaison Officer Lomba Bedug, PORSENI 2022", "en": "Liaison Officer, Bedug Competition, PORSENI 2022"}, "ket": {"id": "Karang Taruna Tanjung Barat · 2022", "en": "Karang Taruna Tanjung Barat · 2022"}, "link": "https://drive.google.com/file/d/1gT888-bJL_Fbe9sieGVxwLESmcXSOVJS/view"}];
 const sertif=()=>(D.sertifikat?.length?D.sertifikat:SERTIF).map(x=>{const p=f=>x[f]?.[L?'en':'id']||'',u=(x.link||'').trim(),isi=`<h3>${p('judul')}</h3><p class="muted">${p('ket')}</p>`;return u?`<a class="row sert" href="${u}" target="_blank" rel="noopener">${isi}<span>${t('Lihat sertifikat','View certificate')} <b>↗</b></span></a>`:`<div class="row">${isi}</div>`}).join('');
+/* link per porto: YouTube jadi video, lainnya jadi tombol */
+const yt=u=>(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/.exec(u||'')||[])[1];
+const tautan=k=>(k.link||[]).map(x=>({u:(x.url||'').trim(),n:x.label?.[L?'en':'id']||x.label?.id||x.label?.en||''})).filter(x=>/^https?:\/\//.test(x.u));
+const lencana=k=>{const l=tautan(k),a=[];if(l.some(x=>yt(x.u)))a.push('▶ Video');const b=l.filter(x=>!yt(x.u));if(b.length)a.push(b.some(x=>!x.n||/mockup/i.test(x.n))?'Mockup':'Link');return a.length?`<span class="lencana">${a.join(' · ')}</span>`:''};
+const media=k=>{const l=tautan(k),v=l.filter(x=>yt(x.u)),b=l.filter(x=>!yt(x.u));
+ return(b.length?`<div class="tautan">${b.map(x=>`<a class="btn kembali" href="${x.u}" target="_blank" rel="noopener">${x.n||t('Lihat mockup','View mockup')} ↗</a>`).join('')}</div>`:'')
+ +(v.length?`<div class="video">${v.map(x=>`<figure${/\/shorts\//.test(x.u)?' class="tegak"':''}><button type="button" class="putar" data-yt="${yt(x.u)}" aria-label="${t('Putar video','Play video')} ${x.n}"><img src="https://i.ytimg.com/vi/${yt(x.u)}/hqdefault.jpg" alt=""><i>▶</i></button>${x.n?`<figcaption>${x.n}</figcaption>`:''}</figure>`).join('')}</div>`:'')};
+/* tools per porto: logo diambil dari Ikon aplikasi berdasarkan nama file */
+const kunci=s=>(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const alatPakai=k=>{const l=(k.tools||[]).map(s=>(s||'').trim()).filter(Boolean);if(!l.length)return'';
+ return `<div class="pakai"><p>Tools</p><ul>${l.map(n=>{const a=kunci(n),ic=(D.ikon||[]).find(s=>{const b=kunci(namaAlat(s));return b&&a&&(a===b||a.endsWith(b)||b.endsWith(a))});return `<li${ic?'':' class="polos"'}>${ic?`<img src="${ic}" alt="">`:''}${n}</li>`}).join('')}</ul></div>`};
 const PAGES={
  beranda:()=>`<div class="hero utama">${stiker()}<div class="wrap">${badge()}<h1>${t('Halo, aku Nabiil.','Hi, I’m Nabiil.')}</h1><p class="lead">${D.hero?.[L?'en':'id']||''}</p><div class="btns"><a class="btn main" href="#karya">${t('Lihat Portofolio','View Portfolio')}</a>${ext(CV,t('Lihat CV','View CV'),'btn')}</div></div></div>
   ${marq()}${tools()}
@@ -379,7 +409,7 @@ const PAGES={
  tentang:()=>head(t('Tentang','About'),split())
   +head(t('Pengalaman','Experience'),exp())
   +head(t('Pendidikan','Education'),daftar('pendidikan',[[t('S1 Informatika, Universitas Gunadarma','Bachelor of Informatics, Gunadarma University'),'2020 – 2024']]))
-  +head(t('Pelatihan & sertifikasi','Training & certifications'),sertif())
+  +head(t('Pelatihan & sertifikat','Training & certificates'),sertif())
   +head(t('Keahlian','Skills'),daftar('keahlian',[
    [t('Marketing & desain','Marketing & design'),'Canva, Photoshop, Figma'],['Video','Premiere Pro, After Effects, CapCut'],
    [t('Data & dokumen','Data & documents'),'Excel, PowerPoint, Word'],[t('Bahasa','Languages'),t('Indonesia (asli), Inggris (dasar)','Indonesian (native), English (basic)')]])),
@@ -388,7 +418,7 @@ const PAGES={
 const rapi=s=>{let out='',ul=[];const tutup=()=>{if(ul.length)out+=`<ul class="poin">${ul.map(x=>`<li>${x}</li>`).join('')}</ul>`;ul=[]};
  for(const l of s.split('\n')){const m=l.match(/^\s*[-•*]\s+(.*)/);if(m)ul.push(m[1]);else{tutup();if(l.trim())out+=`<p>${l}</p>`}}tutup();return out};
 const detail=k=>{const labels=[['Brief','Brief'],['Peranku','My role'],['Yang dikerjakan','What I did'],['Hasil','Results']];
- return head(k.judul[L],`<p class="muted">${k.kat[L]}</p><div class="utuh" style="margin:20px 0">${pic(k.foto,t('Foto utama','Main photo'))}</div><div class="grid utuh">${(k.galeri||[]).map(s=>pic(s)).join('')}</div>${rows(k.isi.map((v,i)=>[labels[i][L],v[L]]).filter(r=>r[1]).map(([a,b])=>[a,rapi(b)]))}<div class="btns"><a class="btn kembali" href="#karya">← ${t('Semua portofolio','All portfolio')}</a></div>`)};
+ return head(k.judul[L],`<p class="muted">${k.kat[L]}</p>${alatPakai(k)}${media(k)}<div class="utuh" style="margin:20px 0">${k.foto||!tautan(k).length?pic(k.foto,t('Foto utama','Main photo')):''}</div><div class="grid utuh">${(k.galeri||[]).map(s=>pic(s)).join('')}</div>${rows(k.isi.map((v,i)=>[labels[i][L],v[L]]).filter(r=>r[1]).map(([a,b])=>[a,rapi(b)]))}<div class="btns"><a class="btn kembali" href="#karya">← ${t('Semua portofolio','All portfolio')}</a></div>`)};
 
 const app=document.getElementById('app'),nav=document.getElementById('nav');
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -471,6 +501,17 @@ app.addEventListener('click',e=>{const i=e.target.closest('.utuh img.ph');if(i)b
 app.addEventListener('keydown',e=>{const i=e.target.closest('.utuh img.ph');if(i&&(e.key==='Enter'||e.key===' ')){e.preventDefault();buka(i)}});
 addEventListener('hashchange',()=>lihat.open&&lihat.close());
 app.addEventListener('change',e=>{if(e.target.closest('.saring'))location.hash=e.target.value?'portofolio-'+e.target.value:'portofolio'});
+app.addEventListener('click',e=>{const b=e.target.closest('.putar');if(!b)return;const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title=b.getAttribute('aria-label');f.className='putar';b.replaceWith(f)});
+/* parallax halus di hero */
+if(!calm){let y=0,mx=0,my=0,cx=0,cy=0;
+ addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+ (function gerak(){requestAnimationFrame(gerak);
+  const hr=app.querySelector('.hero.utama');if(!hr||hr.getBoundingClientRect().bottom<0)return;
+  y+=(scrollY-y)*.12;cx+=(mx-cx)*.06;cy+=(my-cy)*.06;
+  const geser=(el,v,m=0)=>{if(el)el.style.transform=`translate3d(${(cx*m).toFixed(2)}px,${(y*v+cy*m).toFixed(2)}px,0)`};
+  geser(hr.querySelector('canvas.latar'),.18);geser(hr.querySelector('.wrap'),.08);
+  hr.querySelectorAll('.fc').forEach((el,i)=>{if(el.classList.contains('on'))el.style.transform='';else geser(el,[-.07,-.03,-.1,-.05][i%4],[10,-7,-11,8][i%4])});
+ })();}
 document.getElementById('lang').onclick=e=>{
  const b=e.target.closest('button');if(!b)return;
  L=+b.dataset.l;try{localStorage.setItem('lang',L)}catch(x){}
