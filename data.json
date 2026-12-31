@@ -685,6 +685,22 @@
         "Photoshop",
         "After Effects"
       ],
+      "link": [
+        {
+          "label": {
+            "id": "Tonton Film Hilsya",
+            "en": "Watch Hilsya Film"
+          },
+          "url": "https://youtu.be/9IKbgkDCwAw?si=ID0VUGAqQor7RErO"
+        },
+        {
+          "label": {
+            "id": "Tonton Film Sampai Maghrib",
+            "en": "Watch Sampai Maghrib Film"
+          },
+          "url": "https://youtu.be/L7eFSfwHlcw?si=UFUKGjvjy-KAcquS"
+        }
+      ],
       "brief": {
         "id": "Proyek ini mencakup produksi dua film pendek dengan cerita dan pesan yang berbeda. Hilsya mengangkat pentingnya semangat belajar dan usaha dalam meraih cita-cita, sementara Sampai Maghrib membawa pesan tentang ajakan untuk beribadah dan menjalankan puasa. Kedua film dikembangkan untuk menyampaikan pesan melalui cerita yang dekat dengan kehidupan sehari-hari.",
         "en": "This project involved the production of two short films, each carrying a different message. Hilsya highlights the importance of staying motivated in learning and working towards one's dreams, while Sampai Maghrib encourages audiences to embrace religious practices and fasting. Both films were developed to deliver meaningful messages through stories inspired by everyday life."
