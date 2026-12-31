@@ -611,6 +611,56 @@
         "id": "Menghasilkan dua video motion graphics untuk mendukung promosi Panen Hadiah Simpedes BRI Branch Office Bagan Batu. Video telah digunakan untuk kebutuhan publikasi acara dan mendapatkan respons positif dari pihak BRI, yang kemudian kembali mempercayakan pengerjaan video untuk periode berikutnya.",
         "en": "Delivered two motion graphics videos to support the promotion of Panen Hadiah Simpedes at BRI Branch Office Bagan Batu. The videos were used for event promotion and received positive feedback from BRI, leading to a repeat order for the following period."
       }
+    },
+    {
+      "id": "animasiedukasi",
+      "judul": {
+        "id": "Animasi Edukatif — Edukasi & Cerita Rakyat",
+        "en": "Educational Animation — Education & Folktales"
+      },
+      "segmen": "Work",
+      "tag": [
+        "Video Editor",
+        "Motion Graphic"
+      ],
+      "unggulan": false,
+      "foto": "/media/Cover Animasi Edukatif.jpg",
+      "tools": [
+        "Canva",
+        "After Effects"
+      ],
+      "link": [
+        {
+          "label": {
+            "id": "Lihat Animasi Edukasi",
+            "en": "\tWatch Educational Animation"
+          },
+          "url": "https://drive.google.com/file/d/1X6keC7Y0ojegadUgGzYM0UUX1nnixqc6/view"
+        },
+        {
+          "label": {
+            "id": "Lihat Animasi Cerita Rakyat",
+            "en": "Watch Folktale Animation"
+          },
+          "url": "https://drive.google.com/file/d/1FJq498hwgX8bFuTqTltfX9dUfLiQ-ndu/view"
+        }
+      ],
+      "brief": {
+        "id": "Proyek ini mencakup pembuatan dua video animasi dengan tema dan target audiens yang berbeda. Video pertama membahas perilaku seksual berisiko sebagai materi edukasi untuk remaja, sedangkan video kedua mengangkat cerita rakyat Legenda Rawa Pening yang ditujukan untuk anak-anak. Keduanya dikemas dalam bentuk animasi agar informasi dan cerita dapat disampaikan dengan cara yang lebih menarik dan mudah dipahami.",
+        "en": "This project involved creating two animated videos with different themes and target audiences. The first video focused on educating teenagers about risky sexual behaviors, while the second brought the Indonesian folktale The Legend of Rawa Pening to life for children. Both videos used animation to present information and storytelling in a more engaging and accessible way."
+      },
+      "peran": {
+        "id": "Berperan sebagai Video Editor dan Motion Graphic Designer yang bertanggung jawab menerjemahkan brief menjadi storyboard, mencari aset visual, serta mengembangkan rangkaian animasi sesuai materi dan karakter audiens masing-masing video.",
+        "en": "Worked as a Video Editor and Motion Graphic Designer, responsible for translating the provided briefs into storyboards, sourcing visual assets, and developing animated sequences tailored to each video's content and target audience."
+      },
+      "dikerjakan": {
+        "id": "- Mengembangkan storyboard berdasarkan brief dan materi yang telah diberikan.\n- Mencari dan memilih aset visual dari berbagai sumber yang sesuai dengan tema dan kebutuhan setiap adegan.\n- Menyusun alur visual agar informasi dan cerita dapat disampaikan secara runtut.\n- Membuat animasi teks, ilustrasi, dan berbagai elemen visual menggunakan motion graphics.\n- Menggabungkan hasil animasi dengan voice-over dan sound effects yang telah disediakan untuk membangun alur dan suasana video.",
+        "en": "- Developed storyboards based on the provided briefs and materials.\n- Sourced and selected visual assets from various sources to match each theme and scene.\n- Structured the visual flow to communicate information and stories in a clear and engaging way.\n- Created text animations, illustrations, and visual elements using motion graphics.\n- Combined the animations with provided voice-overs and sound effects to build the flow and atmosphere of each video."
+      },
+      "hasil": {
+        "id": "Menghasilkan dua video animasi dengan pendekatan visual yang disesuaikan dengan masing-masing audiens. Satu video menyampaikan edukasi mengenai perilaku seksual berisiko untuk remaja, sementara video lainnya mengangkat cerita rakyat Legenda Rawa Pening untuk anak-anak.",
+        "en": "Produced two animated videos with visual approaches tailored to their respective audiences. One delivered educational content about risky sexual behaviors for teenagers, while the other presented the Indonesian folktale The Legend of Rawa Pening for children."
+      }
     }
   ],
   "kartu": [
