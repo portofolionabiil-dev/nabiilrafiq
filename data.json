@@ -517,7 +517,8 @@
       },
       "segmen": "Work",
       "tag": [
-        "Video Editor"
+        "Video Editor",
+        "Motion Graphic"
       ],
       "unggulan": false,
       "foto": "/media/Cover Motion Graphic Tiket.com.jpg",
@@ -554,6 +555,59 @@
       "hasil": {
         "id": "Menghasilkan motion graphics pengumuman pemenang untuk ketiga kategori Sustainability Recognition dalam rangkaian Jagoan Pariwisata 2024.",
         "en": "Produced winner announcement motion graphics for all three Sustainability Recognition categories as part of Jagoan Pariwisata 2024."
+      }
+    },
+    {
+      "id": "brimotion",
+      "judul": {
+        "id": "Panen Hadiah Simpedes — Video Promosi BRI",
+        "en": "Panen Hadiah Simpedes — BRI Promotional Video"
+      },
+      "segmen": "Work",
+      "tag": [
+        "Video Editor",
+        "Motion Graphic"
+      ],
+      "unggulan": false,
+      "foto": "/media/Cover Motion Graphic BRI.jpg",
+      "galeri": [
+        "/media/Screenshot 2026-12-31 123903.png",
+        "/media/Screenshot 2026-12-31 123841.png"
+      ],
+      "tools": [
+        "After Effects",
+        "Photoshop",
+        "Canva"
+      ],
+      "link": [
+        {
+          "label": {
+            "id": "Lihat Video Periode 1",
+            "en": "Watch Period 1 Video"
+          },
+          "url": "https://drive.google.com/file/d/1uD08Oz_LwFhUNtVIztJP9DDcOkwKJrJd/view"
+        },
+        {
+          "label": {
+            "id": "Lihat Video Periode 2",
+            "en": "Watch Period 2 Video"
+          },
+          "url": "https://drive.google.com/file/d/1tXolJ1SVdst8FaWZBU6-Bl9QeOhhwTEz/view"
+        }
+      ],
+      "brief": {
+        "id": "Panen Hadiah Simpedes merupakan program undian hadiah bagi nasabah BRI yang diselenggarakan oleh BRI Branch Office Bagan Batu. Untuk mendukung promosi acara pada Periode 1 dan Periode 2, dibutuhkan video yang dapat mengajak masyarakat untuk mengikuti acara sekaligus memberikan informasi mengenai lokasi penyelenggaraan dan hadiah yang ditawarkan."
+      },
+      "peran": {
+        "id": "Berperan sebagai Motion Graphic Designer yang bertanggung jawab mengolah brief dan aset dari BRI menjadi video promosi yang menarik melalui animasi dan motion graphics."
+      },
+      "dikerjakan": {
+        "id": "- Mengembangkan konsep visual berdasarkan arahan dari BRI, termasuk konsep hadiah yang seolah-olah jatuh dari langit dengan latar belakang suasana langit.\n- Membuat animasi motion graphics untuk menampilkan berbagai hadiah yang ditawarkan dalam acara.\n- Mengolah dan menganimasikan teks informasi, termasuk nama acara dan lokasi penyelenggaraan.\n- Menyusun elemen visual yang telah disediakan BRI, seperti logo, aset hadiah, dan informasi acara, menjadi satu video promosi yang utuh.\n- Mengerjakan video promosi untuk dua periode penyelenggaraan, yaitu Periode 1 dan Periode 2.",
+        "en": "- Developed the visual direction based on BRI's brief, including a concept featuring prizes seemingly falling from the sky against a sky-themed background.\n- Created motion graphics to showcase the various prizes offered at the event.\n- Animated informational text, including the event name and venue details.\n- Arranged and animated the visual assets provided by BRI, including logos, prize images, and event information, into cohesive promotional videos.\n- Produced promotional videos for both event periods, Period 1 and Period 2."
+      },
+      "hasil": {
+        "id": "Menghasilkan dua video motion graphics untuk mendukung promosi Panen Hadiah Simpedes BRI Branch Office Bagan Batu. Video telah digunakan untuk kebutuhan publikasi acara dan mendapatkan respons positif dari pihak BRI, yang kemudian kembali mempercayakan pengerjaan video untuk periode berikutnya.",
+        "en": "Delivered two motion graphics videos to support the promotion of Panen Hadiah Simpedes at BRI Branch Office Bagan Batu. The videos were used for event promotion and received positive feedback from BRI, leading to a repeat order for the following period."
       }
     }
   ],
