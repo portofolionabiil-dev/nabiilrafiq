@@ -717,6 +717,56 @@
         "id": "Menghasilkan dua film pendek yang berhasil meraih prestasi dalam kompetisi:\n- Hilsya: Juara 1 Kompetisi Film Pendek Expose 3.0 di SMA 28.\n- Sampai Maghrib: Juara 1 Lomba Film Pendek Internal Sekolah.",
         "en": "Produced two short films that received first-place awards in their respective competitions:\n- Hilsya: 1st Place, Expose 3.0 Short Film Competition at SMA 28.\n- Sampai Maghrib: 1st Place, Internal School Short Film Competition."
       }
+    },
+    {
+      "id": "eventdokum",
+      "judul": {
+        "id": "Event Highlights & Documentation — PROCUP 3 & TORCHVEL II",
+        "en": "Event Highlights & Documentation — PROCUP 3 & TORCHVEL II"
+      },
+      "segmen": "Projects",
+      "tag": [
+        "Video Editor",
+        "Videographer",
+        "Event Documentation"
+      ],
+      "unggulan": false,
+      "foto": "/media/Cover Event Doc.jpg",
+      "tools": [
+        "Premiere Pro"
+      ],
+      "link": [
+        {
+          "label": {
+            "id": "Tonton Video PROCUP 3",
+            "en": "Watch PROCUP 3 Video"
+          },
+          "url": "https://youtu.be/NjresMSwIbQ?si=rs74ynRwiRahDhlC"
+        },
+        {
+          "label": {
+            "id": "Tonton Video TORCHVEL II",
+            "en": "Watch TORCHVEL II Video"
+          },
+          "url": "https://youtu.be/TNQfHfOpAZY?si=rMopRLiGTdpD1AbD"
+        }
+      ],
+      "brief": {
+        "id": "Proyek ini mencakup dokumentasi dua kegiatan olahraga dan sekolah, yaitu PROCUP 3 dan TORCHVEL II. Keduanya membutuhkan video highlights yang dapat merangkum berbagai momen penting sekaligus menggambarkan suasana dan keseruan acara. PROCUP 3 berfokus pada kompetisi futsal, sedangkan TORCHVEL II mencakup rangkaian kegiatan seperti pembukaan, modern dance, dan pertandingan futsal.",
+        "en": "This project involved documenting two sports and school events, PROCUP 3 and TORCHVEL II. Both required highlight videos that captured key moments while reflecting the atmosphere and excitement of each event. PROCUP 3 focused on a futsal competition, while TORCHVEL II featured several activities, including the opening ceremony, modern dance performances, and futsal matches."
+      },
+      "peran": {
+        "id": "Berperan sebagai Videographer dan Video Editor yang terlibat dalam proses produksi, mulai dari menentukan konsep dan alur video, mengambil gambar selama acara, hingga mengolah footage menjadi video highlights.",
+        "en": "Worked as a Videographer and Video Editor, contributing to the production process from developing the video concept and storyline to capturing event footage and editing the final highlights."
+      },
+      "dikerjakan": {
+        "id": "- Menentukan konsep dan alur video agar momen-momen penting dapat tersampaikan dengan menarik.\n- Melakukan pengambilan gambar untuk menangkap suasana, aktivitas, dan momen selama acara berlangsung.\n- Mengabadikan berbagai momen pertandingan futsal dalam dokumentasi PROCUP 3 bersama tim.\n- Mendokumentasikan rangkaian kegiatan TORCHVEL II, mulai dari pembukaan, penampilan modern dance, hingga pertandingan futsal.\n- Mengolah dan menyusun footage menjadi video highlights yang dinamis melalui proses editing.\n- Menyesuaikan pemilihan footage, transisi, dan musik untuk membangun suasana video.",
+        "en": "- Developed video concepts and storylines to present key event moments in an engaging way.\n- Captured event activities, atmosphere, and memorable moments through videography.\n- Documented various futsal match highlights during PROCUP 3 as part of a production team.\n- Covered the TORCHVEL II activities, including the opening ceremony, modern dance performances, and futsal matches.\n- Edited and arranged the footage into dynamic event highlight videos.\n- Selected footage, transitions, and music to build the overall flow and atmosphere of each video."
+      },
+      "hasil": {
+        "id": "Menghasilkan dua video highlights yang merangkum momen dan suasana PROCUP 3 serta TORCHVEL II. Kedua video menjadi dokumentasi visual dari rangkaian kegiatan yang diselenggarakan.",
+        "en": "Produced two highlight videos capturing the key moments and atmosphere of PROCUP 3 and TORCHVEL II, serving as visual documentation of both events."
+      }
     }
   ],
   "kartu": [
