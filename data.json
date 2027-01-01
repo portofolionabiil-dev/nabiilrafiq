@@ -983,6 +983,69 @@
         "id": "Menghasilkan desain high-fidelity dan prototype interaktif Bantu.In berdasarkan wireframe serta panduan visual yang telah disediakan. Proyek ini menjadi pengalaman dalam menerapkan panduan desain, menjaga konsistensi antarmuka, dan mengubah rancangan awal menjadi tampilan aplikasi yang lebih matang dan siap dipresentasikan.",
         "en": "Developed high-fidelity designs and an interactive prototype for Bantu.In based on the provided wireframes and visual guidelines. This project provided hands-on experience in applying design guidelines, maintaining interface consistency, and transforming initial layouts into a more refined application design ready for presentation."
       }
+    },
+    {
+      "id": "uiuxdesignexploration",
+      "judul": {
+        "id": "Eksplorasi UI/UX — Design Evaluation, Usability & UX Writing",
+        "en": "UI/UX Design Exploration — Design Evaluation, Usability & UX Writing"
+      },
+      "segmen": "Projects",
+      "tag": [
+        "UI/UX Design"
+      ],
+      "unggulan": false,
+      "foto": "/media/Cover UIUX Exploration.jpg",
+      "galeri": [
+        "/media/Screenshot 2027-01-01 164650.png",
+        "/media/Screenshot 2027-01-01 164920.png",
+        "/media/Screenshot 2027-01-01 164945.png",
+        "/media/Screenshot 2027-01-01 165001.png",
+        "/media/Screenshot 2027-01-01 165016.png",
+        "/media/Screenshot 2027-01-01 165030.png",
+        "/media/Screenshot 2027-01-01 165042.png",
+        "/media/WT0RtxoglJKbHPmoeJezjFk2S7U.webp",
+        "/media/HVJgaoV9hrTqDZULObeW9wu4a7E.webp",
+        "/media/32Y3nEavaCjMSO0YyohyF20Stf8.webp",
+        "/media/ABZlsKwHAV5MjphS033tN95WE.webp",
+        "/media/gM7oDm60kMlbMeHuGC3aZ8KnXL4.webp",
+        "/media/Hj4j0hXMi8zm35OxgQ5H4ELTV4.webp",
+        "/media/Mf4ZMh4O2afVHYYEaxAfTCGmoh4.webp",
+        "/media/nIU0lH8lmTseJzELCwV9WWbVz3c.webp",
+        "/media/gJFtgLr6ZSDXx0t7hAjCU2tvk.webp",
+        "/media/4daC46ZaBcidgxKetLn9Tcto.webp",
+        "/media/0Q6q4DtVVd5cTgcARLKFCyfkBs.webp",
+        "/media/pAepxIUE5wb3IMXQw38KqQ6AY8A.webp",
+        "/media/5c3Ta9FvmJquQ5m7A73dSo23zm8.webp",
+        "/media/24MckfDCgmF6zGE164nhWu8OPU.webp",
+        "/media/x83NzrUVPLEKAxWtZEIJjwV8S6U.webp",
+        "/media/RkbgZTIEwWeRObhgvWr4CdCG10.webp",
+        "/media/Wn0CX0rYPNqg0n3UrrU4FJVuCA.webp",
+        "/media/M6w9rOBom7yxyWI9rjvSbJBc.webp",
+        "/media/S7VnFuMzGhW0XyoVzoCLIGfLmQ0.webp",
+        "/media/IXbtbxRl9Y8vyaL8RoaauaVpbCQ.webp",
+        "/media/0OOAKSrNavPx28AUNlcmNJU5yo.webp",
+        "/media/bU8k1CPg46VgWhqZrK3dVMLdEg.webp"
+      ],
+      "tools": [
+        "Figma"
+      ],
+      "brief": {
+        "id": "Sebagai bagian dari program UI/UX Design Bootcamp, project ini mencakup beberapa latihan untuk mengeksplorasi dasar-dasar perancangan pengalaman pengguna. Mulai dari memahami kesesuaian desain dengan kebutuhan dan estetika produk, mengevaluasi usability sebuah aplikasi menggunakan 10 Usability Heuristics, hingga menyusun UX Writing pada tampilan aplikasi. Setiap latihan memberikan kesempatan untuk memahami bagaimana desain dan komunikasi antarmuka dapat memengaruhi pengalaman pengguna.",
+        "en": "As part of the UI/UX Design Bootcamp, this project involved several exercises exploring the fundamentals of user experience design. The tasks included evaluating design choices based on product needs and aesthetics, assessing application usability using the 10 Usability Heuristics, and developing UX Writing for existing application interfaces. Each exercise provided an opportunity to understand how design and interface communication influence the overall user experience."
+      },
+      "peran": {
+        "id": "Berperan sebagai UI/UX Designer dalam mengerjakan serangkaian latihan yang berfokus pada evaluasi desain, usability, dan UX Writing. Melalui setiap tugas, aku mengeksplorasi cara menilai kualitas desain, mengidentifikasi aspek yang dapat ditingkatkan, serta menyusun komunikasi antarmuka yang lebih jelas dan mudah dipahami pengguna.",
+        "en": "Worked as a UI/UX Designer across a series of exercises focused on design evaluation, usability, and UX Writing. Through each assignment, I explored how to assess design quality, identify areas for improvement, and create interface communication that is clearer and easier for users to understand."
+      },
+      "dikerjakan": {
+        "id": "• Design Evaluation (Design Riddle): Menganalisis beberapa pilihan desain berdasarkan kebutuhan dan estetika produk, kemudian menentukan elemen visual yang paling sesuai untuk diterapkan pada rancangan aplikasi tiket kereta.\n• Usability Heuristics: Merangkum 10 prinsip Usability Heuristics sebagai dasar evaluasi, kemudian menerapkannya untuk meninjau pengalaman penggunaan aplikasi McDonald's serta mengidentifikasi aspek usability pada antarmukanya.\n• UX Writing (Bring Experience With Phrases): Menyusun teks dan pesan antarmuka pada rancangan high-fidelity yang telah disediakan agar informasi lebih jelas, komunikatif, dan mudah dipahami pengguna.",
+        "en": "• Design Evaluation (Design Riddle): Analyzed different design options based on product needs and aesthetics, then selected the most suitable visual elements for a train ticket booking application interface.\n• Usability Heuristics: Summarized the 10 Usability Heuristics principles as an evaluation framework, then applied them to review the user experience of the McDonald's application and identify usability aspects of its interface.\n• UX Writing (Bring Experience With Phrases): Developed interface text and messaging for provided high-fidelity designs to make information clearer, more engaging, and easier for users to understand."
+      },
+      "hasil": {
+        "id": "Menyelesaikan tiga latihan UI/UX Design yang mencakup evaluasi desain produk, peninjauan usability aplikasi, dan penyusunan UX Writing. Melalui rangkaian project ini, aku memperoleh pengalaman dalam menilai kualitas desain dari sisi kebutuhan pengguna, memahami prinsip-prinsip usability, serta menyusun komunikasi antarmuka yang mendukung pengalaman pengguna.",
+        "en": "Completed three UI/UX Design exercises covering product design evaluation, application usability assessment, and UX Writing. Through these projects, I gained experience in evaluating design quality from a user perspective, understanding usability principles, and developing interface communication that supports a better user experience."
+      }
     }
   ],
   "kartu": [
