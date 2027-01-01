@@ -900,6 +900,13 @@
             "en": "View High Fidelity Edukids"
           },
           "url": "https://www.figma.com/design/NUNKpQNI2EdakhADFp00Bj/Nabiil-Rafiq-Akmali-Hasan_13063_Mission-2-Intermediate-UI---Mission-1-Advanced-UI?node-id=4-224&p=f"
+        },
+        {
+          "label": {
+            "id": "Research Report",
+            "en": "Research Report"
+          },
+          "url": "https://www.figma.com/board/zINc0FLk8XfgWmSJUNwhb0/Research-Report--Nabiil-Rafiq-Akmali-Hasan-?node-id=0-1&p=f"
         }
       ],
       "brief": {
@@ -917,6 +924,64 @@
       "hasil": {
         "id": "Menghasilkan rangkaian perancangan UI/UX EduKids yang mencakup hasil riset pengguna, user persona, user journey map, user flow, design system, wireframe, hingga prototype interaktif. Proyek ini memberikan pengalaman dalam mengembangkan sebuah konsep aplikasi melalui proses UI/UX secara menyeluruh, mulai dari memahami pengguna hingga menghasilkan rancangan produk digital.",
         "en": "Delivered a complete UI/UX design process for EduKids, including user research findings, user personas, user journey maps, user flows, a design system, wireframes, and an interactive prototype. This project provided hands-on experience in developing an application concept through an end-to-end UI/UX process, from understanding user needs to creating a digital product design."
+      }
+    },
+    {
+      "id": "bantuin",
+      "judul": {
+        "id": "Bantu.In — Desain UI dan Prototipe Aplikasi",
+        "en": "Bantu.In — UI Design & App Prototyping"
+      },
+      "segmen": "Projects",
+      "tag": [
+        "UI/UX Design"
+      ],
+      "unggulan": false,
+      "foto": "/media/Cover Bantuin.jpg",
+      "galeri": [
+        "/media/wK07UoKeBSEh5FhrguhlA6uPbPw.avif",
+        "/media/k8GYLP6BwWlp3pfdNr0MfJYFig.avif",
+        "/media/PugRtJs4bcsW2uH2wQt99HrjqUw.avif",
+        "/media/LjxiI15LuoVKRXcTSyGFWs36G8E.avif",
+        "/media/RrfPDZ4fx0z7zpwPOhnm1NzxNU.avif",
+        "/media/vvxBMP83UWBvbDxo2exXvVfe0.avif",
+        "/media/WbIR46mv1PncgSbsF8cZF9WjTr4.avif",
+        "/media/PGSVlAFBYESq73dOrDu8xLmt4.avif"
+      ],
+      "tools": [
+        "Figma"
+      ],
+      "link": [
+        {
+          "label": {
+            "id": "Lihat Hi-Fi",
+            "en": "View Hi-Fi"
+          },
+          "url": "https://www.figma.com/design/zBKSJWAJF6Jgfp8h6ablBE/Bantu.In-Mission-Int-1-UI--Nabiil-Rafiq-Akmali-Hasan-?node-id=6025-478&p=f"
+        },
+        {
+          "label": {
+            "id": "Lihat Wireframe",
+            "en": "View Wireframe"
+          },
+          "url": "https://www.figma.com/design/zBKSJWAJF6Jgfp8h6ablBE/Bantu.In-Mission-Int-1-UI--Nabiil-Rafiq-Akmali-Hasan-?node-id=2067-68&p=f"
+        }
+      ],
+      "brief": {
+        "id": "Bantu.In merupakan konsep aplikasi yang dirancang untuk memudahkan pengguna menemukan Asisten Rumah Tangga (ART) tanpa harus datang langsung ke yayasan. Selain membantu proses pencarian, aplikasi ini juga menghadirkan fitur pemantauan kinerja, pelaporan pekerjaan, serta komunikasi antara pengguna dan ART. Proyek ini berfokus pada pengembangan desain antarmuka dari wireframe yang telah disediakan dengan mengikuti panduan visual aplikasi.",
+        "en": "Bantu.In is an application concept designed to help users find domestic helpers without having to visit an agency in person. Beyond simplifying the search process, the application also features performance monitoring, work reporting, and communication between users and domestic helpers. This project focused on transforming provided wireframes into user interfaces while following the application's visual guidelines."
+      },
+      "peran": {
+        "id": "Berperan sebagai UI Designer yang bertanggung jawab mengembangkan wireframe yang telah disediakan menjadi desain high-fidelity dan prototype interaktif. Dalam prosesnya, aku mengikuti panduan visual aplikasi, mulai dari penggunaan warna, logo, ikon, hingga elemen desain lainnya untuk menghasilkan tampilan yang konsisten dan mudah digunakan.",
+        "en": "Worked as a UI Designer, responsible for transforming the provided wireframes into high-fidelity designs and an interactive prototype. Throughout the process, I followed the application's visual guidelines, including colors, logo, icons, and other design elements to create a consistent and user-friendly interface."
+      },
+      "dikerjakan": {
+        "id": "• High-Fidelity Design: Mengembangkan wireframe yang telah disediakan menjadi tampilan antarmuka dengan memperhatikan konsistensi visual, estetika, dan kemudahan penggunaan.\n• Design Guidelines: Menerapkan panduan visual yang tersedia, termasuk warna, tipografi, logo, ikon, shadow, serta elemen desain lainnya.\n• UI Components: Menyesuaikan dan menerapkan berbagai elemen antarmuka agar memiliki tampilan yang konsisten di setiap halaman aplikasi.\n• Prototyping: Menghubungkan halaman-halaman yang telah dirancang menjadi prototype interaktif untuk menggambarkan alur penggunaan aplikasi.",
+        "en": "• High-Fidelity Design: Transformed the provided wireframes into polished user interfaces, focusing on visual consistency, aesthetics, and usability.\n• Design Guidelines: Applied the provided visual guidelines, including colors, typography, logo, icons, shadows, and other design elements.\n• UI Components: Adapted and applied interface elements to maintain a consistent appearance across different application screens.\n• Prototyping: Connected the designed screens into an interactive prototype to demonstrate the application's user flow."
+      },
+      "hasil": {
+        "id": "Menghasilkan desain high-fidelity dan prototype interaktif Bantu.In berdasarkan wireframe serta panduan visual yang telah disediakan. Proyek ini menjadi pengalaman dalam menerapkan panduan desain, menjaga konsistensi antarmuka, dan mengubah rancangan awal menjadi tampilan aplikasi yang lebih matang dan siap dipresentasikan.",
+        "en": "Developed high-fidelity designs and an interactive prototype for Bantu.In based on the provided wireframes and visual guidelines. This project provided hands-on experience in applying design guidelines, maintaining interface consistency, and transforming initial layouts into a more refined application design ready for presentation."
       }
     }
   ],
