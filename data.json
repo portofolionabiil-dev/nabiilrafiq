@@ -768,6 +768,51 @@
         "id": "Menghasilkan dua video highlights yang merangkum momen dan suasana PROCUP 3 serta TORCHVEL II. Kedua video menjadi dokumentasi visual dari rangkaian kegiatan yang diselenggarakan.",
         "en": "Produced two highlight videos capturing the key moments and atmosphere of PROCUP 3 and TORCHVEL II, serving as visual documentation of both events."
       }
+    },
+    {
+      "id": "destinasyik",
+      "judul": {
+        "id": "DestinAsyik — Website Rekomendasi Perjalanan"
+      },
+      "segmen": "Projects",
+      "tag": [
+        "UI/UX Design"
+      ],
+      "unggulan": false,
+      "foto": "/media/Cover DestinAsyik.jpg",
+      "galeri": [
+        "/media/bW4xu1DxGSR32GqtkT50ydMSZI.webp",
+        "/media/my6aAUrcxv6kOat22GcXTbnDDg.webp",
+        "/media/65N3KIs5aiIQ943pxiF7oYdbr0.webp"
+      ],
+      "tools": [
+        "Figma"
+      ],
+      "link": [
+        {
+          "label": {
+            "id": "Jelajahi Prototype",
+            "en": "Explore Prototype"
+          },
+          "url": "https://www.figma.com/proto/TkPtFnLKhnY1NAebNKr5T3/Prototype-DestinAsyik?page-id=646%3A536&node-id=885-739&starting-point-node-id=646%3A1802&t=k8OF2htN9QYP0NXD-1"
+        }
+      ],
+      "brief": {
+        "id": "Merencanakan perjalanan ke suatu kota terkadang membuat wisatawan bingung menentukan destinasi yang ingin dikunjungi. Berangkat dari permasalahan tersebut, DestinAsyik dikembangkan sebagai website yang membantu wisatawan menemukan rekomendasi tempat wisata di Yogyakarta. Website ini menyediakan informasi destinasi, rekomendasi wisata bulanan, hingga pilihan paket perjalanan yang dapat membantu pengguna merencanakan liburannya dengan lebih mudah.\n\nProyek ini merupakan final project dalam program Studi Independen MSIB dan dikerjakan bersama tim.",
+        "en": "Planning a trip to a new city can sometimes leave travelers unsure about which destinations to visit. To address this, DestinAsyik was designed as a website that helps travelers discover recommended destinations in Yogyakarta. It provides destination information, monthly travel recommendations, and curated travel packages to make trip planning easier."
+      },
+      "peran": {
+        "id": "Berkontribusi sebagai UI/UX Designer dengan fokus pada perancangan user flow, wireframe, desain antarmuka, dan prototype website. Bekerja bersama tim untuk menerjemahkan kebutuhan pengguna dan konsep produk menjadi pengalaman website yang mudah digunakan.",
+        "en": "Contributed as a UI/UX Designer, focusing on user flow, wireframing, interface design, and website prototyping. Collaborated with the team to translate user needs and product concepts into an intuitive website experience."
+      },
+      "dikerjakan": {
+        "id": "- User Flow: Merancang alur navigasi untuk membantu pengguna menjelajahi fitur dan menemukan informasi yang dibutuhkan.\n- Wireframing: Membuat kerangka tampilan halaman sebagai dasar sebelum masuk ke tahap desain visual.\n- UI Design: Merancang tampilan antarmuka website dengan memperhatikan tata letak, visual, dan kemudahan pengguna dalam mengakses informasi.\n- Prototyping: Menghubungkan rancangan antarmuka menjadi prototype interaktif untuk menggambarkan alur penggunaan website.\n- Feature Design: Merancang tampilan berbagai fitur, mulai dari pencarian destinasi, rekomendasi wisata bulanan, detail tempat wisata, harga, dan ulasan, hingga paket wisata dengan informasi itinerary, aktivitas, fasilitas, dan pendamping tour guide.",
+        "en": "- User Flow: Designed navigation flows to help users explore the website and find relevant information.\n- Wireframing: Created page layouts and structural frameworks as the foundation for the visual design.\n- UI Design: Designed the website interface, focusing on layout, visual presentation, and ease of navigation.\n- Prototyping: Connected interface designs into an interactive prototype to demonstrate the intended user experience.\n- Feature Design: Designed various website features, including destination search, monthly recommendations, destination details, pricing, reviews, and guided travel packages with itineraries, activities, and facility information."
+      },
+      "hasil": {
+        "id": "Menghasilkan prototype website DestinAsyik yang menggabungkan pencarian destinasi dan rekomendasi perjalanan dalam satu platform. Prototype diuji secara internal dan dipresentasikan sebagai final project program Studi Independen MSIB.",
+        "en": "Developed the DestinAsyik website prototype, bringing destination discovery and travel recommendations together in one platform. The prototype underwent internal testing and was presented as the final project of the MSIB Independent Study Program."
+      }
     }
   ],
   "kartu": [
