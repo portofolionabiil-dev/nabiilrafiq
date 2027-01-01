@@ -813,6 +813,111 @@
         "id": "Menghasilkan prototype website DestinAsyik yang menggabungkan pencarian destinasi dan rekomendasi perjalanan dalam satu platform. Prototype diuji secara internal dan dipresentasikan sebagai final project program Studi Independen MSIB.",
         "en": "Developed the DestinAsyik website prototype, bringing destination discovery and travel recommendations together in one platform. The prototype underwent internal testing and was presented as the final project of the MSIB Independent Study Program."
       }
+    },
+    {
+      "id": "edukids",
+      "judul": {
+        "id": "EduKids — Perancangan UI/UX Aplikasi Edutech",
+        "en": "EduKids — End-to-End UI/UX Design"
+      },
+      "segmen": "Projects",
+      "tag": [
+        "UI/UX Design"
+      ],
+      "unggulan": false,
+      "foto": "/media/Cover Edukids.jpg",
+      "galeri": [
+        "/media/LOScj3Ils6QSqerexW4ugXfFg.webp",
+        "/media/OHFKt7e5Hv0j6YYzqJt7oEM2z5A.png",
+        "/media/Nn5yEBV4Nk7wJc9mqnFcAlYdQ.webp",
+        "/media/stdSLPs58AuQ9vpNz8uVu5Tfos.png",
+        "/media/aRgSUuA2ex2TOEdOqtFaoL7CIks.png",
+        "/media/bvAYNvY3MJA4ZnbUC0t0FPRXflU.png",
+        "/media/emQ93QisRUyWXMYa6npUcRBcwcg.png",
+        "/media/Yt6yhB2SYqCAJ7Fr28asZAIvVJQ.png",
+        "/media/5AjTYFxSJ5YL0gCPdvcARAFd3ZE.png",
+        "/media/eWaGGKg9VIiyHYePKhlVDvag.png",
+        "/media/vpnQf1mi1DxYjmhQM2Py6Qi4T10.png",
+        "/media/zHinUDlvqcBGnIUH59Floj30TuM.webp",
+        "/media/FxUzX8Me3rwhK1xr3JF7xLzRXvw.webp",
+        "/media/1wZP6TgNhLtHsvJhSGRyfmvX99E.webp",
+        "/media/oi0L2tx783v9XLwnGihLTWbzR7A.webp",
+        "/media/MZjDWQNbwCniyKwhUPHNE78.webp",
+        "/media/cEhyPTTxSwdr8GkuT5TLEWdqyzg.png",
+        "/media/j6wWUTknZYj6lgcq3B41zVysoz0.png",
+        "/media/KK9Ea8RRPWGTDCTB4FeSDFTWFc.png",
+        "/media/KXfOKbZoIYH4jBuqWLJVcv1wDM.png",
+        "/media/omd0sKU9BIrMVWf7gLLN0aIL4l8.avif",
+        "/media/ECcWLBPxA0u0Prfh5pCDA5jgmk.avif",
+        "/media/qvFSjtnJAunOr6F2EkbHwRivaQw.avif",
+        "/media/JaKgWmSlWXT0kNHttxAPHBWSu9I.avif",
+        "/media/um88Sq0tKvJARljqfx21fO2Z8.avif",
+        "/media/kTTjWNa9k2Tm6omGRIqcOxVND0.avif",
+        "/media/7qzkx4ty44WoUpP7aX3B8aoNEsU.avif",
+        "/media/hWjFJzsusV0e227l6XPWhQ9aw.avif",
+        "/media/JxsHbog7FqAXa9FitReJuUvZHE.avif",
+        "/media/fMFLaBmeUzFkmq1fHReoNOASEaM.avif",
+        "/media/2jeC4Wi9tAY8ZMVHR2JGjePjFyg.avif",
+        "/media/NsddtN2f2KLqjJBCKd7bCd5wE.avif",
+        "/media/FzQR1A2Sb9gsomEhChfo23x28.avif",
+        "/media/aWfAPN1kc5revx8pmoZSeJn1v4.avif",
+        "/media/fZ2gfrlVCNh77ekw9atqDvjsMf0.avif",
+        "/media/yP0kh40Vdq8OQb1uBQtIA1Hc5M.avif",
+        "/media/wRkpSnrDKUGYGU4mPIeEBcEaok.avif",
+        "/media/JTPdRM3P9LMSw8Xnh6GxP0IEpP0.avif",
+        "/media/ipQSLDl11815gTqhkRv5aE6E.avif",
+        "/media/6cjzLZFqR71KQNQlLGqLa4tQI.avif",
+        "/media/OrMTUgCSMEn0qi4WNmweMvVxmA.avif",
+        "/media/P0iXTj3zZMMuaPf0Z9O41Fj0Rr0.avif",
+        "/media/JHJB2WenF8Hcdz1CIq5fOteeBlA.avif",
+        "/media/bF3KlrIzixSgSKPYxqqtxZdG9lQ.avif",
+        "/media/yY006YNj51mbIFVpfv3Ii3DK0.avif",
+        "/media/2mtlkoUNuEfHVaxJqNcy8ojyRsA.avif",
+        "/media/Jdq5TOGpmiFq4lAQhMgQLAY0sU.avif",
+        "/media/yo8xeKdJH3MaVOYruIvEgLw8.avif",
+        "/media/NcvkcuPxQlwzJA4HC816wmugc4Q.avif",
+        "/media/kCg5hiu520FnzyMzZY42U84ZD0U.avif",
+        "/media/TEl3m5xjQWgSzzjnZtT4LPeFytI.avif",
+        "/media/kxOopEJ9glW9BvTtZi6830DFhVw.avif",
+        "/media/jZcoxkTVgtnwULKV5deWUk6mK0.avif",
+        "/media/Q775b9azA3WjCObhXEurGgWyY.avif",
+        "/media/ZqeramHYdXMPoQQ9eLTQVnoOFpk.avif"
+      ],
+      "tools": [
+        "Figma"
+      ],
+      "link": [
+        {
+          "label": {
+            "id": "Lihat Prototype EduKids",
+            "en": "View EduKids Prototype"
+          },
+          "url": "https://www.figma.com/proto/NUNKpQNI2EdakhADFp00Bj/Nabiil-Rafiq-Akmali-Hasan_13063_Mission-2-Intermediate-UI---Mission-1-Advanced-UI?node-id=98-5787&t=wDA6ydDESj23nE1G-1&starting-point-node-id=98%3A5733"
+        },
+        {
+          "label": {
+            "id": "Lihat High Fidelity Edukids",
+            "en": "View High Fidelity Edukids"
+          },
+          "url": "https://www.figma.com/design/NUNKpQNI2EdakhADFp00Bj/Nabiil-Rafiq-Akmali-Hasan_13063_Mission-2-Intermediate-UI---Mission-1-Advanced-UI?node-id=4-224&p=f"
+        }
+      ],
+      "brief": {
+        "id": "EduKids merupakan konsep aplikasi Edutech yang ditujukan untuk anak-anak. Proyek ini berfokus pada perancangan pengalaman pengguna dan tampilan aplikasi, dimulai dari memahami kebutuhan pengguna melalui riset hingga mengembangkan desain antarmuka dan prototype. Tujuannya adalah menerjemahkan hasil riset menjadi rancangan aplikasi yang mudah dipahami dan nyaman digunakan.",
+        "en": "EduKids is an Edutech application concept designed for children. This project focused on developing the user experience and application interface, starting with understanding user needs through research and continuing with interface design and prototyping. The goal was to translate research findings into an intuitive and user-friendly application design."
+      },
+      "peran": {
+        "id": "Berperan sebagai UI/UX Designer yang mengerjakan rangkaian proses perancangan aplikasi, mulai dari perencanaan riset, analisis kebutuhan pengguna, pemetaan user journey, hingga pengembangan desain antarmuka dan prototype. Seluruh proses dilakukan secara bertahap dengan menjadikan hasil riset sebagai dasar dalam pengambilan keputusan desain.",
+        "en": "Worked as a UI/UX Designer throughout the application design process, covering research planning, user needs analysis, user journey mapping, and the development of the user interface and prototype. Each stage was carried out progressively, using research findings to guide design decisions."
+      },
+      "dikerjakan": {
+        "id": "• User Research Planning: Menyusun rencana riset untuk memahami kebutuhan dan pengalaman pengguna terhadap aplikasi EduKids.\n• Research & Analysis: Melakukan interview atau survei, menganalisis temuan, serta menyusun hasilnya dalam bentuk research report.\n• User Persona & Journey Mapping: Membuat user persona dan user journey map untuk memahami karakteristik, kebutuhan, serta perjalanan pengguna saat berinteraksi dengan aplikasi.\n• User Flow: Merancang alur penggunaan aplikasi untuk menggambarkan langkah-langkah pengguna dalam mengakses berbagai fitur.\n• Design System: Mengembangkan moodboard dan design system yang mencakup typography, logo, color palette, serta komponen UI untuk menjaga konsistensi desain.\n• Wireframing: Menyusun kerangka tampilan aplikasi sebagai dasar pengembangan desain antarmuka.\n• UI Design: Mengembangkan wireframe menjadi desain high-fidelity dengan memperhatikan visual, konsistensi, dan kemudahan penggunaan.\n• Prototyping: Menghubungkan berbagai halaman desain menjadi prototype interaktif untuk menggambarkan pengalaman penggunaan aplikasi.",
+        "en": "• User Research Planning: Developed a research plan to understand user needs and experiences related to the EduKids application.\n• Research & Analysis: Conducted interviews or surveys, analyzed findings, and documented the results in a research report.\n• User Persona & Journey Mapping: Created user personas and user journey maps to understand user characteristics, needs, and experiences when interacting with the application.\n• User Flow: Designed application flows to illustrate how users navigate and access different features.\n• Design System: Developed a moodboard and design system covering typography, logo, color palette, and UI components to maintain visual consistency.\n• Wireframing: Created application wireframes as the foundation for interface development.\n• UI Design: Transformed wireframes into high-fidelity designs, focusing on visual presentation, consistency, and usability.\n• Prototyping: Connected multiple interface screens into an interactive prototype to demonstrate the intended user experience."
+      },
+      "hasil": {
+        "id": "Menghasilkan rangkaian perancangan UI/UX EduKids yang mencakup hasil riset pengguna, user persona, user journey map, user flow, design system, wireframe, hingga prototype interaktif. Proyek ini memberikan pengalaman dalam mengembangkan sebuah konsep aplikasi melalui proses UI/UX secara menyeluruh, mulai dari memahami pengguna hingga menghasilkan rancangan produk digital.",
+        "en": "Delivered a complete UI/UX design process for EduKids, including user research findings, user personas, user journey maps, user flows, a design system, wireframes, and an interactive prototype. This project provided hands-on experience in developing an application concept through an end-to-end UI/UX process, from understanding user needs to creating a digital product design."
+      }
     }
   ],
   "kartu": [
