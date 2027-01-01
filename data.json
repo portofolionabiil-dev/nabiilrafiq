@@ -1046,6 +1046,62 @@
         "id": "Menyelesaikan tiga latihan UI/UX Design yang mencakup evaluasi desain produk, peninjauan usability aplikasi, dan penyusunan UX Writing. Melalui rangkaian project ini, aku memperoleh pengalaman dalam menilai kualitas desain dari sisi kebutuhan pengguna, memahami prinsip-prinsip usability, serta menyusun komunikasi antarmuka yang mendukung pengalaman pengguna.",
         "en": "Completed three UI/UX Design exercises covering product design evaluation, application usability assessment, and UX Writing. Through these projects, I gained experience in evaluating design quality from a user perspective, understanding usability principles, and developing interface communication that supports a better user experience."
       }
+    },
+    {
+      "id": "dataanalyst",
+      "judul": {
+        "id": "SuryaHub — Analisis Data & Strategi Pemasaran",
+        "en": "SuryaHub — Data Analysis & Marketing Strategy"
+      },
+      "segmen": "Projects",
+      "tag": [
+        "Data Analyst"
+      ],
+      "unggulan": false,
+      "foto": "/media/Cover Data Analyst.jpg",
+      "galeri": [
+        "/media/HQVbwICg4SHahPdvqY5BySDsg.webp",
+        "/media/jL6uoBHyfiD0puV3R0kuM2mtFg.webp",
+        "/media/uHQZzn1T11XEVsVrXxRVezfNwc.webp",
+        "/media/ELVkJwiyVdNADEOKYEiMl4GxA.webp",
+        "/media/jUugoN9kNQXk8QkSI66FqClOh94.webp",
+        "/media/DRa8yqNliksUsI2saQzTI5qLo.webp",
+        "/media/NVcQiRloFsqcuudIlUD7auZ4M.webp",
+        "/media/ZFcmkll7025wXS1TPB8Uq088Gs.webp",
+        "/media/5Fjx74GAdTD8Vqp3i8L1XXcsE.webp",
+        "/media/qSqcWKplQC6GTuRYwfjAk5fEoc.webp",
+        "/media/57qNGPauGAQBZHr1JCRm9MtdWs.webp"
+      ],
+      "tools": [
+        "Excel",
+        "SQL",
+        "Looker Studio"
+      ],
+      "link": [
+        {
+          "label": {
+            "id": "Lihat Analyst Report",
+            "en": "View Analyst Report"
+          },
+          "url": "https://drive.google.com/file/d/1whbxjqZSSum5IVDbMGRfBYNeqb8rQNeE/view"
+        }
+      ],
+      "brief": {
+        "id": "SuryaHub merupakan studi kasus bisnis e-commerce yang berfokus pada analisis perilaku dan pola transaksi pelanggan. Permasalahan yang diangkat adalah meningkatnya jumlah transaksi, tetapi pendapatan rata-rata per pelanggan cenderung stagnan.\n\nMelalui proyek ini, dilakukan analisis terhadap karakteristik pelanggan, pola pembelian, performa channel penjualan, serta efektivitas program loyalitas. Tujuannya adalah menemukan insight yang dapat membantu bisnis memahami pelanggannya dan menentukan strategi pemasaran yang lebih tepat.\n\nProyek ini merupakan final project Data Analyst Bootcamp Harisenin.com yang dikerjakan secara individu menggunakan dataset yang telah disediakan.",
+        "en": "SuryaHub is an e-commerce business case study focused on analyzing customer behavior and transaction patterns. The main challenge was identifying why the number of transactions was increasing while average revenue per customer remained relatively stagnant.\n\nThe project involved analyzing customer characteristics, purchasing patterns, sales channel performance, and loyalty program effectiveness. The goal was to uncover insights that could help the business better understand its customers and develop more effective marketing strategies.\n\nThis project was completed individually as the final project of the Harisenin.com Data Analyst Bootcamp using a provided dataset."
+      },
+      "peran": {
+        "id": "Berperan sebagai Data Analyst yang bertanggung jawab mengerjakan seluruh proses analisis secara mandiri, mulai dari pengolahan dan eksplorasi data hingga penyusunan insight serta rekomendasi bisnis. Hasil analisis kemudian dirangkum dalam bentuk Analyst Report untuk menjelaskan temuan dan peluang pengembangan strategi pemasaran bagi SuryaHub.",
+        "en": "Worked as a Data Analyst, independently handling the entire analytical process, from data preparation and exploration to developing insights and business recommendations. The findings were then compiled into an Analyst Report to communicate key discoveries and potential marketing opportunities for SuryaHub."
+      },
+      "dikerjakan": {
+        "id": "• Data Cleaning & Preparation: Mengolah dan mempersiapkan dataset agar lebih terstruktur dan siap digunakan untuk proses analisis.\n• Exploratory Data Analysis (EDA): Mengeksplorasi data untuk memahami karakteristik pelanggan, pola transaksi, dan kecenderungan perilaku pembelian.\n• Customer Analysis: Menganalisis karakteristik serta segmentasi pelanggan berdasarkan informasi dan pola transaksi yang tersedia.\n• Sales Channel Analysis: Membandingkan performa tiga channel penjualan, yaitu Online, In-Store, dan Mixed, untuk memahami kontribusi masing-masing channel terhadap bisnis.\n• Loyalty Program Analysis: Mengevaluasi efektivitas program loyalitas serta melihat peluang untuk meningkatkan keterlibatan dan pembelian pelanggan.\n• Data Visualization: Menyajikan hasil analisis melalui visualisasi data agar temuan lebih mudah dipahami.\n• Business Insight & Recommendation: Menginterpretasikan hasil analisis menjadi insight dan rekomendasi strategi pemasaran yang dapat dipertimbangkan oleh bisnis.",
+        "en": "• Data Cleaning & Preparation: Cleaned and prepared the dataset to ensure it was structured and ready for analysis.\n• Exploratory Data Analysis (EDA): Explored the data to understand customer characteristics, transaction patterns, and purchasing behavior.\n• Customer Analysis: Analyzed customer characteristics and segments based on the available customer information and transaction patterns.\n• Sales Channel Analysis: Compared the performance of three sales channels—Online, In-Store, and Mixed—to understand each channel's contribution to the business.\n• Loyalty Program Analysis: Evaluated the effectiveness of the loyalty program and identified opportunities to improve customer engagement and purchasing activity.\n• Data Visualization: Presented analytical findings through data visualizations to make insights easier to understand.\n• Business Insight & Recommendation: Translated analytical findings into insights and marketing strategy recommendations for potential business improvements."
+      },
+      "hasil": {
+        "id": "Menghasilkan Analyst Report yang merangkum proses analisis, temuan utama, serta rekomendasi strategi pemasaran untuk SuryaHub. Melalui proyek ini, berhasil mengidentifikasi berbagai pola perilaku pelanggan, performa channel penjualan, dan peluang pengembangan program loyalitas yang dapat menjadi pertimbangan dalam pengambilan keputusan bisnis.\n\nProyek ini juga menjadi pengalaman dalam menerapkan proses analisis data secara menyeluruh, mulai dari pengolahan data hingga menyampaikan hasil analisis dalam bentuk rekomendasi yang berorientasi pada kebutuhan bisnis.",
+        "en": "Produced an Analyst Report summarizing the analytical process, key findings, and marketing strategy recommendations for SuryaHub. The analysis identified customer behavior patterns, sales channel performance, and potential opportunities to improve the loyalty program, providing valuable considerations for business decision-making.\n\nThis project also provided hands-on experience in applying an end-to-end data analysis process, from data preparation to communicating findings through business-oriented recommendations."
+      }
     }
   ],
   "kartu": [
